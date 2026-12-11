@@ -1231,11 +1231,11 @@ class EMCSelection(Screen, HelpableScreen, SelectionEventInfo, VlcPluginInterfac
 			elif parameter == "openE2Bookmarks":
 				self.openE2Bookmarks()
 			elif parameter == "removeE2Bookmark":
-				self.deleteE2Bookmark(parameter)
+				self.deleteE2Bookmark(selection)
 			elif parameter == "openEMCBookmarks":
 				self.openEMCBookmarks()
 			elif parameter == "removeEMCBookmark":
-				self.deleteEMCBookmark(parameter)
+				self.deleteEMCBookmark(selection)
 			elif parameter == "dirup":
 				self.directoryUp()
 			elif parameter == "oscripts":
