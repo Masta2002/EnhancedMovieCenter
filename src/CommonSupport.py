@@ -19,6 +19,8 @@
 import os
 import re
 from .VlcPluginInterface import vlcFil
+from .EMCFileCache import movieFileCache
+from .EMCMountPoints import mountPoints
 from .EMCTasker import emcDebugOut
 
 
@@ -65,17 +67,18 @@ plyAll = plyDVB | plyM2TS | plyDVD | plyMP3 | plyVLC | extBlu
 
 
 ## getInfoFile (imported from MetaSupport.py)
-def getInfoFile(path, exts=""):
-	fpath = p1 = p2 = p3 = ""
+def getInfoFile(path, exts="", isFile=None, isDir=None):
+	# isFile, isDir: what the caller already knows about path, None if it has to be looked up
+	p1 = p2 = p3 = ""
 	name, ext = os.path.splitext(path)
 	ext = ext.lower()
 
-	if os.path.isfile(path) and ext in extMedia:			#files & movie structures
+	if (os.path.isfile(path) if isFile is None else isFile) and ext in extMedia:			#files & movie structures
 		dir = os.path.dirname(path)
 		p1 = name						# filename.ext
 		p2 = os.path.join(dir, os.path.basename(dir))		# folder.ext if no filename.ext
 
-	elif os.path.isdir(path):
+	elif (os.path.isdir(path) if isDir is None else isDir):
 		if path.lower().endswith("/bdmv"):			# bluray structures
 			dir = path[:-5]
 			if dir.lower().endswith("/brd"):
@@ -92,15 +95,27 @@ def getInfoFile(path, exts=""):
 		p1 = os.path.join(dir, dirname)				# /dir/dirname.ext
 		p3 = os.path.join(prtdir, dirname)			# /prtdir/dirname.ext, show AMS-files
 
-	pathes = [p1, p2, p3]
+		if exts and mountPoints.hasAutomounts() and mountPoints.isIdleAutomount(movieFileCache.realPath(dir)):
+			# Nothing mounted there yet, and looking for a file in it would make the
+			# automounter mount the share just because the cursor is on its directory
+			pathes = [p3]
+		else:
+			pathes = [p1, p2, p3]
+		return (p1, findInfoFile(pathes, exts))
+
+	return (p1, findInfoFile([p1, p2, p3], exts))
+
+
+def findInfoFile(pathes, exts):
 	for p in pathes:
+		if not p:
+			continue
 		for ext in exts:
 			fpath = p + ext
-			if os.path.exists(fpath):
-				break
-		if os.path.exists(fpath):
-			break
-	return (p1, fpath)
+			# Not asked from the file system if the listing of the directory shows that there is no such file
+			if movieFileCache.mayExist(fpath) and os.path.exists(fpath):
+				return fpath
+	return ""
 
 
 ## getMetaTitleFromDescription (imported from MetaSupport.py)

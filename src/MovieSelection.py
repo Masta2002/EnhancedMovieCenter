@@ -2043,6 +2043,14 @@ class EMCSelection(Screen, HelpableScreen, SelectionEventInfo, VlcPluginInterfac
 		self.lastPlayed = playlist[:]
 		playlistcopy = playlist[:]
 
+		# Playing a movie creates its cut file. The list does not look for cut files
+		# that did not exist when the directory was read, so tell it about these.
+		for service in playlist:
+			try:
+				movieFileCache.noteFile(service.getPath() + ".cuts")
+			except Exception:
+				pass
+
 		# Workaround for MoviePreview with play problem, events will not be attached to the correct nav, eof recognition won't work
 		if config.EMC.movie_preview.value:
 			self.session.nav.stopService()

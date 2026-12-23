@@ -26,6 +26,8 @@ from Components.config import config
 from .CommonSupport import getInfoFile, readPlaylist
 from .CutListSupport import CutList
 from .EMCFileCache import movieFileCache
+from .EMCMetaCache import metaCache
+from .EMCMountPoints import mountPoints
 from .EMCTasker import emcDebugOut
 from .RecordingsControl import getRecording
 
@@ -58,10 +60,19 @@ class ServiceInfo:
 		self.service = service
 		self.serviceHandler = eServiceCenter.getInstance()
 		self.info = self.serviceHandler and self.serviceHandler.info(service)
-		self.event = ServiceEvent(service, self)
 		self.path = service.getPath()
-		self.isfile = os.path.isfile(self.path)
-		self.isdir = os.path.isdir(self.path)
+		# The listing the movie list was built from knows whether an entry is a file or a directory
+		isfile, isdir = movieFileCache.knownType(self.path)
+		self.isfile = os.path.isfile(self.path) if isfile is None else isfile
+		self.isdir = (not self.isfile and os.path.isdir(self.path)) if isdir is None else isdir
+		self.idleAutomount = None
+		self.event = ServiceEvent(service, self)
+
+	def isIdleAutomount(self):
+		# A directory the automounter has not mounted. Looking into it would mount it.
+		if self.idleAutomount is None:
+			self.idleAutomount = bool(self.isdir and mountPoints.hasAutomounts() and mountPoints.isIdleAutomount(movieFileCache.realPath(self.path)))
+		return self.idleAutomount
 
 	def getName(self, service):
 		return self.info and self.info.getName(service) or ""
@@ -86,7 +97,15 @@ class ServiceInfo:
 	def getInfoObject(self, param1, param2=None):
 		if param2:
 			if param2 == iServiceInformation.sFileSize:
-				return self.isfile and os.stat(self.path).st_size or self.isdir and (config.EMC.directories_info.value or config.EMC.directories_size_skin.value) and self.__getFolderSize(self.path) or None
+				if self.isfile:
+					try:
+						size = os.stat(self.path).st_size
+					except OSError:
+						# Removed since the list was read
+						size = 0
+					if size:
+						return size
+				return self.isdir and (config.EMC.directories_info.value or config.EMC.directories_size_skin.value) and self.__getFolderSize(self.path) or None
 			else:
 				return self.info and self.info.getInfoObject(param1, param2) or None
 		else:
@@ -115,7 +134,7 @@ class ServiceEvent:
 		self.serviceInfo = serviceInfo
 		self.event = self.serviceInfo.info and self.serviceInfo.info.getEvent(service)
 		self.path = service.getPath()
-		self.isfile = os.path.isfile(self.path)
+		self.isfile = self.serviceInfo.isfile
 		self.ext = self.path and os.path.splitext(self.path)[1].lower()
 		self.cutlist = None
 
@@ -201,7 +220,16 @@ class ServiceEvent:
 
 		if not duration:
 			if self.isfile:
-				duration = self.serviceInfo.info and self.serviceInfo.info.getLength(self.service) or 0
+				# What the movie list already read from the .meta file needs no file access. Enigma2
+				# opens the recording to check it, and if the .meta file has no valid length it reads
+				# the recording to calculate one. The length the player noted in the cut file is
+				# at hand, so that one is tried first then.
+				snapshot, name = movieFileCache.getSnapshotOf(self.path)
+				duration = metaCache.validLength(self.path, snapshot, name)
+				if duration == 0:
+					duration = self.__getCutListLength()
+				if not duration or duration <= 0:
+					duration = self.serviceInfo.info and self.serviceInfo.info.getLength(self.service) or 0
 			if duration <= 0:
 				duration = self.__getCutListLength()
 			if duration > 86400:
@@ -215,7 +243,7 @@ class ServiceEvent:
 		if not extendedDescription:
 			if not self.isfile or not self.event or not self.event.getShortDescription() and not self.serviceInfo.getInfoString(self.service, iServiceInformation.sDescription):
 				exts = [".txt"]
-				txtpath = getInfoFile(self.path, exts)[1]
+				txtpath = getInfoFile(self.path, exts, self.isfile, self.serviceInfo.isdir)[1]
 
 				# read the playlist-entrys to show the list as overview
 				if self.isfile and self.ext == ".e2pls":
@@ -225,10 +253,13 @@ class ServiceEvent:
 						plistdesc += x
 					extendedDescription = plistdesc
 				else:
-					if os.path.exists(txtpath):
+					if txtpath:
 						try:
 							with open(txtpath, "r", encoding="utf-8") as fd:
 								txtdescarr = fd.readlines()
+						except OSError:
+							# Removed in the meantime
+							txtdescarr = ""
 						except UnicodeDecodeError:
 							try:
 								with open(txtpath, "r", encoding="latin-1") as fd:
@@ -242,7 +273,7 @@ class ServiceEvent:
 						extendedDescription = txtdesc
 					elif config.EMC.show_path_extdescr.value:
 						if config.EMC.movie_real_path.value:
-							extendedDescription = os.path.realpath(self.path)
+							extendedDescription = movieFileCache.realPath(self.path)
 						else:
 							extendedDescription = self.path
 					else:
@@ -251,6 +282,9 @@ class ServiceEvent:
 
 	def __getCutListLength(self):
 		if self.cutlist is None:
-			self.cutlist = self.path and CutList(self.path) or []
+			if self.serviceInfo.isIdleAutomount():
+				self.cutlist = []
+			else:
+				self.cutlist = self.path and CutList(self.path, self.isfile) or []
 		length = self.cutlist and self.cutlist.getCutListLength() or 0
 		return length

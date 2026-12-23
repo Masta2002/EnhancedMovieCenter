@@ -22,7 +22,7 @@ import os
 import random
 import re
 from threading import Thread
-from time import time
+from time import localtime, time
 
 from enigma import BT_KEEP_ASPECT_RATIO, BT_SCALE, RT_HALIGN_CENTER, RT_HALIGN_LEFT, RT_HALIGN_RIGHT, eListbox, eListboxPythonMultiContent, ePythonMessagePump, eServiceCenter, eServiceReference, gFont, getDesktop, iServiceInformation, loadPNG
 
@@ -40,8 +40,8 @@ from .CutListSupport import CutList
 from .DelayedFunction import DelayedFunction
 from .E2Bookmarks import E2Bookmarks
 from .EMCBookmarks import EMCBookmarks
-from .EMCFileCache import movieFileCache
-from .EMCMetaCache import metaCache
+from .EMCFileCache import DIR_FACTS_TTL, movieFileCache, scanDirectory
+from .EMCMetaCache import META_CREATED, META_DESCRIPTION, META_FILESIZE, META_LENGTH, META_NAME, META_REF, metaCache, nameFromFilename
 from .EMCMountPoints import mountPoints
 from .EMCTasker import emcDebugOut
 from .PermanentSort import PermanentSort
@@ -73,6 +73,9 @@ cmtVLC = "V"
 
 substitutelist = [(".", " "), ("_", " "), ("-", " "), ("1080p", ""), ("720p", ""), ("x264", ""), ("h264", ""), ("1080i", ""), ("AC3", "")]
 
+# Extra titles already extracted from descriptions, see getMetaTitleFromDescription
+metaTitles = {}
+
 # Grouped custom types
 virVLC = frozenset([cmtVLC, vlcSrv, vlcDir])
 virAll = frozenset([cmtBME2, cmtBMEMC, cmtVLC, cmtLRec, cmtTrash, cmtUp, cmtDir, vlcSrv, vlcDir])
@@ -92,14 +95,18 @@ def getPosterPath(searchPath):
 	ret = ""
 	paths = []
 	exts = [".jpg", ".png", "_md.jpg", "_md.png"]
-	if os.path.isfile(searchPath):
+	# The listing the movie list was built from knows whether an entry is a file
+	isFile = movieFileCache.knownType(searchPath)[0]
+	if isFile is None:
+		isFile = os.path.isfile(searchPath)
+	if isFile:
 		searchname = os.path.splitext(searchPath.rstrip('/.'))[0]
 	else:
 		searchname = searchPath.rstrip('/.')
 
 	foldercoverconfig = config.EMC.imdb.singlesearch_foldercoverpath.value
 
-	if os.path.isfile(searchPath):
+	if isFile:
 		paths.extend([searchname])									# /dir/mediafolder/mediafile.ext
 		basedircover = os.path.dirname(searchname)							# /dir/mediafolder.ext
 	else:
@@ -123,7 +130,11 @@ def getPosterPath(searchPath):
 	filedircover = basedircover + os.sep + os.path.basename(basedircover) 					# /dir/mediafolder/mediafolder.ext
 	foldercover = basedircover + os.sep + 'folder'								# /dir/mediafolder/folder.ext
 
-	if foldercoverconfig == '1':
+	if not isFile and mountPoints.hasAutomounts() and mountPoints.isIdleAutomount(movieFileCache.realPath(basedircover)):
+		# Nothing is mounted there yet. A look into the directory would make the
+		# automounter mount the share just because the cursor is on it.
+		paths.extend([basedircover])
+	elif foldercoverconfig == '1':
 		paths.extend([basedircover, foldercover, filedircover])
 	elif foldercoverconfig == '2':
 		paths.extend([foldercover, basedircover, filedircover])
@@ -133,7 +144,8 @@ def getPosterPath(searchPath):
 	for path in paths:
 		for ext in exts:
 			ret = path + ext
-			if os.path.isfile(ret):
+			# Not asked from the file system if the listing of the directory shows that there is no such file
+			if movieFileCache.mayExist(ret) and os.path.isfile(ret):
 				break
 			ret = ""
 		if ret:
@@ -266,21 +278,31 @@ def getMovieNameWithoutPhrases(moviename=""):
 	return moviename
 
 
-def getProgress(service, length=0, last=0, forceRecalc=False, cuts=None):
+def getProgress(service, length=0, last=0, forceRecalc=False, cuts=None, isFile=False):
 	# All calculations are done in seconds
 	# The progress of a recording isn't correct, because we only get the actual length not the final
 	# cuts = None
+	# isFile: the caller knows that the path is a file and not a DVD directory
 	progress = 0
 	# updlen = length
 	if last <= 0:
 		# Get last position from cut file
 		if cuts is None:
-			cuts = CutList(service.getPath())
+			if isFile and not forceRecalc and not movieFileCache.mayExist(service.getPath() + ".cuts"):
+				# The listing of the directory shows that there is no cut file, so nothing was
+				# played yet. Looking for a file that is not there is slow on a network share.
+				return 0, length
+			cuts = CutList(service.getPath(), isFile)
 		last = cuts.getCutListLast()
 	# Check for valid position
 	if last > 0 or forceRecalc:
 		# Valid position
 		# Recalc the movie length to calculate the progress status
+		if length <= 0 and cuts is not None and not forceRecalc:
+			# The movie list has no length, so the .meta file has none that is valid, and
+			# Enigma2 would read the recording to calculate it. The cut file is already read
+			# and usually holds the length the player noted.
+			length = cuts.getCutListLength()
 		if length <= 0:
 			if service:
 				esc = eServiceCenter.getInstance()
@@ -288,7 +310,7 @@ def getProgress(service, length=0, last=0, forceRecalc=False, cuts=None):
 				length = info and info.getLength(service) or 0
 			if length <= 0:
 				if cuts is None:
-					cuts = CutList(service.getPath())
+					cuts = CutList(service.getPath(), isFile)
 				length = cuts.getCutListLength()
 				if length <= 0:
 					# Set default file length if is not calculateable
@@ -431,8 +453,9 @@ def dirInfo(folder, bsize=False):
 	return count, size
 
 
-def detectDVDStructure(checkPath):
-	if os.path.isdir(checkPath) or (os.path.islink(checkPath) and config.EMC.scan_linked.value):
+def detectDVDStructure(checkPath, isDir=False):
+	# isDir: the caller already knows that checkPath is a directory
+	if isDir or os.path.isdir(checkPath) or (os.path.islink(checkPath) and config.EMC.scan_linked.value):
 		dvdpath = os.path.join(checkPath, "VIDEO_TS.IFO")
 		if fileExists(dvdpath):
 			return dvdpath
@@ -445,8 +468,8 @@ def detectDVDStructure(checkPath):
 	return None
 
 
-def detectMOVStructure(checkPath):
-	if os.path.isdir(checkPath) or (os.path.islink(checkPath) and config.EMC.scan_linked.value):
+def detectMOVStructure(checkPath, isDir=False):
+	if isDir or os.path.isdir(checkPath) or (os.path.islink(checkPath) and config.EMC.scan_linked.value):
 		extMovie = extVideo - extBlu
 		for ext in extMovie:
 			movpath = os.path.join(checkPath, os.path.basename(checkPath)) + ext
@@ -455,8 +478,8 @@ def detectMOVStructure(checkPath):
 	return None
 
 
-def detectBLUStructure(checkPath):
-	if os.path.isdir(checkPath) or (os.path.islink(checkPath) and config.EMC.scan_linked.value):
+def detectBLUStructure(checkPath, isDir=False):
+	if isDir or os.path.isdir(checkPath) or (os.path.islink(checkPath) and config.EMC.scan_linked.value):
 		blupath = os.path.join(checkPath, "BDMV/index.bdmv")
 		if fileExists(blupath):
 			return blupath
@@ -464,6 +487,32 @@ def detectBLUStructure(checkPath):
 		if fileExists(blupath):
 			return blupath
 	return None
+
+
+def isDirLocked(path):
+	"""True if the directory holds a dir.lock file.
+
+	The list asks this on every repaint of a directory entry. The answer is reused for a
+	few seconds and beyond that as long as the time of the directory is unchanged, and
+	a share that the automounter has not mounted is not mounted for it."""
+	now = time()
+	cached, mtime = movieFileCache.dirFact(movieFileCache.dirLocks, path)
+	if cached is not None:
+		age = now - cached[1]
+		if 0 <= age < 5 or (0 <= age < DIR_FACTS_TTL and mtime is not None and mtime == cached[2]):
+			return cached[0]
+	idle = mountPoints.hasAutomounts() and mountPoints.isIdleAutomount(movieFileCache.realPath(path))
+	locked = not idle and os.path.isfile(path + "/dir.lock")
+	movieFileCache.dirLocks[path] = (locked, now, mtime)
+	return locked
+
+
+def isBluISO(checkPath):
+	"""detectBLUISO mounts the image to look into it, so its answer is kept until the directory is read again."""
+	result = movieFileCache.bluIsos.get(checkPath)
+	if result is None:
+		result = movieFileCache.bluIsos[checkPath] = detectBLUISO(checkPath)
+	return result
 
 
 def detectBLUISO(checkPath):
@@ -791,6 +840,7 @@ class MovieCenterData(VlcPluginInterfaceList, PermanentSort, E2Bookmarks, EMCBoo
 
 				# Get entries
 				subdirlist, subfilelist = self.createDirList(directory, useCache)
+				movieFileCache.slimSnapshot(directory)
 
 				# Found new directories to search within, use only their path
 				for d, name, ext in subdirlist:
@@ -814,107 +864,99 @@ class MovieCenterData(VlcPluginInterfaceList, PermanentSort, E2Bookmarks, EMCBoo
 
 	def __createDirList(self, path):
 		subdirlist, filelist = [], []
-		dvdStruct = None
-		pathname, ext = "", ""
 
 		# Improve performance and avoid dots
 		movie_trashpath = config.EMC.movie_trashcan_enable.value and os.path.realpath(config.EMC.movie_trashcan_path.value)
-		check_dvdstruct = config.EMC.check_dvdstruct.value \
-							and not (config.EMC.cfgscan_suppress.value and path in self.nostructscan)
-		check_moviestruct = config.EMC.check_moviestruct.value \
-							and not (config.EMC.cfgscan_suppress.value and path in self.nostructscan)
-		check_blustruct = config.EMC.check_blustruct.value \
-							and not (config.EMC.cfgscan_suppress.value and path in self.nostructscan)
-
-		hideitemlist = config.EMC.cfghide_enable.value and self.hideitemlist
+		noscan = config.EMC.cfgscan_suppress.value and path in self.nostructscan
+		check_dvdstruct = config.EMC.check_dvdstruct.value and not noscan
+		check_moviestruct = config.EMC.check_moviestruct.value and not noscan
+		check_blustruct = config.EMC.check_blustruct.value and not noscan
+		check_struct = check_dvdstruct or check_moviestruct or check_blustruct
+		directories_show = config.EMC.directories_show.value
+		symlinks_show = config.EMC.symlinks_show.value
 
 		localExtList = extList - extBlu - extDir
 
 		dappend = subdirlist.append
 		fappend = filelist.append
 		splitext = os.path.splitext
-		pathjoin = os.path.join
-		OSErrorMessage = _("OSError - please reload list (EMC menu)")
+		prefix = path if path.endswith("/") else path + "/"
 
-		if os.path.exists(path):
+		# One pass over the directory tells the type of every entry, nothing is asked per entry.
+		# The time of a directory is needed to sort directories like files and to know
+		# whether something was added to a directory since it was looked into.
+		# New and changed .meta files are read along the way if the list shows what is in them.
+		onMeta = None
+		if config.EMC.movie_metaload.value or config.EMC.movie_picons.value:
+			if not (config.EMC.limit_fileops_noscan.value and mountPoints.isExtHDDSleeping(path, self)):
+				onMeta = metaCache.prefetch
+		snapshot = scanDirectory(path, localExtList, check_struct or config.EMC.directories_ontop.value, onMeta)
+		movieFileCache.setSnapshot(snapshot)
+		links = snapshot.links
+		noStructs = movieFileCache.noStructs
+		checks = (check_dvdstruct, check_moviestruct, check_blustruct)
+		now = time()
 
-			# Get directory listing
-			walk_dirs = []
-			walk_files = []
-			try:
-				walk_listdir = os.listdir(path)
-			except OSError:
-				walk_listdir = [OSErrorMessage]
-			for walk_name in walk_listdir:
-				if movieFileCache.isDir(os.path.join(path, walk_name)):
-					walk_dirs.append(walk_name)
-				else:
-					walk_files.append(walk_name)
-			for root, dirs, files in [(path, walk_dirs, walk_files)]:
+		# Media files, dead links are not among them
+		for file, ext in snapshot.media.items():
 
-				for file in files:
+			# Symlink media file
+			if not symlinks_show and file in links:
+				continue
 
-					# This will decrease the function execution time massively
-					ext = splitext(file)[1].lower()
+			fappend((prefix + file, file, ext))
 
-					if ext not in localExtList:
-						continue
+		automounts = mountPoints.hasAutomounts()
 
-					pathname = pathjoin(path, file)
+		for dir in snapshot.dirs:
 
-					# Filter dead links
-					if movieFileCache.isFile(pathname) or (file == OSErrorMessage):
+			pathname = prefix + dir
 
-						# Symlink media file
-						if movieFileCache.isLink(pathname) and not config.EMC.symlinks_show.value:
+			# Looking into an automount point mounts it. That takes long and blocks if
+			# the server is not reachable, so it is left alone until the user enters it.
+			if check_struct and not (automounts and mountPoints.isIdleAutomount(snapshot.realPath(dir))):
+				# Looking for the files of a DVD or bluray takes several questions per directory.
+				# If the same was asked before and nothing was added to the directory since, the answer is known.
+				known, mtime = movieFileCache.dirFact(noStructs, pathname, snapshot, dir)
+				if known is None or mtime is None or known[0] != mtime or known[1] != checks or not 0 <= now - known[2] < DIR_FACTS_TTL:
+					if known is not None:
+						del noStructs[pathname]
+					if check_dvdstruct:
+						dvdStruct = detectDVDStructure(pathname, True)
+						if dvdStruct:
+							# DVD Structure found
+							pathname = os.path.dirname(dvdStruct)
+							ext = splitext(dvdStruct)[1].lower()
+							fappend((pathname, dir, ext))
 							continue
-
-						# Media file found
-						fappend((pathname, file, ext))
-
-				for dir in dirs:
-
-					pathname = pathjoin(path, dir)
-
-					# Filter dead links
-					if movieFileCache.isDir(pathname):
-						if check_dvdstruct:
-							dvdStruct = detectDVDStructure(pathname)
-							if dvdStruct:
-								# DVD Structure found
-								pathname = os.path.dirname(dvdStruct)
-								ext = splitext(dvdStruct)[1].lower()
-								fappend((pathname, dir, ext))
-								continue
-						if check_moviestruct:
-							movStruct = detectMOVStructure(pathname)
-							if movStruct:
-								# Movie Structure found
-								ext = splitext(movStruct)[1].lower()
-								fappend((movStruct, dir, ext))
-								continue
-						if check_blustruct:
-							bluStruct = detectBLUStructure(pathname)
-							if bluStruct:
-								# Bluray Structure found
-								pathname = os.path.dirname(bluStruct)
-								ext = splitext(bluStruct)[1].lower()
-								fappend((pathname, dir, ext))
-								continue
-						if config.EMC.directories_show.value:
-							if not movie_trashpath or movieFileCache.realPath(pathname).find(movie_trashpath) == -1:
-								# Symlink folder found
-								if movieFileCache.isLink(pathname) and not config.EMC.symlinks_show.value:
-									continue
-								# Folder found
-								dappend((pathname, dir, cmtDir))
-				# We only want the topdir
-				break
+					if check_moviestruct:
+						movStruct = detectMOVStructure(pathname, True)
+						if movStruct:
+							# Movie Structure found
+							ext = splitext(movStruct)[1].lower()
+							fappend((movStruct, dir, ext))
+							continue
+					if check_blustruct:
+						bluStruct = detectBLUStructure(pathname, True)
+						if bluStruct:
+							# Bluray Structure found
+							pathname = os.path.dirname(bluStruct)
+							ext = splitext(bluStruct)[1].lower()
+							fappend((pathname, dir, ext))
+							continue
+					if mtime is not None:
+						noStructs[pathname] = (mtime, checks, now)
+			if directories_show:
+				if not movie_trashpath or snapshot.realPath(dir).find(movie_trashpath) == -1:
+					# Symlink folder found
+					if not symlinks_show and dir in links:
+						continue
+					# Folder found
+					dappend((pathname, dir, cmtDir))
 
 		del dappend
 		del fappend
 		del splitext
-		del pathjoin
 		return subdirlist, filelist
 
 	def reloadDirList(self, path):
@@ -958,6 +1000,7 @@ class MovieCenterData(VlcPluginInterfaceList, PermanentSort, E2Bookmarks, EMCBoo
 
 					# Get entries
 					subdirlist, subfilelist = self.createDirList(directory, False)
+					movieFileCache.slimSnapshot(directory)
 
 					# Found new directories to search within, use only their path
 					for d, name, ext in subdirlist:
@@ -1096,6 +1139,9 @@ class MovieCenterData(VlcPluginInterfaceList, PermanentSort, E2Bookmarks, EMCBoo
 		if movieFileCache.isDir(currentPath):
 			# Found directory
 
+			# Snapshots of earlier loads describe the directories as they were then
+			movieFileCache.keepSnapshots(())
+
 			# Read subdirectories and filenames
 			if not recursive:
 				subdirlist, filelist = self.createDirList(currentPath, True)
@@ -1126,6 +1172,7 @@ class MovieCenterData(VlcPluginInterfaceList, PermanentSort, E2Bookmarks, EMCBoo
 
 			elif currentPath.endswith("Latest Recordings"):
 				emcDebugOut("[EMC] Latest Recordings")
+				movieFileCache.keepSnapshots(())
 				filelist = self.createLatestRecordingsList()
 				customlist = self.createCustomList(currentPath, extend=False)
 				# Set date descending as next sort mode
@@ -1160,12 +1207,17 @@ class MovieCenterData(VlcPluginInterfaceList, PermanentSort, E2Bookmarks, EMCBoo
 		# Add custom entries and sub directories to the list
 		customlist += subdirlist
 		if customlist is not None:
+			# The date of a directory is only a sort key, and only if directories are sorted like files
+			directories_ontop = config.EMC.directories_ontop.value
+			cfgtopdir_enable = config.EMC.cfgtopdir_enable.value
+			files_cache = config.EMC.files_cache.value
 			for path, filename, ext in customlist:
 				if hideitemlist:
 					if filename in hideitemlist or (filename[0:1] == "." and filename[0:2] != ".." and ".*" in hideitemlist):
 						continue
 				sorttitle = ""
 				title = filename
+				sortyear = sortmonth = sortday = sorthour = sortmin = 0
 
 				# Replace special chars with spaces
 				if title_replace_special_chars:
@@ -1181,20 +1233,23 @@ class MovieCenterData(VlcPluginInterfaceList, PermanentSort, E2Bookmarks, EMCBoo
 
 				# we get now the real date for folders
 				# so we can sort this, if they are in the list, not at top
-				if path.endswith("Latest Recordings") or path.endswith("VLC servers"):
-					pass
-				else:
-					if title not in self.topdirlist:
-						newDate = None
-						if config.EMC.files_cache.value:
-							newDate = movieFileCache.getDateInfoFromCacheForPath(path)
-						if newDate is None:
-							newDate = newDate or self.checkDate(path, True)
-						sortyear = newDate[0]
-						sortmonth = newDate[1]
-						sortday = newDate[2]
-						sorthour = newDate[3]
-						sortmin = newDate[4]
+				if directories_ontop and ext not in virToE and not (cfgtopdir_enable and title in self.topdirlist):
+					newDate = None
+					if files_cache:
+						newDate = movieFileCache.getDateInfoFromCacheForPath(path)
+					if newDate is None:
+						snapshot, name = movieFileCache.getSnapshotOf(path)
+						st = snapshot and snapshot.stats.get(name)
+						if st:
+							tm = localtime(st.st_mtime)
+							newDate = (tm.tm_year, tm.tm_mon, tm.tm_mday, tm.tm_hour, tm.tm_min)
+						else:
+							newDate = self.checkDate(path, True)
+					sortyear = newDate[0]
+					sortmonth = newDate[1]
+					sortday = newDate[2]
+					sorthour = newDate[3]
+					sortmin = newDate[4]
 				append((service, sorttitle, date, title, path, 0, 0, ext, 0, sorteventtitle, eventtitle, piconpath, int(sortyear or 0), int(sortmonth or 0), int(sortday or 0), int(sorthour or 0), int(sortmin or 0)))
 
 		# Add file entries to the list
@@ -1202,7 +1257,14 @@ class MovieCenterData(VlcPluginInterfaceList, PermanentSort, E2Bookmarks, EMCBoo
 			#TODO extract the function to retrieve the correct title
 			movie_metaload = config.EMC.movie_metaload.value
 			movie_eitload = config.EMC.movie_eitload.value
-			metacache = config.EMC.meta_cache.value
+			movie_metaload_all = config.EMC.movie_metaload_all.value
+			movie_picons = config.EMC.movie_picons.value
+			movie_picons_path_own = config.EMC.movie_picons_path_own.value
+			files_cache = config.EMC.files_cache.value
+			# The state of the disk does not change while the list is built
+			isExtHDDSleeping = config.EMC.limit_fileops_noscan.value and mountPoints.isExtHDDSleeping(str(currentPath), self)
+			getSnapshot = movieFileCache.getSnapshot
+			needMeta = (movie_metaload or movie_picons) and not isExtHDDSleeping
 			for path, filename, ext in filelist:
 				# Filename, Title, Date, Sortingkeys handling
 				# First we extract as much as possible informations from the filename
@@ -1219,21 +1281,31 @@ class MovieCenterData(VlcPluginInterfaceList, PermanentSort, E2Bookmarks, EMCBoo
 				sorteventtitle = ""
 				eventtitle = ""
 				piconpath = ""
-				sortyear, sortmonth, sortday, sorthour, sortmin = "", "", "", "", ""
-				isExtHDDSleeping = config.EMC.limit_fileops_noscan.value and mountPoints.isExtHDDSleeping(str(currentPath), self)
+				metaref = None
 
 				if isinstance(filename, bytes):
 					print("[EMC] DEBUG: filename returned bytes: " + str(filename))
+
+				# Size and time of the file as the directory listing delivered them.
+				# Only there if the file itself was listed, so not for DVD and
+				# movie structures or for a recording that was added on its own.
+				cut = len(path) - len(filename) - 1
+				snapshot = getSnapshot(path[:cut]) if cut > 0 and path[cut] == "/" and path.endswith(filename) else None
+				st = snapshot.stats.get(filename) if snapshot is not None and snapshot.media.get(filename) == ext else None
 
 				# Remove extension
 				if not ext:
 					# Avoid splitext it is very slow compared to a slice
 					title, ext = pathsplitext(filename)
+				elif st is not None:
+					# The file was listed with this very extension
+					title = filename[:-len(ext)]
 				else:
 					#TODO Should not be necessary
 					# If there is an ext filename is already the shortname without the extension
 					#title = filename[:-len(ext)]
 					title = pathsplitext(filename)[0]
+				basename = title
 
 				# Get cut number
 				if title[-4:-3] == "_" and title[-3:].isdigit():
@@ -1271,38 +1343,77 @@ class MovieCenterData(VlcPluginInterfaceList, PermanentSort, E2Bookmarks, EMCBoo
 						date = int(date[0:8] or 0)
 						try:
 							date = datetime(date // 10000, date % 10000 // 100, date % 100, dtime // 100, dtime % 100)
-						except ValueError as e:
+						except ValueError:
 							date = datetime.fromtimestamp(0)
 
 				# If the user wants it, extract information from the meta and eit files
-				# But it is very slow
 
 				service = getPlayerService(path, "", ext)
 
-				if service:
-					if metacache:
-						serviceInfo = metaCache.getServiceInfo(service, path, ext, self.serviceHandler.info)
-					else:
-						serviceInfo = self.serviceHandler.info(service)
-
-				if movie_metaload and not isExtHDDSleeping:
-					if serviceInfo:
-						metastring = serviceInfo.getName(service)
-						if isinstance(metastring, bytes):
-							print("[EMC] DEBUG: serviceInfo.getName() returned bytes for service: " + str(service) + " | value: " + repr(metastring))
-						if config.EMC.movie_metaload_all.value == "title":
-							desc = serviceInfo.getInfoString(service, iServiceInformation.sDescription) or ""
-							eventtitle = getMetaTitleFromDescription(desc)
-						if not eventtitle and config.EMC.movie_metaload_all.value == "everything":
-							eventtitle = serviceInfo.getInfoString(service, iServiceInformation.sDescription)
-							if isinstance(eventtitle, bytes):
-								print("[EMC] DEBUG: getInfoString(sDescription) returned bytes for service: " + str(service) + " | value: " + repr(eventtitle))
+				if st is not None and ext in plyDVB:
+					# Recording: everything the list shows comes from the .meta file.
+					# It is only read if it is new or changed, and nothing is
+					# asked from the server about files that do not exist.
+					meta = metaCache.lookup(path, filename, snapshot) if needMeta else None
+					if movie_metaload and not isExtHDDSleeping:
+						metastring = meta and meta[META_NAME] or nameFromFilename(filename)
+						if meta:
+							if movie_metaload_all == "title":
+								desc = meta[META_DESCRIPTION]
+								eventtitle = metaTitles.get(desc)
+								if eventtitle is None:
+									if len(metaTitles) > 4096:
+										metaTitles.clear()
+									eventtitle = metaTitles[desc] = getMetaTitleFromDescription(desc)
+							if not eventtitle and movie_metaload_all == "everything":
+								eventtitle = meta[META_DESCRIPTION]
 						if not date:
-							dt = serviceInfo.getInfo(service, iServiceInformation.sTimeCreate)
+							dt = meta and meta[META_CREATED] or int(st.st_ctime)
 							if dt > 0:
 								date = datetime.fromtimestamp(dt)
-						length = serviceInfo.getLength(service)
-				if not metastring and movie_eitload and not isExtHDDSleeping:
+						# The length in the .meta file is valid as long as the recording has the
+						# size noted with it. Otherwise it has to be calculated from the
+						# recording, which is left to the moment the progress is shown.
+						if meta and meta[META_LENGTH] > 0 and meta[META_FILESIZE] == st.st_size:
+							length = meta[META_LENGTH] // 90000
+					metaref = meta and meta[META_REF] or ""
+					hasEit = snapshot.mayHave(basename + ".eit")
+
+				elif st is not None and ext in plyMP3 and ext != ".stream":
+					# Media file: Enigma2 knows no more about it than its name and time
+					if movie_metaload and not isExtHDDSleeping:
+						metastring = filename
+						if not date:
+							date = datetime.fromtimestamp(st[8])
+					metaref = ""
+					hasEit = snapshot.mayHave(basename + ".eit")
+
+				else:
+					hasEit = True
+					if service:
+						serviceInfo = self.serviceHandler.info(service)
+
+					if movie_metaload and not isExtHDDSleeping:
+						if serviceInfo:
+							metastring = serviceInfo.getName(service)
+							if isinstance(metastring, bytes):
+								print("[EMC] DEBUG: serviceInfo.getName() returned bytes for service: " + str(service) + " | value: " + repr(metastring))
+							if movie_metaload_all == "title":
+								desc = serviceInfo.getInfoString(service, iServiceInformation.sDescription) or ""
+								eventtitle = getMetaTitleFromDescription(desc)
+							if not eventtitle and movie_metaload_all == "everything":
+								eventtitle = serviceInfo.getInfoString(service, iServiceInformation.sDescription)
+								if isinstance(eventtitle, bytes):
+									print("[EMC] DEBUG: getInfoString(sDescription) returned bytes for service: " + str(service) + " | value: " + repr(eventtitle))
+							if not date:
+								dt = serviceInfo.getInfo(service, iServiceInformation.sTimeCreate)
+								if dt > 0:
+									date = datetime.fromtimestamp(dt)
+							length = serviceInfo.getLength(service)
+
+				if not metastring and movie_eitload and not isExtHDDSleeping and hasEit:
+					if serviceInfo is None and service:
+						serviceInfo = self.serviceHandler.info(service)
 					if serviceInfo:
 						event = serviceInfo and serviceInfo.getEvent(service)
 						if event:
@@ -1313,18 +1424,22 @@ class MovieCenterData(VlcPluginInterfaceList, PermanentSort, E2Bookmarks, EMCBoo
 								starttimestamp = event.getBeginTime()
 								if starttimestamp:
 									date = datetime.fromtimestamp(starttimestamp)
-							if not length:
+							if not length and st is None:
 								length = serviceInfo.getLength(service)
 				# get piconpath
-				if config.EMC.movie_picons.value and not isExtHDDSleeping:
-					if serviceInfo:
-						metaref = serviceInfo.getInfoString(service, iServiceInformation.sServiceref) or ""
-						if config.EMC.movie_picons_path_own.value:
+				if movie_picons and not isExtHDDSleeping:
+					if metaref is None:
+						metaref = serviceInfo and serviceInfo.getInfoString(service, iServiceInformation.sServiceref) or ""
+					elif metaref:
+						# Same notation as Enigma2 returns it
+						metaref = eServiceReference(metaref).toString()
+					if metaref or serviceInfo:
+						if movie_picons_path_own:
 							pos = metaref.rfind(':')
 							if pos != -1:
 								metaref = metaref[:pos].rstrip(':').replace(':', '_')
 						# now we need to check if picon-file exists
-						if config.EMC.movie_picons_path_own.value:
+						if movie_picons_path_own:
 							picon = config.EMC.movie_picons_path.value + "/" + metaref + '.png'
 						else:
 							picon = getPiconName(metaref)
@@ -1345,13 +1460,16 @@ class MovieCenterData(VlcPluginInterfaceList, PermanentSort, E2Bookmarks, EMCBoo
 					print("[EMC] DEBUG: title is bytes after fallback for path: " + str(path) + " | value: " + repr(title))
 
 				# Set date priority here
-				# Fallback get date from filesystem, but it is very slow
-				if config.EMC.files_cache.value and not date:
+				# Fallback get date from filesystem
+				if files_cache and not date:
 					date = movieFileCache.getDateInfoFromCacheForPath(path)
 					if date is not None:
 						date = datetime.fromtimestamp(date)
 				if not date:
-					date = pathexists(path) and datetime.fromtimestamp(self.checkDate(path)) or None
+					if st is not None:
+						date = datetime.fromtimestamp(st[8])
+					else:
+						date = pathexists(path) and datetime.fromtimestamp(self.checkDate(path)) or None
 				if date is None:
 					date = datetime.fromtimestamp(0)
 
@@ -1379,29 +1497,19 @@ class MovieCenterData(VlcPluginInterfaceList, PermanentSort, E2Bookmarks, EMCBoo
 
 				# Bad workaround to get all information into our Service Source
 				service.date = date
-				# get a better date to sort with other values
-				try:
-					sdate = str(date)
-					sdate = sdate.split(' ', -1)
-					if len(sdate) >= 1:
-						stime = sdate[1].split(':', -1)
-						sorthour = stime[0]
-						sortmin = stime[1]
-					sdate = sdate[0].split('-', -1)
-					sortyear = sdate[0]
-					sortmonth = sdate[1]
-					sortday = sdate[2]
-				except Exception as e:
-					emcDebugOut("[EMC] Exception in get new date-sort values: " + str(e) + "\n" + "trying with this date: " + str(date))
 
 				# Check config settings
 				#TODO These checks should be done earlier but there we don't have the service yet
 				if (movie_hide_mov and self.serviceMoving(service)) \
 					or (movie_hide_del and self.serviceDeleting(service)):
 					continue
-				append((service, sorttitle, date, title, path, 0, length, ext, int(cutnr or 0), sorteventtitle, eventtitle, piconpath, int(sortyear or 0), int(sortmonth or 0), int(sortday or 0), int(sorthour or 0), int(sortmin or 0)))
-			if metacache and not recursive and resetlist:
+				# date is used to sort with other values
+				append((service, sorttitle, date, title, path, 0, length, ext, int(cutnr or 0), sorteventtitle, eventtitle, piconpath, date.year, date.month, date.day, date.hour, date.minute))
+			if not recursive and resetlist:
 				metaCache.finish(currentPath, filelist)
+			if resetlist:
+				# Only the snapshot of the directory that is shown is of further use
+				movieFileCache.keepSnapshots((currentPath,))
 
 		# Cleanup before continue
 		del append
@@ -1989,10 +2097,8 @@ class MovieCenter(GUIComponent):
 
 				bluiso = False
 				checkIso = config.EMC.check_blustruct_iso.value
-				if checkIso:
-					if ext in extIso:
-						if detectBLUISO(service.getPath()):
-							bluiso = True
+				if checkIso and ext in extIso and isBluISO(service.getPath()):
+					bluiso = True
 
 				# Playable files
 				latest = date and (datetime.today() - date).days < 1
@@ -2031,7 +2137,7 @@ class MovieCenter(GUIComponent):
 
 					if config.EMC.movie_progress.value and not isExtHDDSleeping:
 						# Calculate progress and state
-						progress, updlen = getProgress(service, length) or 0
+						progress, updlen = getProgress(service, length, isFile=ext not in extDvd and ext not in extBlu) or 0
 						if updlen:
 							self.updateLength(service, updlen)
 						movieUnwatched = config.EMC.movie_progress.value and progress < int(config.EMC.movie_watching_percent.value)
@@ -2442,7 +2548,7 @@ class MovieCenter(GUIComponent):
 
 				elif ext == cmtDir:
 					if not isExtHDDSleeping:
-						if os.path.isfile(path + "/dir.lock"):
+						if isDirLocked(path):
 							pixmap = self.pic_directory_locked
 						else:
 							pixmap = self.pic_directory
