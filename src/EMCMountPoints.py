@@ -16,6 +16,7 @@
 #	<http://www.gnu.org/licenses/>.
 #
 import os
+from time import time
 from enigma import eTimer
 from Components.config import config
 from .EMCTasker import emcTasker
@@ -30,6 +31,57 @@ class EMCMountPoints:
 
 		self.postWakeHDDtimerActive = False
 		self.postWakeHDDtimerDevice = ""
+
+		self.procMounts = {}
+		self.procMountsTime = 0
+		self.automounts = False
+
+	def __readProcMounts(self):
+		# The table changes whenever the automounter mounts or expires something,
+		# so it is only reused for a moment (reading it is a local operation).
+		now = time()
+		if now - self.procMountsTime < 1 and now >= self.procMountsTime:
+			return self.procMounts
+		mounts = {}
+		automounts = False
+		try:
+			with open("/proc/mounts", "r", errors="replace") as fd:
+				for line in fd:
+					fields = line.split()
+					if len(fields) < 4:
+						continue
+					# The last file system mounted on a path is the visible one
+					mounts[fields[1].replace("\\040", " ")] = (fields[2], fields[3].split(","))
+					if fields[2] == "autofs":
+						automounts = True
+		except OSError:
+			pass
+		self.procMounts = mounts
+		self.procMountsTime = now
+		self.automounts = automounts
+		return mounts
+
+	def hasAutomounts(self):
+		self.__readProcMounts()
+		return self.automounts
+
+	def isIdleAutomount(self, path):
+		"""True if path (a real path) is an automount point with nothing mounted on it.
+
+		Any look into such a directory makes the automounter mount it. That takes a
+		moment for a server that is running and blocks for seconds if it is not, so
+		nothing should look into it just to decorate the list."""
+		mounts = self.__readProcMounts()
+		if not self.automounts:
+			return False
+		path = path.rstrip("/") or "/"
+		entry = mounts.get(path)
+		if entry is not None:
+			# A direct or offset trigger, covered by a file system once it is mounted
+			return entry[0] == "autofs" and "indirect" not in entry[1]
+		parent = mounts.get(os.path.dirname(path))
+		# Below the root of an indirect map every directory without a mount is a trigger
+		return parent is not None and parent[0] == "autofs" and "indirect" in parent[1]
 
 	def mountpoint(self, path, first=True):
 		if first:
