@@ -628,13 +628,18 @@ class MovieCenterData(VlcPluginInterfaceList, PermanentSort, E2Bookmarks, EMCBoo
 			virToD = virToE
 		else:
 			virToD = virAll
-		if config.EMC.cfgtopdir_enable.value:
-			topdirlist = self.topdirlist
-			tmplist = [i for i in sortlist if i[7] in virToD or i[3] in topdirlist]
-		else:
-			tmplist = [i for i in sortlist if i[7] in virToD]
+		topdirlist = self.topdirlist if config.EMC.cfgtopdir_enable.value else ()
+		# Split the list in one pass. Looking up every entry in the list of the unsortable
+		# ones compares service references and takes minutes for a few thousand entries.
+		tmplist = []
+		restlist = []
+		for i in sortlist:
+			if i[7] in virToD or i[3] in topdirlist:
+				tmplist.append(i)
+			else:
+				restlist.append(i)
 		# Extract list items to be sorted
-		sortlist = [i for i in sortlist if i not in tmplist]
+		sortlist = restlist
 		# Always sort via extension and sorttitle and never reversed
 		tmplist.sort(key=lambda x: (x[7], x[1]))
 
