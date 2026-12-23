@@ -19,7 +19,7 @@
 import os
 from os import rmdir, scandir
 from shlex import quote
-from time import localtime
+from time import localtime, time
 #from thread import start_new_thread
 #from threading import Thread
 from random import shuffle
@@ -610,6 +610,7 @@ class EMCSelection(Screen, HelpableScreen, SelectionEventInfo, VlcPluginInterfac
 		self.lastservice = None
 		self.cursorDir = 0
 		self.savedIndex = 0
+		self.spaceFreeCache = None
 
 		self["wait"] = Label(_("Reading directory..."))
 		self["wait"].hide()
@@ -1487,8 +1488,14 @@ class EMCSelection(Screen, HelpableScreen, SelectionEventInfo, VlcPluginInterfac
 		title += path or "/"
 
 		# Display the free space
-		spacefree = ""
-		if os.path.exists(self.currentPath):
+		# The title is set on every move of the cursor, the free space is asked
+		# from the file system once per directory and then every few seconds.
+		now = time()
+		cached = self.spaceFreeCache
+		if cached and cached[0] == self.currentPath and 0 <= now - cached[1] < 10:
+			spacefree = cached[2]
+		else:
+			spacefree = ""
 			try:
 				stat = os.statvfs(self.currentPath)
 				free = (stat.f_bavail if stat.f_bavail != 0 else stat.f_bfree) * stat.f_bsize / 1024 / 1024
@@ -1496,8 +1503,11 @@ class EMCSelection(Screen, HelpableScreen, SelectionEventInfo, VlcPluginInterfac
 					spacefree = " [%s%d GB]" % (_("Free: "), free / 1024)
 				else:
 					spacefree = " [%s%d MB]" % (_("Free: "), free)
+			except FileNotFoundError:
+				pass
 			except OSError:
 				spacefree = f" [{_('Free: ')}? GB]"
+			self.spaceFreeCache = (self.currentPath, now, spacefree)
 
 		title += spacefree
 		StaticText.setText(self["spacefree"], spacefree.strip())
@@ -1993,6 +2003,9 @@ class EMCSelection(Screen, HelpableScreen, SelectionEventInfo, VlcPluginInterfac
 		#TIME t = time()
 
 		#try:
+
+		# Files may have been added or removed
+		self.spaceFreeCache = None
 
 		if self["list"].reload(path):
 			self.currentPath = path
