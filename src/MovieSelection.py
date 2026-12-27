@@ -18,6 +18,7 @@
 #
 import os
 from os import rmdir, scandir
+from os.path import join
 from shlex import quote
 from time import time
 #from thread import start_new_thread
@@ -2671,6 +2672,9 @@ class EMCSelection(Screen, HelpableScreen, SelectionEventInfo, VlcPluginInterfac
 # Uses pipes instead of os.system
 
 	def execFileOp(self, targetPath, current, selectedlist, op="move", purgeTrash=False):
+		if not selectedlist:
+			return
+		self.tmpSelList = selectedlist
 		self.returnService = self.getNextSelectedService(current, selectedlist)
 		#TODOret
 		if self.returnService:
@@ -2932,6 +2936,24 @@ class EMCSelection(Screen, HelpableScreen, SelectionEventInfo, VlcPluginInterfac
 		except Exception as e:
 			print(('[EMC] postFileOp exception: ', str(e)))
 
+	def _openFileOpDialog(self, selection, callback, title):
+		if not selection:
+			return
+		# A previous job can clear tmpSelList while the destination dialog is open.
+		onSelected = boundFunction(callback, selection=selection[:])
+		self.checkHideMiniTV_beforeFullscreen()
+		self.session.openWithCallback(
+			onSelected,
+			LocationBox,
+			windowTitle=title,
+			text=_("Choose directory"),
+			currDir=join(str(self.currentPath), ""),
+			bookmarks=config.movielist.videodirs,
+			autoAdd=False,
+			editDir=True,
+			inhibitDirs=["/bin", "/boot", "/dev", "/etc", "/lib", "/proc", "/sbin", "/sys", "/usr", "/var"],
+			minFree=100)
+
 	def moveMovie(self, selection=None):
 		# Avoid starting move and copy at the same time
 		#WORKAROUND E2 doesn't send dedicated short or long pressed key events
@@ -2946,25 +2968,15 @@ class EMCSelection(Screen, HelpableScreen, SelectionEventInfo, VlcPluginInterfac
 		# move way over menu and selected files
 		if selection is not None:
 			try:
-				self.tmpSelList = selection[:]
-				self.checkHideMiniTV_beforeFullscreen()
-				self.session.openWithCallback(
-					self.mvDirSelected,
-					LocationBox,
-						windowTitle=_("Move file(s):"),
-						text=_("Choose directory"),
-						currDir=str(self.currentPath) + "/",
-						bookmarks=config.movielist.videodirs,
-						autoAdd=False,
-						editDir=True,
-						inhibitDirs=["/bin", "/boot", "/dev", "/etc", "/lib", "/proc", "/sbin", "/sys", "/usr", "/var"],
-						minFree=100)
+				self._openFileOpDialog(selection, self.mvDirSelected, _("Move file(s):"))
 			except Exception as e:
 				emcDebugOut("[EMCMS] moveMovie exception failure: ", str(e))
 		else:
 			current = self.getCurrent()
 			if current is not None:
 				selectedlist = self["list"].makeSelectionList()
+				if not selectedlist:
+					return
 				dialog = False
 				if self["list"].currentSelIsDirectory():
 					if current != selectedlist[0]:  # first selection != cursor pos?
@@ -2989,28 +3001,15 @@ class EMCSelection(Screen, HelpableScreen, SelectionEventInfo, VlcPluginInterfac
 					try:
 						if len(selectedlist) == 1 and self["list"].serviceBusy(selectedlist[0]):
 							return
-						self.tmpSelList = selectedlist[:]
-						self.checkHideMiniTV_beforeFullscreen()
-						self.session.openWithCallback(
-							self.mvDirSelected,
-							LocationBox,
-								windowTitle=_("Move file(s):"),
-								text=_("Choose directory"),
-								currDir=str(self.currentPath) + "/",
-								bookmarks=config.movielist.videodirs,
-								autoAdd=False,
-								editDir=True,
-								inhibitDirs=["/bin", "/boot", "/dev", "/etc", "/lib", "/proc", "/sbin", "/sys", "/usr", "/var"],
-								minFree=100)
+						self._openFileOpDialog(selectedlist, self.mvDirSelected, _("Move file(s):"))
 					except:
 						self.checkHideMiniTV_beforeFullscreen()
 						self.session.open(MessageBox, _("How to move files:\nSelect some movies with the VIDEO-button, move the cursor on top of the destination directory and press yellow."), MessageBox.TYPE_ERROR, 10)
 				emcDebugOut("[EMCMS] moveMovie")
 
-	def mvDirSelected(self, targetPath):
-		if targetPath is not None:
-			current = self.getCurrent()
-			self.execFileOp(targetPath, current, self.tmpSelList)
+	def mvDirSelected(self, targetPath, selection=None):
+		if targetPath:
+			self.execFileOp(targetPath, self.getCurrent(), self.tmpSelList if selection is None else selection)
 			emcDebugOut("[EMCMS] mvDirSelected")
 
 	def copyMovie(self, selection=None):
@@ -3024,25 +3023,15 @@ class EMCSelection(Screen, HelpableScreen, SelectionEventInfo, VlcPluginInterfac
 		# copy way over menu and selected files
 		if selection is not None:
 			try:
-				self.tmpSelList = selection[:]
-				self.checkHideMiniTV_beforeFullscreen()
-				self.session.openWithCallback(
-					self.cpDirSelected,
-					LocationBox,
-						windowTitle=_("Copy file(s):"),
-						text=_("Choose directory"),
-						currDir=str(self.currentPath) + "/",
-						bookmarks=config.movielist.videodirs,
-						autoAdd=False,
-						editDir=True,
-						inhibitDirs=["/bin", "/boot", "/dev", "/etc", "/lib", "/proc", "/sbin", "/sys", "/usr", "/var"],
-						minFree=100)
+				self._openFileOpDialog(selection, self.cpDirSelected, _("Copy file(s):"))
 			except Exception as e:
 				emcDebugOut("[EMCMS] copyMovie exception failure: ", str(e))
 		else:
 			current = self.getCurrent()
 			if current is not None:
 				selectedlist = self["list"].makeSelectionList()
+				if not selectedlist:
+					return
 				dialog = False
 				if self["list"].currentSelIsDirectory():
 					if current != selectedlist[0]:  # first selection != cursor pos?
@@ -3067,28 +3056,15 @@ class EMCSelection(Screen, HelpableScreen, SelectionEventInfo, VlcPluginInterfac
 					try:
 						if len(selectedlist) == 1 and self["list"].serviceBusy(selectedlist[0]):
 							return
-						self.tmpSelList = selectedlist[:]
-						self.checkHideMiniTV_beforeFullscreen()
-						self.session.openWithCallback(
-							self.cpDirSelected,
-							LocationBox,
-								windowTitle=_("Copy file(s):"),
-								text=_("Choose directory"),
-								currDir=str(self.currentPath) + "/",
-								bookmarks=config.movielist.videodirs,
-								autoAdd=False,
-								editDir=True,
-								inhibitDirs=["/bin", "/boot", "/dev", "/etc", "/lib", "/proc", "/sbin", "/sys", "/usr", "/var"],
-								minFree=100)
+						self._openFileOpDialog(selectedlist, self.cpDirSelected, _("Copy file(s):"))
 					except:
 						self.checkHideMiniTV_beforeFullscreen()
 						self.session.open(MessageBox, _("How to copy files:\nSelect some movies with the VIDEO-button, move the cursor on top of the destination directory and press yellow long."), MessageBox.TYPE_ERROR, 10)
 				emcDebugOut("[EMCMS] copyMovie")
 
-	def cpDirSelected(self, targetPath):
-		if targetPath is not None:
-			current = self.getCurrent()
-			self.execFileOp(targetPath, current, self.tmpSelList, op="copy")
+	def cpDirSelected(self, targetPath, selection=None):
+		if targetPath:
+			self.execFileOp(targetPath, self.getCurrent(), self.tmpSelList if selection is None else selection, op="copy")
 			emcDebugOut("[EMCMS] cpDirSelected")
 
 	def moveDirectory(self):
