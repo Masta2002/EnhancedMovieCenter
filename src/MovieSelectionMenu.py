@@ -429,7 +429,7 @@ class MovieMenu(Screen, E2Bookmarks, EMCBookmarks):
 				cutlist.append(data)
 		f.close()
 		f = open(path, 'wb')
-		f.write(''.join(cutlist))
+		f.write(b''.join(cutlist))
 		f.close()
 
 	def renameMovies(self):
