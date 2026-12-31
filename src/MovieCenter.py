@@ -1101,7 +1101,7 @@ class MovieCenterData(VlcPluginInterfaceList, PermanentSort, E2Bookmarks, EMCBoo
 
 				if config.EMC.vlc.value and os.path.exists("/usr/lib/enigma2/python/Plugins/Extensions/VlcPlayer"):
 					append((pathjoin(currentPath, "VLC servers"),
-										"VLC servers",
+										_("VLC servers"),
 										cmtVLC))
 
 				if config.EMC.bookmarks.value == "Both" or config.EMC.bookmarks.value == "E2":
@@ -2104,7 +2104,7 @@ class MovieCenter(GUIComponent):
 				latest = date and (datetime.today() - date).days < 1
 
 				if self.recControl.isRecording(path):
-					datetext = "-- REC --"
+					datetext = _("-- REC --")
 					pixmap = self.pic_movie_rec
 					color = self.RecordingColor
 					# Like E2's movie list, use the bar as a recording status marker.
@@ -2113,7 +2113,7 @@ class MovieCenter(GUIComponent):
 					progress = 100
 
 				elif latest and config.EMC.remote_recordings.value and self.recControl.isRemoteRecording(path):
-					datetext = "-- rec --"
+					datetext = _("-- rec --")
 					pixmap = self.pic_movie_recrem
 					color = self.RecordingColor
 					isRecording = True
@@ -2121,7 +2121,7 @@ class MovieCenter(GUIComponent):
 
 				#IDEA elif config.EMC.check_movie_cutting.value:
 				elif self.recControl.isCutting(path):
-					datetext = "-- CUT --"
+					datetext = _("-- CUT --")
 					pixmap = self.pic_movie_cut
 					color = self.RecordingColor
 
@@ -2205,7 +2205,7 @@ class MovieCenter(GUIComponent):
 
 				colortitle = color
 				colordate = color
-				progressText = "REC" if isRecording else "%d%%" % progress
+				progressText = _("REC") if isRecording else "%d%%" % progress
 				#colorhighlight = color
 				if color == self.WatchingColor or color == self.FinishedColor or color == self.RecordingColor:
 					colorhighlight = color

@@ -1,8 +1,9 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Translation to Arabic language for EMC Enigma2 plugin\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-03-12 09:04+0100\n"
+"POT-Creation-Date: 2026-12-31 15:31+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: mosad <abo-mishal@hotmail.com>\n"
 "Language-Team: mosad\n"
@@ -10,12 +11,12 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Poedit-SourceCharset: UTF-8\n"
-"X-Generator: Poedit 2.2\n"
-"X-Poedit-KeywordsList: -;gettext;gettext_noop;_\n"
-"X-Poedit-Basepath: ../src\n"
 "Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5);\n"
+"X-Generator: Poedit 2.2\n"
+"X-Poedit-Basepath: ../src\n"
+"X-Poedit-KeywordsList: -;gettext;gettext_noop;_\n"
 "X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SourceCharset: UTF-8\n"
 
 msgid " Deleting remotely recorded and it will display an rec-error dialog on the other DB."
 msgstr " حذف المسجلة عن بعد سيتم عرض الحوار rec-خطا علي DB الأخرى."
@@ -73,6 +74,15 @@ msgstr "(عرض قائمة صوت ديفيدي إختياريه)"
 msgid "*** Multiselection active ***"
 msgstr "*** تنشيط الخيارات المحددة ***"
 
+msgid "-- CUT --"
+msgstr ""
+
+msgid "-- REC --"
+msgstr ""
+
+msgid "-- rec --"
+msgstr ""
+
 msgid ".../foldername.jpg"
 msgstr ".../أسم الملف.jpg"
 
@@ -81,6 +91,38 @@ msgstr ".../أسم المجلد/المجلد.jpg"
 
 msgid ".../foldername/foldername.jpg"
 msgstr ".../أسم المجلد/أسم المجلد.jpg"
+
+#, fuzzy
+msgid "A recording that was already watched to the end is played from the beginning the next time."
+msgstr "ترجيع الفلم لاخر توقف شاهدتها قبل التشغيل"
+
+#, fuzzy
+msgid "A selection of functions can be assigned to the blue button (long press)."
+msgstr "الضغط على الزر الارزق مطولا لعرض وظائفه"
+
+#, fuzzy
+msgid "A selection of functions can be assigned to the blue button."
+msgstr "وظائف الزر الازرق"
+
+#, fuzzy
+msgid "A selection of functions can be assigned to the info button (long press)."
+msgstr "الضغط مطولا على زر المعلومات"
+
+#, fuzzy
+msgid "A selection of functions can be assigned to the red button (long press)."
+msgstr "الضغط على الزر الاحمر مطولا لعرض وظائفه"
+
+#, fuzzy
+msgid "A selection of functions can be assigned to the red button."
+msgstr "الضغط على الزر الاحمر لعرض وظائفه"
+
+#, fuzzy
+msgid "A selection of functions can be assigned to the yellow button (long press)."
+msgstr "الضغط على الزر الاصفر مطولا لعرض وظائفه"
+
+#, fuzzy
+msgid "A selection of functions can be assigned to the yellow button."
+msgstr "وظائف الزر الافر"
 
 msgid ""
 "ATTENTION\n"
@@ -101,6 +143,9 @@ msgstr "بيانات الصوت"
 msgid "AUTOSTART"
 msgstr "تشغيل تلقائي"
 
+msgid "Abkhazian"
+msgstr ""
+
 msgid "About"
 msgstr "حول"
 
@@ -116,11 +161,33 @@ msgstr "أضافه إلى قائمه التشغيل"
 msgid "Add to current Playlist"
 msgstr "أضافه إلى قائمه التشغيل الحالية"
 
+msgid "Afar"
+msgstr ""
+
+msgid "Afrikaans"
+msgstr ""
+
 msgid "After file OPs only re-scan affected dirs"
 msgstr "بعد ملف OPs أعاده المسح الضوئي المتضررة فقط dirs"
 
+#, fuzzy
+msgid "After file operations only the directories that were affected are scanned again."
+msgstr "حول الملفات التي تبحث عنها وتفحص المسارات"
+
+#, fuzzy
+msgid ""
+"After selecting an entry with the VIDEO/PVR button the cursor moves in the direction specified here.\n"
+"With 'up/down' the cursor follows the last direction used."
+msgstr "الانتقال التنبؤي بعد التحديد"
+
 msgid "Age of finished movies in movie folder (days)"
 msgstr "عمر الأفلام النهائية في مجلد الفيلم (أيام)"
+
+msgid "Akan"
+msgstr ""
+
+msgid "Albanian"
+msgstr ""
 
 msgid "Album:"
 msgstr "الالبوم:"
@@ -161,20 +228,88 @@ msgstr "الترتيب الأبجدي من الأعلى"
 msgid "Alpha sort meta date newest"
 msgstr "الترتيب الأبجدي حسب الأحدث"
 
+#, fuzzy
+msgid ""
+"Also search linked directories (symlinks) for media structures (e.g. DVD).\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr "البحث عن الروابط"
+
 msgid "Always save current Playlist"
 msgstr "دائما أحفظ قائمه التشغيل الحالية"
 
 msgid "Always save last played progress as marker"
 msgstr "دائما حفظ آخر تشغيل للمادة المسجلة كعلامة"
 
+msgid "Amharic"
+msgstr ""
+
+msgid "Arabic"
+msgstr ""
+
+msgid "Aragonese"
+msgstr ""
+
+msgid "Armenian"
+msgstr ""
+
 msgid "Artist:"
 msgstr "الفنان:"
+
+#, fuzzy
+msgid ""
+"Ask for confirmation before files are moved to the trashcan.\n"
+"Deleting files permanently always requires a confirmation."
+msgstr "التحقق من المحذوف"
+
+msgid "Assamese"
+msgstr ""
 
 msgid "Automatic timers list cleaning"
 msgstr "الحذف التلقائي للمؤقتات الألية"
 
 msgid "Available plugins menu"
 msgstr "قائمه الإضافات المتاحة"
+
+msgid "Avaric"
+msgstr ""
+
+msgid "Avestan"
+msgstr ""
+
+#, fuzzy
+msgid "Avoid file operations in the directories listed in '/etc/enigma2/emc-noscan.cfg' while the device is in standby."
+msgstr "الحد من عمليات الملف في المسارات من مركز مشغل الافلام-noscan.cfg"
+
+msgid "Aymara"
+msgstr ""
+
+msgid "Azerbaijani"
+msgstr ""
+
+msgid "Bambara"
+msgstr ""
+
+msgid "Bashkir"
+msgstr ""
+
+msgid "Basque"
+msgstr ""
+
+#, fuzzy
+msgid "Begin of the time window for the automatic restart."
+msgstr "بدء تشغيل النافذة تلقائيا"
+
+msgid "Belarusian"
+msgstr ""
+
+msgid "Bengali"
+msgstr ""
+
+msgid "Bihari"
+msgstr ""
+
+msgid "Bislama"
+msgstr ""
 
 msgid "Black"
 msgstr "أسود"
@@ -185,11 +320,23 @@ msgstr "وظيفة الزر الأزرق"
 msgid "Bookmark"
 msgstr "علامة مرجعية"
 
+msgid "Bosnian"
+msgstr ""
+
 msgid "Both"
 msgstr "كلاهما"
 
 msgid "Bouquet buttons behaviour"
 msgstr "أزرار وظائف الباقة"
+
+msgid "Breton"
+msgstr ""
+
+msgid "Bulgarian"
+msgstr ""
+
+msgid "Burmese"
+msgstr ""
 
 msgid "Button disabled"
 msgstr "تم تعطيل الزر"
@@ -203,11 +350,21 @@ msgstr "CSFD"
 msgid "CSFD Info"
 msgstr "معلومات csfd"
 
-msgid "Can not save "
-msgstr "لا يمكن الحفظ "
+msgid "Cache recording information (useful for network shares)"
+msgstr ""
 
-msgid "Can not save Cover in "
-msgstr "لا يمكن حفظ الغلاف في "
+#, python-format
+msgid ""
+"Can not save %(file)s !\n"
+" Save Cover now in %(path)s ?"
+msgstr ""
+
+#, python-format
+msgid ""
+"Can not save Cover in %s !\n"
+"\n"
+" Now you can select another folder to save the Cover."
+msgstr ""
 
 msgid "Can not save current Playlist!"
 msgstr "لا يمكن حفظ قائمه التشغيل الحالية!"
@@ -238,6 +395,12 @@ msgstr "إلغاء"
 msgid "Cannot delete the parent directory."
 msgstr "لا يمكن حذف المسار الأصل."
 
+msgid "Catalan"
+msgstr ""
+
+msgid "Chamorro"
+msgstr ""
+
 msgid "Change File/Moviename and/or Description"
 msgstr "تغيير ملف/أسم الفلم و/أو الوصف"
 
@@ -256,8 +419,17 @@ msgstr "فصل."
 msgid "Chapter"
 msgstr "فصل"
 
+msgid "Chechen"
+msgstr ""
+
 msgid "Check for dead links"
 msgstr "التحقق من من الروابط المعطوبة"
+
+msgid "Chichewa; Nyanja"
+msgstr ""
+
+msgid "Chinese"
+msgstr ""
 
 msgid "Choose Directory:"
 msgstr "أختار المسار:"
@@ -276,6 +448,12 @@ msgstr "أختار الإضافة"
 
 msgid "Choose script"
 msgstr "أختار السكريبت"
+
+msgid "Church Slavic"
+msgstr ""
+
+msgid "Chuvash"
+msgstr ""
 
 msgid "Close EMC"
 msgstr "أغلق مركز تشغيل الأفلام"
@@ -300,6 +478,12 @@ msgstr "نسخ الملفات"
 
 msgid "Copy file(s):"
 msgstr "نسخ الملفات:"
+
+msgid "Cornish"
+msgstr ""
+
+msgid "Corsican"
+msgstr ""
 
 #, python-format
 msgid ""
@@ -350,6 +534,12 @@ msgstr "إنشاء رابط"
 msgid "Creating Search List.."
 msgstr "يتم الآن إنشاء قائمه بحث.."
 
+msgid "Cree"
+msgstr ""
+
+msgid "Croatian"
+msgstr ""
+
 msgid "Current Playlist saved successfully!"
 msgstr "تم حفظ قائمه التشغيل الحالية بنجاح!"
 
@@ -383,8 +573,14 @@ msgstr "إعدادات -شاشة العرض"
 msgid "DVD / BLU-RAY / FOLDERS"
 msgstr "دفيفدي / بلوراي / مجلدات"
 
+msgid "DVD Menu"
+msgstr ""
+
 msgid "Daily cleanup time"
 msgstr "حذف التوقيت اليومي"
+
+msgid "Danish"
+msgstr ""
 
 msgid "Dark green"
 msgstr "اخضر غامق"
@@ -458,6 +654,24 @@ msgstr "اللون الافتراضي للأفلام المشاهدة"
 msgid "Default sort mode"
 msgstr "وضع الترتيب الافتراضي"
 
+#, fuzzy
+msgid ""
+"Delay before the cover is shown.\n"
+"This way covers are not loaded while you are scrolling through the movie list."
+msgstr "مدة ظهور الغلاف في الثانية"
+
+#, fuzzy
+msgid ""
+"Delay before the description is shown in the movie list.\n"
+"(Speeds up scrolling with the up/down buttons, because the description is only loaded after this delay.)"
+msgstr "تأخير تحديث معلومات الفلم"
+
+#, fuzzy
+msgid ""
+"Delay before the movie preview starts.\n"
+"This way the preview does not start while you are scrolling through the movie list, and a cover can be shown first."
+msgstr "مدة تأخير عرض الفلم في الثانية"
+
 msgid "Delete"
 msgstr "حذف"
 
@@ -497,6 +711,16 @@ msgstr "تأخير تحديث معلومات الفلم"
 msgid "Description:"
 msgstr "الوصف.:"
 
+#, fuzzy
+msgid ""
+"Detect recordings another receiver is making on a shared volume.\n"
+"These recordings are shown with their own icon."
+msgstr "تمكين التسجيلات بالريموت"
+
+#, fuzzy
+msgid "Directories are sorted in between the movies instead of being shown at the beginning of the movie list."
+msgstr "عرض المسارات داخل قائمة الافلام"
+
 msgid "Directory"
 msgstr "الدليل"
 
@@ -522,8 +746,23 @@ msgstr "المسار - بحث عن الغلاف"
 msgid "Disable EMC"
 msgstr "تعطيل مركز تشغيل الأفلام"
 
+#, fuzzy
+msgid ""
+"Disable EMC (the movie list) completely.\n"
+"Some functions like timer list cleaning, trashcan cleanup and auto-restart remain active in the background."
+msgstr "تعطيل مركز تشغيل الأفلام"
+
 msgid "Display directory reading text"
 msgstr "عرض مسار النصوص المقروءه"
+
+msgid "Divehi"
+msgstr ""
+
+#, fuzzy
+msgid ""
+"Do not search the directories listed in '/etc/enigma2/emc-noscan.cfg' for media structures (e.g. DVD).\n"
+"This can avoid an unwanted wake-up of hard disks or network drives. Changing this setting requires a GUI restart!"
+msgstr "البحث عن ملفات سي في جي المخفية"
 
 msgid ""
 "Do you really want to delete the cut file?\n"
@@ -575,12 +814,22 @@ msgstr "تحميل معلومات الفيلم"
 msgid "Download Movie Information"
 msgstr "تحميل معلومات الفيلم"
 
+#, fuzzy
+msgid "Download a cut list for the recording from Cutlist.at."
+msgstr "تحميل القوائم المقطعة من قائمة الأجزاء المقطعة"
+
 msgid "Download cutlist from Cutlist.at"
 msgstr "تحميل القوائم المقطعة من قائمة الأجزاء المقطعة"
 
 #, python-format
 msgid "Download: %s"
 msgstr "تحميل: %s"
+
+msgid "Dutch"
+msgstr ""
+
+msgid "Dzongkha"
+msgstr ""
 
 msgid "E2 Bookmark"
 msgstr "العلامة المرجعية للانجما2"
@@ -635,6 +884,12 @@ msgstr "فشل تنظيف الملفات المهملة في مركز مشغل �
 msgid "EMC always reload after open"
 msgstr "دائما أعد تشغيل الأفلام بعد الفتح في مركز مشغل الافلام"
 
+#, fuzzy
+msgid ""
+"EMC always starts in the 'Movie home' directory.\n"
+"Otherwise EMC opens the last used directory."
+msgstr "تشغيل الصفحة الرئيسية للافلام"
+
 msgid "EMC output directory"
 msgstr "معلومات مسارات مركز مشغل الافلام"
 
@@ -681,14 +936,30 @@ msgstr "تمكين تشغيل الترجمة التلقائية"
 msgid "Enable remote recordings"
 msgstr "تمكين التسجيلات بالريموت"
 
+#, fuzzy
+msgid ""
+"Enable the debug output of EMC. The log file is saved in the 'EMC output directory'.\n"
+"ONLY ENABLE THIS FOR TROUBLESHOOTING!"
+msgstr "تمكين معلومات مسارات مركز مشغل الافلام"
+
+#, fuzzy
+msgid "End of the time window for the automatic restart."
+msgstr "إنهاء تشغيل النافذة تلقائيا"
+
 msgid "English"
 msgstr "الإنجليزية"
 
-msgid "Enter Name for Playlist"
-msgstr "ادخل أسم لقائمة التشغيل"
-
 msgid "Enter name for new directory:"
 msgstr "أدخل أسم للمسار الجديد:"
+
+msgid "Esperanto"
+msgstr ""
+
+msgid "Estonian"
+msgstr ""
+
+msgid "Ewe"
+msgstr ""
 
 msgid "Exist"
 msgstr "موجود"
@@ -701,11 +972,25 @@ msgstr "موجود: %s"
 msgid "F1-button"
 msgstr "زر التلفزيون"
 
+msgid "Faroese"
+msgstr ""
+
+msgid "Fijian"
+msgstr ""
+
+#, python-format
+msgid "File %s already exists!"
+msgstr ""
+
 msgid "File added to current Playlist."
 msgstr "تمت أضافه الملف إلى قائمه التشغيل الحالية."
 
 msgid "File exists in current Playlist."
 msgstr "الملف موجود في قائمه التشغيل الحالية."
+
+#, fuzzy
+msgid "File name of the debug log file."
+msgstr "اسم ملف الإخراج"
 
 msgid "File not available."
 msgstr "الملف غير متوفر."
@@ -738,8 +1023,23 @@ msgstr ""
 "توجد الملفات في قائمه التشغيل الحالية:\n"
 "%s"
 
+#, fuzzy
+msgid "Finished timers are removed from the timer list automatically."
+msgstr "التنظيف التلقائي لقائمة المؤقتات التلقائية"
+
 msgid "Finished watching percent"
 msgstr "الانتهاء من مشاهده النسبة المئوية"
+
+msgid "Finnish"
+msgstr ""
+
+#, fuzzy
+msgid "First audio language to be selected, if available."
+msgstr "لغة القناة الصوتية الرئيسية"
+
+#, fuzzy
+msgid "First subtitle language to be selected, if available."
+msgstr "لغة ترجمة القناة الرئيسية"
 
 msgid "Foldername:"
 msgstr "أسم المجلد:"
@@ -763,11 +1063,23 @@ msgstr "متوفر: "
 msgid "French"
 msgstr "الفرنسية"
 
+msgid "Fulah"
+msgstr ""
+
 msgid "GENERAL"
 msgstr "عام"
 
+msgid "Galician"
+msgstr ""
+
+msgid "Ganda"
+msgstr ""
+
 msgid "Genre:"
 msgstr "النوع:"
+
+msgid "Georgian"
+msgstr ""
 
 msgid "German"
 msgstr "الألمانية"
@@ -779,423 +1091,32 @@ msgstr "المسار المعطي %s غير موجود. الرجاء التغي�
 msgid "Go to trashcan"
 msgstr "أذهب إلى سلة المهملات"
 
+msgid "Greek, Modern (1453-)"
+msgstr ""
+
 msgid "Green"
 msgstr "أخضر"
 
 msgid "Grey"
 msgstr "رمادي"
 
-msgid "HELP_About"
-msgstr "المساعدة_ حول"
+msgid "Guarani"
+msgstr ""
 
-msgid "HELP_After file OPs only re-scan affected dirs"
-msgstr "المساعدة_حول الملفات التي تبحث عنها وتفحص المسارات"
+msgid "Gujarati"
+msgstr ""
 
-msgid "HELP_Age of finished movies in movie folder (days)"
-msgstr "المساعدة_ عمر الأفلام النهائية في مجلد الفيلم (الأيام)"
+msgid "Haitian Creole"
+msgstr ""
 
-msgid "HELP_Always save last played progress as marker"
-msgstr "المساعدة _ احفظ دائمًا آخر تقدم تم تشغيله كعلامة"
+msgid "Hausa"
+msgstr ""
 
-msgid "HELP_Automatic timers list cleaning"
-msgstr "المساعدة _ التنظيف التلقائي لقائمة المؤقتات التلقائية"
+msgid "Hebrew"
+msgstr ""
 
-msgid "HELP_Blue button function"
-msgstr "المساعدة _ وظائف الزر الازرق"
-
-msgid "HELP_Bouquet buttons behaviour"
-msgstr "المساعدة _ وظائف سلوك الباقات"
-
-msgid "HELP_Check for dead links"
-msgstr "المساعدة _ في التحقق من الروابط المعطوبة"
-
-msgid "HELP_Configure in etc/enigma2/emc-topdir.cfg"
-msgstr "المساعدة _ تهئية مسار etc/enigma2/emc-topdir.cfg"
-
-msgid "HELP_Cover background"
-msgstr "المساعدة _ خلفية الغلاف"
-
-msgid "HELP_Cover delay in ms"
-msgstr "المساعدة _ مدة ظهور الغلاف في الثانية"
-
-msgid "HELP_Cursor predictive move after selection"
-msgstr "المساعدة _ الانتقال التنبؤي بعد التحديد"
-
-msgid "HELP_Daily auto-start"
-msgstr "المساعدة _ تأخير بدء التشغيل"
-
-msgid "HELP_Daily cleanup time"
-msgstr "المساعدة _ حذف التوقيت اليومي"
-
-msgid "HELP_Date format"
-msgstr "المساعدة _ تهيئة التاريخ"
-
-msgid "HELP_Debug output file name"
-msgstr "المساعدة _ اسم ملف الإخراج"
-
-msgid "HELP_Default color highlighted"
-msgstr "المساعدة _ اللون الافتراضي للأفلام المشاهدة"
-
-msgid "HELP_Default color partially watched"
-msgstr "المساعدة _ اللون الافتراضي للفيلم الذي شاهدت منه جزئيا"
-
-msgid "HELP_Default color recording"
-msgstr "المساعدة _ اللون الافتراضي للأفلام المسجلة"
-
-msgid "HELP_Default color unwatched"
-msgstr "المساعدة _ اللون الافتراضي للأفلام الغير مشاهدة"
-
-msgid "HELP_Default color watched"
-msgstr "المساعدة _ اللون الافتراضي للفيلم الذي شاهدته"
-
-msgid "HELP_Delete validation"
-msgstr "المساعدة _ التحقق من المحذوف"
-
-msgid "HELP_Description field update delay"
-msgstr "المساعدة _ تأخير تحديث معلومات الفلم"
-
-msgid "HELP_Disable EMC"
-msgstr "المساعدة _ تعطيل مركز تشغيل الأفلام"
-
-msgid "HELP_Display directory reading text"
-msgstr "المساعدة _ عرض مسار النصوص المقروءه"
-
-msgid "HELP_Don't auto scan size of dirs from emc-noscan.cfg"
-msgstr "المساعدة _ لا للبحث التلقائي عن حجم المسارات من مركز تشغيل الأفلام - noscan.cfg"
-
-msgid "HELP_Download cutlist from Cutlist.at"
-msgstr "المساعدة _ تحميل القوائم المقطعة من قائمة الأجزاء المقطعة"
-
-msgid "HELP_Dynamic trashcan"
-msgstr "المساعدة _ دينامكية سلة المهملات"
-
-msgid "HELP_EMC always reload after open"
-msgstr "المساعدة _ دائما أعد تشغيل الأفلام بعد الفتح في مركز مشغل الافلام"
-
-msgid "HELP_EMC output directory"
-msgstr "المساعدة _ معلومات مسارات مركز مشغل الافلام"
-
-msgid "HELP_EMC path access limit"
-msgstr "المساعدة _ حد الوصول إلى مسار مركز مشغل الافلام"
-
-msgid "HELP_EMC re-open list after Movie end"
-msgstr "المساعدة _ إعادة فتح قائمة مركز مشغل الأفلام بعد إنتهاء الفلم"
-
-msgid "HELP_EMC re-open list after STOP-press"
-msgstr "المساعدة _ إعادة فتح قائمة مركز مشغل الأفلام بعد ضغط زر التوقف"
-
-msgid "HELP_Enable EMC debug output"
-msgstr "المساعدة _ تمكين معلومات مسارات مركز مشغل الافلام"
-
-msgid "HELP_Enable daily trashcan cleanup"
-msgstr "المساعدة _ تمكين تنظيف سلة المهملات بشكل يومي"
-
-msgid "HELP_Enable playback AC3-track first"
-msgstr "المساعدة _تمكين تشغيل الصوت الثلاثي-الصوت الأول"
-
-msgid "HELP_Enable playback auto-language selection"
-msgstr "المساعدة _ تمكين اللغة المختارة تلقائي في التسغيل"
-
-msgid "HELP_Enable playback auto-subtitling"
-msgstr "المساعدة _تمكين تشغيل الترجمة التلقائية"
-
-msgid "HELP_Enable remote recordings"
-msgstr "المساعدة _تمكين التسجيلات بالريموت"
-
-msgid "HELP_Fallback Cover"
-msgstr "المساعدة _ تراجع عن الغلاف"
-
-msgid "HELP_Finished watching percent"
-msgstr "المساعدة _ المشاهدة تظهر بالنسبة المئوية"
-
-msgid "HELP_Force standby after auto-start"
-msgstr "المساعدة _ الاستعداد بعد التشغيل التلقائي"
-
-msgid "HELP_Hide movies being deleted"
-msgstr "المساعدة _ إخفاء ملفات الأفلام المحذوفة"
-
-msgid "HELP_Hide movies being moved"
-msgstr "المساعدة _ نقل إخفاء الملفات المحذوفة"
-
-msgid "HELP_Horizontal alignment for count / size"
-msgstr "المساعدة _محاذاة أفقية للعد/ الحجم"
-
-msgid "HELP_Horizontal alignment for date"
-msgstr "المساعدة _المحاذاة الافقية حسب التاريخ"
-
-msgid "HELP_How many days files may remain in trashcan"
-msgstr "المساعدة _كم عدد الأيام التي تريد أن تبقى الملفات المحذوفة في سلة المهملات"
-
-msgid "HELP_Icon shown for initially unknown count / size"
-msgstr "المساعدة_الايقونة معروض للعد مجهول مبدئيًا / الحجم"
-
-msgid "HELP_Jump to first mark when playing movie"
-msgstr "المساعدة_القفز إلى أول علامة عند تشغيل الفيلم"
-
-msgid "HELP_Key period value (50-900)"
-msgstr "المساعدة_ قيمة المفتاح الرئيسي (50-900)"
-
-msgid "HELP_Key repeat value (250-900)"
-msgstr "المساعدة_ قيمة المفتاح الرئيسي (250-900)"
-
-msgid "HELP_Latest Recordings directory limit"
-msgstr "المساعدة_حدد مسار التسجيلات الاخيرة"
-
-msgid "HELP_Latest Recordings directory use emc-noscan.cfg"
-msgstr "المساعدة_ مسار التسجيلات الأخيرة المستخدمة في مركز مشغل الافلام-noscan.cfg"
-
-msgid "HELP_Leave Movie with Exit"
-msgstr "المساعدة_غادر الفلم مع الخروج"
-
-msgid "HELP_Limit file operations in dirs from emc-noscan.cfg"
-msgstr "المساعدة_الحد من عمليات الملف في المسارات من مركز مشغل الافلام-noscan.cfg"
-
-msgid "HELP_List entries to skip"
-msgstr "المساعدة_تخطي قائمة المدخلات"
-
-msgid "HELP_Listbox is skin able"
-msgstr "المساعدة_قائمة المربع حسب السكن المتوفر"
-
-msgid "HELP_Long Blue button function"
-msgstr "المساعدة _ الضغط على الزر الارزق مطولا لعرض وظائفه"
-
-msgid "HELP_Long Red button function"
-msgstr "المساعدة _ الضغط على الزر الاحمر مطولا لعرض وظائفه"
-
-msgid "HELP_Long Yellow button function"
-msgstr "المساعدة _ الضغط على الزر الاصفر مطولا لعرض وظائفه"
-
-msgid "HELP_LongInfo Button"
-msgstr "المساعدة_الضغط مطولا على زر المعلومات"
-
-msgid "HELP_Mark new recordings with a star"
-msgstr "المساعدة_ضع علامة نجمة على التسجيلات الجديدة"
-
-#, fuzzy
-msgid "HELP_Minimum file cache limit"
-msgstr "حد الحد الأدنى لذاكره التخزين المؤقت للملف (0 = كل شيء)"
-
-msgid "HELP_Move finished movies in trashcan"
-msgstr "المساعدة_أنقل الأفلام التي شاهدتها في سلة المهملات"
-
-msgid "HELP_Movie home at start"
-msgstr "المساعدة_تشغيل الصفحة الرئيسية للافلام"
-
-msgid "HELP_Movie home home path"
-msgstr "المساعدة_مسار الصفحة الرئيسية للافلام"
-
-msgid "HELP_Movie preview delay in ms"
-msgstr "المساعدة _ مدة تأخير عرض الفلم في الثانية"
-
-msgid "HELP_Movie preview offset in seconds"
-msgstr "المساعدة _ مدة تأخير إيقاف الفلم في الثانية"
-
-msgid "HELP_No resume below 10 seconds"
-msgstr "المساعدة_لا استئناف أقل من عشر ثواني"
-
-msgid "HELP_Own Path to movie picons"
-msgstr "المساعدة_ المسار الخاص بايقونات الافلام"
-
-msgid "HELP_Path to movie picons"
-msgstr "المساعدة_مسار ايقونات الافلام"
-
-msgid "HELP_Position movie picons"
-msgstr "المساعدة_مكان ايقونات الافلام"
-
-msgid "HELP_Preferred EPG language"
-msgstr "المساعدة_اللغة المفضلة لدليل البرامج الإلكترونية"
-
-msgid "HELP_Primary playback audio language"
-msgstr "المساعدة_لغة القناة الصوتية الرئيسية"
-
-msgid "HELP_Primary playback subtitle language"
-msgstr "المساعدة_لغة ترجمة القناة الرئيسية"
-
-msgid "HELP_Red button function"
-msgstr "المساعدة _ الضغط على الزر الاحمر لعرض وظائفه"
-
-msgid "HELP_Replace special chars in title"
-msgstr "المساعدة_ إستبدال الأحرف الخاصة في العنوان"
-
-msgid "HELP_Resolve links and show real path"
-msgstr "المساعدة_ حل الروابط وإظهار المسار الحقيقي لها"
-
-msgid "HELP_Rewind finished movies before playing"
-msgstr "المساعدة_ترجيع الفلم لاخر توقف شاهدتها قبل التشغيل"
-
-msgid "HELP_Scan for DVD structures"
-msgstr "المساعدة_ بحث في قواعد الدفيفدي"
-
-msgid "HELP_Scan for bluray structures"
-msgstr "المساعدة_ بحث في قواعد البلوراي"
-
-msgid "HELP_Scan for bluray structures in .iso"
-msgstr "المساعدة_ بحث في قواعد البلوراي في الايزو"
-
-msgid "HELP_Scan for movie structures"
-msgstr "المساعدة_ بحث في قواعد الافلام"
-
-msgid "HELP_Secondary playback audio language"
-msgstr "المساعدة_لغة القناة الصوتية الثانوية"
-
-msgid "HELP_Secondary playback subtitle language"
-msgstr "المساعدة_لغة ترجمة القناة الثانوية"
-
-msgid "HELP_Short watching percent"
-msgstr "المساعدة _ المشاهدة القصيرة بالنسبة المئوية"
-
-msgid "HELP_Show Bookmarks in movielist"
-msgstr "المساعدة_عرض العلامات المرجعية في قائمة الافلام"
-
-msgid "HELP_Show Cover"
-msgstr "المساعدة_ عرض الغلاف"
-
-msgid "HELP_Show Cut-Nr if exist"
-msgstr "المساعدة_عرض الملفات المتقطعة إن وجدت"
-
-msgid "HELP_Show EMC in extensions menu"
-msgstr "المساعدة_عرض قائمة الملحقات في مركز مشغل الافلام"
-
-msgid "HELP_Show EMC in main menu"
-msgstr "المساعدة_عرض مركز مشغل الأفلام في القائمة الرئيسية"
-
-msgid "HELP_Show Latest Recordings directory"
-msgstr "المساعدة_عرض مسار التسجيلات الاخيرة"
-
-msgid "HELP_Show Movie Format"
-msgstr "المساعدة _ عرض ضيغة الفلم"
-
-msgid "HELP_Show Path if no extended description available"
-msgstr "المساعدة_ عرض مسار إذا لم يكن هناك وصف مطول متوفر"
-
-msgid "HELP_Show VLC directory"
-msgstr "المساعدة_عرض مسار مشغل الافلام"
-
-msgid "HELP_Show audio metadata"
-msgstr "المساعدة_عرض البيانات الصوتية"
-
-msgid "HELP_Show directories"
-msgstr "المساعدة_عرض المسارات"
-
-msgid "HELP_Show directories information"
-msgstr "المساعدة_عرض معلومات المسارات"
-
-msgid "HELP_Show directories within movielist"
-msgstr "المساعدة_عرض المسارات داخل قائمة الافلام"
-
-msgid "HELP_Show directory size in skin"
-msgstr "المساعدة_عرض حجم المسارات في السكن"
-
-msgid "HELP_Show experimental options"
-msgstr "المساعدة_عرض الخيارات التجريبية"
-
-msgid "HELP_Show link arrow"
-msgstr "المساعدة_عرض سهم على الروابط"
-
-msgid "HELP_Show message if file added to playlist"
-msgstr "المساعدة_عرض رسالة إذا أضفت الملف في قائمة التشغيل"
-
-msgid "HELP_Show movie icons"
-msgstr "المساعدة_عرض ايقونة الفلم"
-
-msgid "HELP_Show movie picons"
-msgstr "المساعدة_عرض بايقونة الفلم"
-
-msgid "HELP_Show movie preview"
-msgstr "المساعدة_عرض مشاهدة الفلم"
-
-msgid "HELP_Show movie progress"
-msgstr "المساعدة_عرض علامة تقدم  الفلم"
-
-msgid "HELP_Show plugin config in extensions menu"
-msgstr "المساعدة_عرض إضافة الاعدادات في قائمة الملحقات"
-
-msgid "HELP_Show real length of running records"
-msgstr "المساعدة_ عرض الطول الحقيقي للسجلات قيد التشغيل"
-
-msgid "HELP_Show symlinks"
-msgstr "المساعدة_عرض الروابط الرمزية"
-
-msgid "HELP_Show trashcan directory"
-msgstr "المساعدة _ عرض مسار سلة المهملات"
-
-msgid "HELP_Sort mode at startup"
-msgstr "المساعدة_وضع الفرز عند بدء التشغيل"
-
-msgid "HELP_Start EMC with"
-msgstr "المساعدة_تشغيل مركز مشغل الأفلام مع"
-
-msgid "HELP_Style for original EMC-skin (needs reopen)"
-msgstr "المساعدة_الشكل الأصلي لمركز مشغل الأفلام - السكن (تحتاج إعادة فتحه)"
-
-msgid "HELP_Tertiary playback audio language"
-msgstr "المساعدة_لغة القناة الصوتية الثالثة"
-
-msgid "HELP_Tertiary playback subtitle language"
-msgstr "المساعدة_لغة ترجمة القناة الثالثة"
-
-msgid "HELP_Text shown for initially unknown count and size"
-msgstr "المساعدة_الايقونة معروض للعد مجهول مبدئيًا / الحجم"
-
-msgid "HELP_Text shown for initially unknown directory size"
-msgstr "المساعدة_الايقونة معروض للعد مجهول مبدئيًا / الحجم"
-
-msgid "HELP_Text shown for initially unknown file count"
-msgstr "المساعدة_الايقونة معروض للعد مجهول مبدئيًا / الحجم"
-
-msgid "HELP_Trashcan enable"
-msgstr "المساعدة _ تفعيل سلة المهملات"
-
-msgid "HELP_Trashcan path"
-msgstr "المساعدة _ مسار سلة المهملات"
-
-msgid "HELP_Try to load extra title and more from .meta files"
-msgstr "المساعدة_إعادة تحميل عنوان اضافيه وأكثر من الملفات. الفوقية"
-
-msgid "HELP_Try to load titles from .eit files"
-msgstr "المساعدة_إعادة تحميل عنوان اضافيه وأكثر من الملفات"
-
-msgid "HELP_Try to load titles from .meta files"
-msgstr "المساعدة_إعادة تحميل عنوان اضافيه الملفات من الاعلى"
-
-msgid "HELP_Use cache for files and directories"
-msgstr "المساعدة_أستخدم الذاكرة المؤقتة للملفات والمسارات"
-
-msgid "HELP_Use original EMC-skin (needs reopen)"
-msgstr "المساعدة_الأصلي لمركز مشغل الأفلام - السكن (تحتاج إعادة فتحه)"
-
-msgid "HELP_Wake device when entering dir from emc-noscan.cfg"
-msgstr "المساعدة_جهاز تنبيه عند دخول المسار من مركز مشغل الافلام"
-
-msgid "HELP_Yellow button function"
-msgstr "المساعدة_وظائف الزر الافر"
-
-msgid "HELP_Zap to channel after record EOF"
-msgstr "المساعدة_أنتقل إلى القناة بعد التسجيل"
-
-msgid "HELP_auto-start window begin"
-msgstr "المساعدة_بدء تشغيل النافذة تلقائيا"
-
-msgid "HELP_auto-start window end"
-msgstr "المساعدة_إنهاء تشغيل النافذة تلقائيا"
-
-msgid "HELP_cfghide_enable"
-msgstr "المساعدة_تفعيل إخفاء ملف السي في جي"
-
-msgid "HELP_cfgscan_suppress"
-msgstr "المساعدة_البحث عن ملفات سي في جي المخفية"
-
-msgid "HELP_hide_MiniTV"
-msgstr "المساعدة_ إخفاء التلفزيون المصغر"
-
-msgid "HELP_hide_MiniTV cover"
-msgstr "المساعدة_ إخفاء غلاف التلفزيون المصغر"
-
-msgid "HELP_hide_MiniTV_method"
-msgstr "المساعدة_طريقة إخفاء التلفزيون المصغر"
-
-msgid "HELP_scan_linked"
-msgstr "المساعدة_ البحث عن الروابط"
+msgid "Herero"
+msgstr ""
 
 msgid "Hide Cover"
 msgstr "إخفاء الغلاف"
@@ -1214,6 +1135,22 @@ msgstr "إخفاء الأفلام التي يتم حذفها"
 
 msgid "Hide movies being moved"
 msgstr "إخفاء الأفلام التي يتم نقلها"
+
+#, fuzzy
+msgid "Hide the MiniTV in the background while a cover is shown."
+msgstr "إخفاء غلاف التلفزيون المصغر"
+
+#, fuzzy
+msgid ""
+"Hide the files and directories listed in '/etc/enigma2/emc-hide.cfg'.\n"
+"Changing this setting requires a GUI restart!"
+msgstr "تفعيل إخفاء ملف السي في جي"
+
+msgid "Hindi"
+msgstr ""
+
+msgid "Hiri Motu"
+msgstr ""
 
 msgid "HomeEnd"
 msgstr "نهاية الصفحة الرئيسية"
@@ -1241,6 +1178,9 @@ msgstr ""
 "كيفيه نقل الملفات: \n"
 "حدد بعض الأفلام مع زر الفيديو ، وتحريك المؤشر علي راس الدليل الوجهة والصحافة الصفراء."
 
+msgid "Hungarian"
+msgstr ""
+
 msgid "IMDBSearch / EMC-TMDBInfo / TMDBInfo / TMBDInfo / CSFDInfo"
 msgstr "IMDBSearch / EMC-TMDBInfo / TMDBInfo / TMBDInfo / CSFDInfo"
 
@@ -1250,14 +1190,73 @@ msgstr "قاعدة بيانات الأفلام على الإنترنت"
 msgid "IMDb Search"
 msgstr "البحث في قاعدة بيانات معلومات الأفلام على الإنترنت"
 
+msgid "Icelandic"
+msgstr ""
+
 msgid "Icon shown for initially unknown count / size"
 msgstr "الايقونة معروض للعد مجهول مبدئيًا / الحجم"
+
+msgid "Ido"
+msgstr ""
+
+#, fuzzy
+msgid "If movies are played with a distorted aspect ratio, it can help not to stop live TV but to reduce the MiniTV to a single pixel."
+msgstr "طريقة إخفاء التلفزيون المصغر"
+
+#, fuzzy
+msgid "If the end of a running recording is reached during playback, e.g. by fast forward or by skipping, EMC is closed and the live channel of the recording is shown."
+msgstr "أنتقل إلى القناة بعد التسجيل"
+
+#, fuzzy
+msgid ""
+"If the receiver restarts during a recording, the recording is continued in a new file with a number at the end of the file name.\n"
+"With this option the number is appended to the title."
+msgstr "عرض الملفات المتقطعة إن وجدت"
+
+msgid "Igbo"
+msgstr ""
+
+#, fuzzy
+msgid ""
+"Ignore a resume position within the first 10 seconds.\n"
+"If playback is stopped during the first 10 seconds, no resume is offered the next time."
+msgstr "لا استئناف أقل من عشر ثواني"
+
+msgid "Indonesian"
+msgstr ""
 
 msgid "Information"
 msgstr "معلومات"
 
+msgid "Interlingua (International Auxiliary Language Association)"
+msgstr ""
+
+msgid "Interlingue"
+msgstr ""
+
+msgid "Inuktitut"
+msgstr ""
+
+msgid "Inupiaq"
+msgstr ""
+
+msgid "Irish"
+msgstr ""
+
 msgid "Italian"
 msgstr "الايطالية"
+
+msgid "Japanese"
+msgstr ""
+
+msgid "Javanese"
+msgstr ""
+
+#, fuzzy
+msgid ""
+"Jump automatically to the first marker if it is located at the beginning of the recording.\n"
+"(This can help to skip the lead time automatically.)"
+msgstr "القفز إلى أول علامة عند تشغيل الفيلم"
 
 msgid "Jump to first mark when playing movie"
 msgstr "القفز إلى أول علامة عند تشغيل الفيلم"
@@ -1265,17 +1264,68 @@ msgstr "القفز إلى أول علامة عند تشغيل الفيلم"
 msgid "KEYMAPPING"
 msgstr "خريطة المفاتيح"
 
+msgid "Kalaallisut"
+msgstr ""
+
+msgid "Kannada"
+msgstr ""
+
+msgid "Kanuri"
+msgstr ""
+
+msgid "Kashmiri"
+msgstr ""
+
+msgid "Kazakh"
+msgstr ""
+
+#, fuzzy
+msgid ""
+"Keep the content of directories that were already read in memory.\n"
+"The movie list opens faster and sleeping disks are not woken up."
+msgstr "أستخدم الذاكرة المؤقتة للملفات والمسارات"
+
 msgid "Key period value (50-900)"
 msgstr "قيمه الفترة الاساسيه (50-900)"
 
 msgid "Key repeat value (250-900)"
 msgstr "القيمة الرئيسية للتكرار (250-900)"
 
+msgid "Khmer"
+msgstr ""
+
+msgid "Kikuyu"
+msgstr ""
+
+msgid "Kinyarwanda"
+msgstr ""
+
+msgid "Kirghiz"
+msgstr ""
+
+msgid "Komi"
+msgstr ""
+
+msgid "Kongo"
+msgstr ""
+
+msgid "Korean"
+msgstr ""
+
+msgid "Kuanyama"
+msgstr ""
+
+msgid "Kurdish"
+msgstr ""
+
 msgid "LANGUAGE"
 msgstr "اللغـة"
 
 msgid "Language:"
 msgstr "اللغة:"
+
+msgid "Lao"
+msgstr ""
 
 msgid "Last played movie/playlist not available..."
 msgstr "آخر تشغيل الفيلم/قائمه التشغيل غير متوفرة..."
@@ -1292,8 +1342,18 @@ msgstr "مسار أخر التسجيلات"
 msgid "Latest Recordings directory use emc-noscan.cfg"
 msgstr "مسار التسجيلات الأخيرة المستخدمة في مركز مشغل الافلام-noscan.cfg"
 
+msgid "Latin"
+msgstr ""
+
+msgid "Latvian"
+msgstr ""
+
 msgid "Leave Movie with Exit"
 msgstr "غادر الفلم مع الخروج"
+
+#, fuzzy
+msgid "Leave out the directories listed in '/etc/enigma2/emc-noscan.cfg' when the 'Latest Recordings' directory is created."
+msgstr "مسار التسجيلات الأخيرة المستخدمة في مركز مشغل الافلام-noscan.cfg"
 
 msgid "Light green"
 msgstr "اخضر فاتح"
@@ -1307,17 +1367,38 @@ msgstr "برتقالي فاتح"
 msgid "Light red"
 msgstr "احمر فاتح"
 
+msgid "Limburgish"
+msgstr ""
+
 msgid "Limit file operations in dirs from emc-noscan.cfg"
 msgstr "الحد من عمليات الملف في المسارات من مركز مشغل الافلام-noscan.cfg"
 
+#, fuzzy
+msgid ""
+"Limits how far you can navigate up from 'Movie home' in the directory tree.\n"
+"With 'Directory up' in the EMC menu it is still possible to go beyond this limit."
+msgstr "حد الوصول إلى مسار مركز مشغل الافلام"
+
+msgid "Lingala"
+msgstr ""
+
 msgid "Link"
 msgstr "رابط"
+
+#, fuzzy
+msgid ""
+"Links are resolved and the real path is shown as extended description.\n"
+"Disable this option if you have problems with the spinner or with a NAS being woken up."
+msgstr "حل الروابط وإظهار المسار الحقيقي لها"
 
 msgid "List entries to skip"
 msgstr "تخطي قائمة المدخلات"
 
 msgid "Listbox is skin able"
 msgstr "قائمة المربع حسب السكن المتوفر"
+
+msgid "Lithuanian"
+msgstr ""
 
 msgid "Load Genre:"
 msgstr "تحميل النوع:"
@@ -1333,6 +1414,10 @@ msgstr "تحميل وقت التشغيل:"
 
 msgid "Load Vote:"
 msgstr "تحميل التصويت:"
+
+#, fuzzy
+msgid "Load additional information for the title, e.g. the episode title, from the .meta file."
+msgstr "إعادة تحميل عنوان اضافيه وأكثر من الملفات. الفوقية"
 
 msgid "Load default settings will overwrite all settings, really load them?"
 msgstr "تحميل الإعدادات الافتراضية سوف الكتابة فوق كافة الإعدادات ، حقا تحميلها ؟"
@@ -1355,17 +1440,67 @@ msgstr "وظيفة الزر الأصفر المطول"
 msgid "LongInfo Button"
 msgstr "زر المعلومات المطول"
 
+msgid "Luba-Katanga"
+msgstr ""
+
+msgid "Luxembourgish"
+msgstr ""
+
 msgid "MM/DD HH:MM"
 msgstr "MM/DD HH:MM"
 
+msgid "MOVIE HOME"
+msgstr ""
+
+msgid "MOVIE LIST"
+msgstr ""
+
+msgid "Macedonian"
+msgstr ""
+
+msgid "Malagasy"
+msgstr ""
+
+msgid "Malay"
+msgstr ""
+
+msgid "Malayalam"
+msgstr ""
+
+msgid "Maltese"
+msgstr ""
+
 msgid "Manage Cover"
 msgstr "إدارة الغلاف"
+
+msgid "Manx"
+msgstr ""
+
+msgid "Maori"
+msgstr ""
+
+msgid "Marathi"
+msgstr ""
 
 msgid "Mark all movies"
 msgstr "وضع علامة علي جميع الأفلام"
 
 msgid "Mark new recordings with a star"
 msgstr "وضع علامة علي التسجيلات الجديدة بنجمه"
+
+#, fuzzy
+msgid "Mark recordings that are less than one day old and have not been watched yet with a star."
+msgstr "ضع علامة نجمة على التسجيلات الجديدة"
+
+msgid "Marshallese"
+msgstr ""
+
+#, fuzzy
+msgid "Maximum age of the recordings shown in the 'Latest Recordings' directory."
+msgstr "حدد مسار التسجيلات الاخيرة"
+
+msgid "Menu"
+msgstr ""
 
 msgid "Method of hiding MiniTV"
 msgstr "طريقة إخفاء التلفزيون المصغر"
@@ -1375,6 +1510,12 @@ msgstr "حد الحد الأدنى لذاكره التخزين المؤقت لل
 
 msgid "Minutes"
 msgstr "دقائق"
+
+msgid "Miscellaneous languages"
+msgstr ""
+
+msgid "Mongolian"
+msgstr ""
 
 msgid "Month"
 msgstr "شهر"
@@ -1393,6 +1534,10 @@ msgstr "نقل ملف"
 
 msgid "Move Files"
 msgstr "نقل الملفات"
+
+#, fuzzy
+msgid "Move all watched recordings in 'Movie home' and its subdirectories to the trashcan when they have reached the age specified below."
+msgstr "أنقل الأفلام التي شاهدتها في سلة المهملات"
 
 msgid "Move cursor down"
 msgstr "تحريك المؤشر لأسفل"
@@ -1487,11 +1632,27 @@ msgstr "الأفلام"
 msgid "Movietitle:"
 msgstr "عنوان الفلم:"
 
+msgid "Multiple languages"
+msgstr ""
+
 msgid "N/A"
 msgstr "غير موجود"
 
-msgid "Next auto-start in "
-msgstr "التالي تشغيل تلقائي في "
+msgid "Nauru"
+msgstr ""
+
+msgid "Navajo"
+msgstr ""
+
+msgid "Ndonga"
+msgstr ""
+
+msgid "Nepali"
+msgstr ""
+
+#, python-format
+msgid "Next auto-start in %(hours)d h %(minutes)d min"
+msgstr "التالي تشغيل تلقائي في %(hours)d h %(minutes)d min"
 
 msgid "No"
 msgstr "لا"
@@ -1499,9 +1660,6 @@ msgstr "لا"
 #, python-format
 msgid "No Cover: %s"
 msgstr "لايوجد غلاف: %s"
-
-msgid "No DVD-Player found!"
-msgstr "لم يتم العثور علي مشغل دفيفدي!"
 
 msgid "No Movies found!"
 msgstr "لم يتم العثور علي أفلام!"
@@ -1511,6 +1669,9 @@ msgstr "لا توجد مجموعه وظائف..."
 
 msgid "No limit"
 msgstr "لا يوجد حد"
+
+msgid "No linguistic content"
+msgstr ""
 
 msgid "No override"
 msgstr "لا تجاوز"
@@ -1524,20 +1685,60 @@ msgstr "لم يتم العثور على الملفات الفاسدة."
 msgid "No script operation for VLC streams."
 msgstr ""
 
+msgid "North Ndebele"
+msgstr ""
+
+msgid "Northern Sami"
+msgstr ""
+
+msgid "Norwegian"
+msgstr ""
+
+msgid "Norwegian Bokmål"
+msgstr ""
+
+msgid "Norwegian Nynorsk"
+msgstr ""
+
 msgid "Not all timers have been stopped. Modify them with the timer editor."
 msgstr "لم يتم إيقاف كافة أجهزه ضبط التوقيت. تعديلها مع محرر جهاز ضبط الوقت."
 
 msgid "Nothing was found !"
 msgstr "لم يتم العثور علي شيء!"
 
-msgid "OSError - please reload list (EMC menu)"
-msgstr "Oserror--يرجى تحديث قائمه (ضبط مركز مشغل الافلام)"
+#, fuzzy
+msgid "Number of days files remain in the trashcan before they are deleted permanently."
+msgstr "كم عدد الأيام التي تريد أن تبقى الملفات المحذوفة في سلة المهملات"
+
+#, fuzzy
+msgid "Number of days watched recordings remain in 'Movie home' before they are moved to the trashcan."
+msgstr "عمر الأفلام النهائية في مجلد الفيلم (الأيام)"
+
+#, fuzzy
+msgid ""
+"Number of list entries the bouquet buttons jump over at once.\n"
+"Only used when 'Bouquet buttons behaviour' is set to 'Skip'."
+msgstr "تخطي قائمة المدخلات"
 
 msgid "OTHER"
 msgstr "أخرى"
 
+msgid "Occitan (post 1500); Provençal"
+msgstr ""
+
 msgid "Off"
 msgstr "لا يعمل"
+
+msgid "Ojibwa"
+msgstr ""
+
+#, fuzzy
+msgid "Once a day EMC deletes the files that have been in the trashcan longer than specified below."
+msgstr "تمكين تنظيف سلة المهملات بشكل يومي"
+
+#, fuzzy
+msgid "Only directories with more entries than specified here are kept in the cache."
+msgstr "حد الحد الأدنى لذاكره التخزين المؤقت للملف (0 = كل شيء)"
 
 msgid "Open"
 msgstr "لا يمكن فتح صوره داخل صوره"
@@ -1557,11 +1758,33 @@ msgstr "فتح قائمة المؤقت"
 msgid "Open menu"
 msgstr "فتح الضبط"
 
+#, fuzzy
+msgid "Opens the About dialog box."
+msgstr "حول"
+
 msgid "Orange"
 msgstr "برتقالي"
 
+msgid "Oriya"
+msgstr ""
+
+msgid "Oromo"
+msgstr ""
+
+msgid "Ossetian; Ossetic"
+msgstr ""
+
 msgid "Own Path to movie picons"
 msgstr "المسار الخاص بايقونات الافلام"
+
+msgid "PLAYBACK"
+msgstr ""
+
+msgid "Pali"
+msgstr ""
+
+msgid "Panjabi"
+msgstr ""
 
 msgid "Path to movie picons"
 msgstr "مسار ايقونات الافلام"
@@ -1569,11 +1792,26 @@ msgstr "مسار ايقونات الافلام"
 msgid "Percent (%)"
 msgstr "نسبه مئوية (%)"
 
+#, fuzzy
+msgid ""
+"Percentage from which a movie counts as partially watched.\n"
+"The color of the progress display changes then."
+msgstr "المشاهدة القصيرة بالنسبة المئوية"
+
+#, fuzzy
+msgid ""
+"Percentage from which a movie counts as watched.\n"
+"The color of the progress display changes then."
+msgstr "المشاهدة تظهر بالنسبة المئوية"
+
 msgid "Performance"
 msgstr "الاداء"
 
 msgid "Permanently delete all files in trashcan?"
 msgstr "بشكل دائم حذف جميع التسجيلات في سلة المهملات؟"
+
+msgid "Persian"
+msgstr ""
 
 msgid "Play All"
 msgstr "تشغيل الكل"
@@ -1596,6 +1834,14 @@ msgstr "تشغيل عشوائي لقائمة التشغيل الحالية"
 msgid "Play selected movie(s)"
 msgstr "تشغيل الفلم المحدد"
 
+#, fuzzy
+msgid "Play the selected recording in the MiniTV after the delay set below."
+msgstr "عرض مشاهدة الفلم"
+
+#, fuzzy
+msgid "Playback can be stopped with the EXIT button in addition to the STOP button."
+msgstr "غادر الفلم مع الخروج"
+
 msgid "Playlist Options"
 msgstr "خيارات قائمه التشغيل"
 
@@ -1614,14 +1860,21 @@ msgstr ""
 "\n"
 "محاولة حفظ قائمه التشغيل باسم آخر ؟"
 
+msgid "Plugin not found!"
+msgstr ""
+
+msgid "Polish"
+msgstr ""
+
 msgid "Portuguese"
 msgstr "البرتقالية"
 
 msgid "Position movie picons"
 msgstr "مكان ايقونات الافلام"
 
-msgid "Preferred EPG language"
-msgstr "اللغة المفضلة لدليل البرامج الإلكترونية"
+#, fuzzy
+msgid "Prefer AC3 tracks when an audio track is selected automatically."
+msgstr "تمكين تشغيل الصوت الثلاثي-الصوت الأول"
 
 msgid "Preferred cover resolution (if possible):"
 msgstr "الدقة المفضلة للغلاف (إن وجدت)"
@@ -1649,6 +1902,12 @@ msgstr "ترتيب أبجدي التقدم تنازليا (ب+)"
 
 msgid "ProgressBar"
 msgstr "شريط التقدم"
+
+msgid "Pushto"
+msgstr ""
+
+msgid "Quechua"
+msgstr ""
 
 msgid "REC"
 msgstr ""
@@ -1719,6 +1978,10 @@ msgstr "أعاده تسميه الأفلام المحددة"
 msgid "Replace special chars in title"
 msgstr "إستبدال الأحرف الخاصة في العنوان"
 
+#, fuzzy
+msgid "Replace underscores and dots in titles with spaces."
+msgstr "إستبدال الأحرف الخاصة في العنوان"
+
 msgid "Reset marker from selected movie(s)"
 msgstr "أعاده تعيين العلامة من الفيلم (الأفلام) المحددة"
 
@@ -1736,14 +1999,38 @@ msgstr "إستئناف العرض"
 msgid "Rewind finished movies before playing"
 msgstr "ترجيع الفلم لاخر توقف شاهدتها قبل التشغيل"
 
+msgid "Romanian"
+msgstr ""
+
+msgid "Romansh"
+msgstr ""
+
+msgid "Rundi"
+msgstr ""
+
 msgid "Runtime:"
 msgstr "وقت التشغيل:"
+
+msgid "Russian"
+msgstr ""
 
 msgid "SINGLE COVER-SEARCH"
 msgstr ""
 
 msgid "SKIN-SETTINGS"
 msgstr "إعدادات السكن"
+
+msgid "Samoan"
+msgstr ""
+
+msgid "Sango"
+msgstr ""
+
+msgid "Sanskrit"
+msgstr ""
+
+msgid "Sardinian"
+msgstr ""
 
 msgid "Save"
 msgstr "حفظ"
@@ -1756,6 +2043,11 @@ msgstr "حفظ قائمه التشغيل الحالية"
 
 msgid "Save description to movie.txt file:"
 msgstr "حفظ وصف الفلم في ملف نصوص:"
+
+msgid ""
+"Save title, description and length of the recordings in a file on the receiver.\n"
+"This way large directories, especially on network shares, open quickly even after a restart."
+msgstr ""
 
 msgid "Scan for DVD structures"
 msgstr "بحث في قواعد الدفيفدي"
@@ -1772,8 +2064,17 @@ msgstr "بحث في قواعد الافلام"
 msgid "Scan linked folders"
 msgstr "بحث روابط المجلدات"
 
+msgid "Scottish Gaelic"
+msgstr ""
+
 msgid "Search"
 msgstr "بحث"
+
+#, fuzzy
+msgid ""
+"Search .iso files for Blu-ray structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr "بحث في قواعد البلوراي في الايزو"
 
 #, fuzzy
 msgid "Search Results per Search Site (without counting cover range):"
@@ -1781,6 +2082,24 @@ msgstr " (دون احتساب مساحة غلاف الفلم("
 
 msgid "Search Results per Search Site:"
 msgstr "نتائج البحث لكل موقع بحث :"
+
+#, fuzzy
+msgid ""
+"Search directories for Blu-ray structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr "بحث في قواعد البلوراي"
+
+#, fuzzy
+msgid ""
+"Search directories for DVD structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr "بحث في قواعد الدفيفدي"
+
+#, fuzzy
+msgid ""
+"Search directories for movie structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr "بحث في قواعد الافلام"
 
 msgid "Search filter for matching existing terms in the title:"
 msgstr "فلتر البحث لمطابقه المصطلحات الموجودة في العنوان:"
@@ -1794,6 +2113,14 @@ msgstr "البحث عن %s"
 
 msgid "Searching..."
 msgstr "البحث..."
+
+#, fuzzy
+msgid "Second audio language to be selected, if available."
+msgstr "لغة القناة الصوتية الثانوية"
+
+#, fuzzy
+msgid "Second subtitle language to be selected, if available."
+msgstr "لغة ترجمة القناة الثانوية"
 
 msgid "Secondary playback audio language"
 msgstr "لغة القناة الصوتية الثانوية"
@@ -1810,11 +2137,116 @@ msgstr "التقديم إلى الأمام"
 msgid "Select Location"
 msgstr "أختار الموقع"
 
+#, fuzzy
+msgid "Select in which situations the MiniTV is hidden."
+msgstr "إخفاء التلفزيون المصغر"
+
+#, fuzzy
+msgid "Select the audio track automatically by the languages set below."
+msgstr "تمكين اللغة المختارة تلقائي في التسغيل"
+
+#, fuzzy
+msgid "Select the background of the cover."
+msgstr "خلفية الغلاف"
+
+#, fuzzy
+msgid "Select the button that opens EMC."
+msgstr "تشغيل مركز مشغل الأفلام مع"
+
+#, fuzzy
+msgid "Select the directory for the debug log file."
+msgstr "معلومات مسارات مركز مشغل الافلام"
+
+#, fuzzy
+msgid "Select the format of the date shown for each recording in the movie list, or hide the date."
+msgstr "تهيئة التاريخ"
+
+#, fuzzy
+msgid ""
+"Select the layout of the original EMC skin.\n"
+"EMC has to be reopened afterwards."
+msgstr "الشكل الأصلي لمركز مشغل الأفلام - السكن (تحتاج إعادة فتحه)"
+
+#, fuzzy
+msgid "Select the sort order of the movie list when EMC is started."
+msgstr "وضع الفرز عند بدء التشغيل"
+
+#, fuzzy
+msgid "Select the subtitles automatically by the languages set below."
+msgstr "تمكين تشغيل الترجمة التلقائية"
+
+#, fuzzy
+msgid "Select what the bouquet buttons do in the movie list: jump to the beginning or end of the list, skip a number of entries or change the folder."
+msgstr "وظائف سلوك الباقات"
+
+#, fuzzy
+msgid "Select what the receiver does automatically once a day."
+msgstr "تأخير بدء التشغيل"
+
+#, fuzzy
+msgid ""
+"Select when EMC checks for dead links.\n"
+"Fewer checks help to keep external disks in standby, but files that no longer exist may still be shown."
+msgstr "في التحقق من الروابط المعطوبة"
+
+#, fuzzy
+msgid "Select where the picons are shown."
+msgstr "مكان ايقونات الافلام"
+
+#, fuzzy
+msgid "Select whether number, size or description of the directories and the trashcan are aligned left, centered or right."
+msgstr "محاذاة أفقية للعد/ الحجم"
+
+#, fuzzy
+msgid "Select whether the date is aligned left, centered or right."
+msgstr "المحاذاة الافقية حسب التاريخ"
+
+#, fuzzy
+msgid "Select which bookmarks are shown in the movie list."
+msgstr "عرض العلامات المرجعية في قائمة الافلام"
+
+msgid "Serbian"
+msgstr ""
+
 msgid "Set path to save the folder Cover:"
 msgstr "تعيين مسار لحفظ مجلد للاغلفة:"
 
 msgid "Set permanent sort"
 msgstr "تعيين نوع دائم"
+
+#, fuzzy
+msgid ""
+"Set the path of the trashcan.\n"
+"If the trashcan is enabled, deleted files are moved to this directory."
+msgstr "مسار سلة المهملات"
+
+#, fuzzy
+msgid "Set the path of your 'Movie home' directory."
+msgstr "مسار الصفحة الرئيسية للافلام"
+
+#, fuzzy
+msgid "Set the path where the picons are stored."
+msgstr "مسار ايقونات الافلام"
+
+#, fuzzy
+msgid "Sets the default color for partially watched movies."
+msgstr "اللون الافتراضي للفيلم الذي شاهدت منه جزئيا"
+
+#, fuzzy
+msgid "Sets the default color for running recordings."
+msgstr "اللون الافتراضي للأفلام المسجلة"
+
+#, fuzzy
+msgid "Sets the default color for the highlighted movie."
+msgstr "اللون الافتراضي للأفلام المشاهدة"
+
+#, fuzzy
+msgid "Sets the default color for unwatched movies."
+msgstr "اللون الافتراضي للأفلام الغير مشاهدة"
+
+#, fuzzy
+msgid "Sets the default color for watched movies."
+msgstr "اللون الافتراضي للفيلم الذي شاهدته"
 
 msgid "Settings have been Saved."
 msgstr "تم حفظ الإعدادات."
@@ -1824,6 +2256,9 @@ msgstr "الضبـط"
 
 msgid "Setup open"
 msgstr "فتح الاعداد"
+
+msgid "Shona"
+msgstr ""
 
 msgid "Short watching percent"
 msgstr "المشاهدة القصيرة بالنسبة المئوية"
@@ -1855,8 +2290,42 @@ msgstr "عرض مسار إذا لم يكن هناك وصف مطول متوفر"
 msgid "Show VLC directory"
 msgstr "عرض مسار مشغل الافلام"
 
+#, fuzzy
+msgid "Show a VLC directory if the VLC player plugin is installed."
+msgstr "عرض مسار مشغل الافلام"
+
+#, fuzzy
+msgid "Show a default cover if no cover is available."
+msgstr "تراجع عن الغلاف"
+
+#, fuzzy
+msgid "Show a matching icon in front of each recording in the movie list."
+msgstr "عرض ايقونة الفلم"
+
+#, fuzzy
+msgid "Show a message whether a file could be added to the playlist or not."
+msgstr "عرض رسالة إذا أضفت الملف في قائمة التشغيل"
+
+#, fuzzy
+msgid ""
+"Show a virtual directory with the latest recordings in 'Movie home'.\n"
+"It also contains the recordings from the subdirectories of 'Movie home'."
+msgstr "عرض مسار التسجيلات الاخيرة"
+
+#, fuzzy
+msgid "Show an arrow for symlinks."
+msgstr "عرض سهم على الروابط"
+
+#, fuzzy
+msgid "Show an icon instead of the text as long as the number of files and/or the used disk space of a directory are not known yet."
+msgstr "الايقونة معروض للعد مجهول مبدئيًا / الحجم"
+
 msgid "Show audio metadata"
 msgstr "عرض البيانات الصوتية"
+
+#, fuzzy
+msgid "Show covers if available."
+msgstr "عرض الغلاف"
 
 msgid "Show current Playlist"
 msgstr "عرض قائمة التشغيل الحالية"
@@ -1879,8 +2348,18 @@ msgstr "عرض معلومات الحدث"
 msgid "Show experimental options"
 msgstr "عرض الخيارات التجريبية"
 
+#, fuzzy
+msgid "Show experimental options that prevent devices (hard disks, NAS) from being woken up."
+msgstr "عرض الخيارات التجريبية"
+
 msgid "Show fallback cover"
 msgstr "تراجع عن الغلاف"
+
+#, fuzzy
+msgid ""
+"Show how much of a recording was watched, as a progress bar or in percent.\n"
+"With 'Movie Color' the progress is only shown by the color of the icon and the text."
+msgstr "عرض علامة تقدم  الفلم"
 
 msgid "Show info at the bottom"
 msgstr "عرض المعلومات في الجزء السفلي"
@@ -1912,6 +2391,30 @@ msgstr "عرض مشاهدة الفلم"
 msgid "Show movie progress"
 msgstr "عرض علامة تقدم  الفلم"
 
+#, fuzzy
+msgid ""
+"Show or hide EMC in the extensions menu.\n"
+"The extensions menu is normally opened with the blue button."
+msgstr "عرض قائمة الملحقات في مركز مشغل الافلام"
+
+#, fuzzy
+msgid "Show or hide EMC in the main menu."
+msgstr "عرض مركز مشغل الأفلام في القائمة الرئيسية"
+
+#, fuzzy
+msgid "Show or hide directories in the movie list."
+msgstr "عرض المسارات"
+
+#, fuzzy
+msgid "Show or hide symlinks in the movie list."
+msgstr "عرض الروابط الرمزية"
+
+#, fuzzy
+msgid ""
+"Show or hide the EMC setup in the extensions menu.\n"
+"The extensions menu is normally opened with the blue button."
+msgstr "عرض إضافة الاعدادات في قائمة الملحقات"
+
 msgid "Show plugin config in extensions menu"
 msgstr "عرض إضافة الاعدادات في قائمة الملحقات"
 
@@ -1920,6 +2423,44 @@ msgstr "عرض الطول الحقيقي للسجلات قيد التشغيل"
 
 msgid "Show symlinks"
 msgstr "عرض الروابط الرمزية"
+
+#, fuzzy
+msgid "Show the actual length of recordings that are still running."
+msgstr "عرض الطول الحقيقي للسجلات قيد التشغيل"
+
+#, fuzzy
+msgid "Show the message 'Reading directory...' while a directory is being read."
+msgstr "عرض مسار النصوص المقروءه"
+
+#, fuzzy
+msgid "Show the metadata (tags) of audio files in the movie list."
+msgstr "عرض البيانات الصوتية"
+
+#, fuzzy
+msgid "Show the number of recordings and/or the used disk space of the directories."
+msgstr "عرض معلومات المسارات"
+
+#, fuzzy
+msgid "Show the number of recordings and/or the used disk space of the trashcan."
+msgstr "دينامكية سلة المهملات"
+
+#, fuzzy
+msgid "Show the path if no extended description is available."
+msgstr "عرض مسار إذا لم يكن هناك وصف مطول متوفر"
+
+#, fuzzy
+msgid "Show the picon of the channel next to the movie title."
+msgstr "عرض بايقونة الفلم"
+
+#, fuzzy
+msgid "Show the size of the selected directory in the info area of the skin."
+msgstr "عرض حجم المسارات في السكن"
+
+#, fuzzy
+msgid ""
+"Show the trashcan directory in the movie list.\n"
+"(The trashcan can always be opened with the EMC menu, even if it is hidden.)"
+msgstr "عرض مسار سلة المهملات"
 
 msgid "Show trashcan directory"
 msgstr "عرض مسار سلة المهملات"
@@ -1933,11 +2474,20 @@ msgstr "تشغيل القائمة عشوائيآ"
 msgid "Shuffle All starting"
 msgstr "بدء تشغيل القائمة عشوائيآ"
 
+msgid "Sichuan Yi"
+msgstr ""
+
+msgid "Sindhi"
+msgstr ""
+
 msgid "Single Search:"
 msgstr "بحث منفرد:"
 
 msgid "Single search"
 msgstr "بحث منفرد"
+
+msgid "Sinhalese"
+msgstr ""
 
 msgid "Skip"
 msgstr "تخطي"
@@ -1948,6 +2498,15 @@ msgid ""
 msgstr ""
 "تخطي الفيلم ، الملف غير موجود.\n"
 "\n"
+
+msgid "Slovak"
+msgstr ""
+
+msgid "Slovenian"
+msgstr ""
+
+msgid "Somali"
+msgstr ""
 
 msgid "Some settings changes require GUI restart to take effect."
 msgstr "تتطلب بعض تغييرات الإعدادات أعاده تشغيل واجهة الانجما نافذه المفعول."
@@ -1960,6 +2519,12 @@ msgstr "خيارات الفرز"
 
 msgid "Sort Order"
 msgstr "ترتيب حسب الطلب"
+
+msgid "Sotho, Southern"
+msgstr ""
+
+msgid "South Ndebele"
+msgstr ""
 
 msgid "Spanish"
 msgstr "الإسبانية"
@@ -1985,8 +2550,20 @@ msgstr "إيقاف تشغيل"
 msgid "Style for original EMC-skin (needs reopen)"
 msgstr "الشكل الأصلي لمركز مشغل الأفلام - السكن (تحتاج إعادة فتحه)"
 
+msgid "Sundanese"
+msgstr ""
+
 msgid "Suppress scan in selected folders"
 msgstr "بحث مخفي للمجلدات المحددة"
+
+msgid "Swahili"
+msgstr ""
+
+msgid "Swati"
+msgstr ""
+
+msgid "Swedish"
+msgstr ""
 
 msgid "TMBD Info"
 msgstr "معلومات قاعدة بيانات الافلام"
@@ -2006,11 +2583,41 @@ msgstr "لقطات شاشة المعاينة لتشغيل العروض التل�
 msgid "TV-button"
 msgstr "زر التلفزيون"
 
+msgid "Tagalog"
+msgstr ""
+
+msgid "Tahitian"
+msgstr ""
+
+msgid "Tajik"
+msgstr ""
+
+msgid "Tamil"
+msgstr ""
+
+msgid "Tatar"
+msgstr ""
+
+msgid "Telugu"
+msgstr ""
+
 msgid "Tertiary playback audio language"
 msgstr "لغة الفلم الصوتية الثالثة"
 
 msgid "Tertiary playback subtitle language"
 msgstr "لغة ترجمة الفلم الثالثة"
+
+#, fuzzy
+msgid "Text shown for a directory as long as the number of files and the used disk space are not known yet."
+msgstr "الايقونة معروض للعد مجهول مبدئيًا / الحجم"
+
+#, fuzzy
+msgid "Text shown for a directory as long as the number of files is not known yet."
+msgstr "الايقونة معروض للعد مجهول مبدئيًا / الحجم"
+
+#, fuzzy
+msgid "Text shown for a directory as long as the used disk space is not known yet."
+msgstr "الايقونة معروض للعد مجهول مبدئيًا / الحجم"
 
 msgid "Text shown for initially unknown count and size"
 msgstr "الايقونة معروض للعد مجهول مبدئيًا / الحجم"
@@ -2021,9 +2628,32 @@ msgstr "النص المعروض لحجم الدليل غير معروف في ا�
 msgid "Text shown for initially unknown file count"
 msgstr "النص المعروض لعدد الملفات غير المعروف في البداية"
 
+msgid "Thai"
+msgstr ""
+
+#, fuzzy
+msgid ""
+"The current position is saved as a marker every time playback is stopped.\n"
+"Later you can jump to these markers with the < and > buttons, independent of the resume function."
+msgstr "احفظ دائمًا آخر تقدم تم تشغيله كعلامة"
+
+#, fuzzy
+msgid "The directories listed in '/etc/enigma2/emc-topdir.cfg' are shown at the beginning of the movie list."
+msgstr "تهئية مسار etc/enigma2/emc-topdir.cfg"
+
 #, python-format
 msgid "The directory %s is already locked. Do you want to unlock it and all its subfolders?"
 msgstr "المسارات %s مؤمن بالفعل. هل تريد إلغاء اغلاقه وكافة مجلداته الفرعية ؟"
+
+#, fuzzy
+msgid ""
+"The directory is read again every time EMC is opened.\n"
+"(Otherwise the list from the last time is shown.)"
+msgstr "دائما أعد تشغيل الأفلام بعد الفتح في مركز مشغل الافلام"
+
+#, fuzzy
+msgid "The file extension (file format) is appended to the title."
+msgstr "عرض ضيغة الفلم"
 
 #, python-format
 msgid ""
@@ -2039,11 +2669,73 @@ msgstr ""
 "\n"
 " %s"
 
+#, fuzzy
+msgid "The movie preview starts this number of seconds before the last playback position."
+msgstr "مدة تأخير إيقاف الفلم في الثانية"
+
+#, fuzzy
+msgid "The receiver is put into standby after an automatic restart."
+msgstr "الاستعداد بعد التشغيل التلقائي"
+
+#, fuzzy
+msgid ""
+"The recording is hidden from the movie list while it is being deleted.\n"
+"(It is deleted in the background in any case.)"
+msgstr "إخفاء ملفات الأفلام المحذوفة"
+
+#, fuzzy
+msgid ""
+"The recording is hidden from the movie list while it is being moved.\n"
+"(It is moved in the background in any case.)"
+msgstr "نقل إخفاء الملفات المحذوفة"
+
+#, fuzzy
+msgid "The size of the directories listed in '/etc/enigma2/emc-noscan.cfg' is not determined automatically."
+msgstr "لا للبحث التلقائي عن حجم المسارات من مركز تشغيل الأفلام - noscan.cfg"
+
+#, fuzzy
+msgid ""
+"The title is loaded from the .eit file if available, otherwise it is taken from the file name.\n"
+"(If .meta and .eit are enabled, the .meta file is read first.)"
+msgstr "إعادة تحميل عنوان اضافيه وأكثر من الملفات"
+
+#, fuzzy
+msgid ""
+"The title is loaded from the .meta file if available, otherwise it is taken from the file name.\n"
+"(If .meta and .eit are enabled, the .meta file is read first.)"
+msgstr "إعادة تحميل عنوان اضافيه الملفات من الاعلى"
+
+#, fuzzy
+msgid "Third audio language to be selected, if available."
+msgstr "لغة القناة الصوتية الثالثة"
+
+#, fuzzy
+msgid "Third subtitle language to be selected, if available."
+msgstr "لغة ترجمة القناة الثالثة"
+
 msgid "This element belongs to a locked folder and cannot be deleted!"
 msgstr "ينتمي هذا العنصر إلى مجلد مغلق ولا يمكن حذفه!"
 
 msgid "This folder is locked or contains a locked subfolder, unlock it first!"
 msgstr "هذا المجلد مغلق أو يحتوي علي مجلد فرعي مغلق ، افتحه أولا!"
+
+msgid "Tibetan"
+msgstr ""
+
+msgid "Tigrinya"
+msgstr ""
+
+#, fuzzy
+msgid "Time between two repetitions while a button is held down."
+msgstr "قيمة المفتاح الرئيسي (50-900)"
+
+#, fuzzy
+msgid "Time of day when the old files in the trashcan are deleted."
+msgstr "حذف التوقيت اليومي"
+
+#, fuzzy
+msgid "Time until the repetition starts when a button is held down."
+msgstr "قيمة المفتاح الرئيسي (250-900)"
 
 msgid "Title"
 msgstr "عنوان"
@@ -2056,6 +2748,9 @@ msgstr "تبديل اختيار الخدمة"
 
 msgid "Toggle viewed / not viewed"
 msgstr "التبديل المعروض/غير المعروض"
+
+msgid "Tonga (Tonga Islands)"
+msgstr ""
 
 msgid "Total"
 msgstr "الإجمــالي"
@@ -2081,11 +2776,47 @@ msgstr "محاولة تحميل العناوين من ملفات. eit"
 msgid "Try to load titles from .meta files"
 msgstr "إعادة تحميل عنوان اضافيه الملفات من الاعلى"
 
+msgid "Tsonga"
+msgstr ""
+
+msgid "Tswana"
+msgstr ""
+
+msgid "Turkish"
+msgstr ""
+
+msgid "Turkmen"
+msgstr ""
+
+msgid "Twi"
+msgstr ""
+
 msgid "UNKNOWN"
 msgstr "غير معروف"
 
+msgid "Uighur"
+msgstr ""
+
+msgid "Ukrainian"
+msgstr ""
+
+msgid "Unable to load movie information. Please try again later."
+msgstr ""
+
+msgid "Undetermined"
+msgstr ""
+
 msgid "Up"
 msgstr "أعلى"
+
+msgid "Urdu"
+msgstr ""
+
+#, fuzzy
+msgid ""
+"Use a trashcan. Deleted files are moved to the trashcan directory first.\n"
+"Without the trashcan files are deleted immediately after a confirmation."
+msgstr "تفعيل سلة المهملات"
 
 msgid "Use cache for files and directories"
 msgstr "أستخدم الذاكرة المؤقتة للملفات والمسارات"
@@ -2093,11 +2824,33 @@ msgstr "أستخدم الذاكرة المؤقتة للملفات والمسار
 msgid "Use original EMC-skin (needs reopen)"
 msgstr "الأصلي لمركز مشغل الأفلام - السكن (تحتاج إعادة فتحه)"
 
+#, fuzzy
+msgid ""
+"Use the look of the movie list from the active skin if available (only <widget name=\"list\">).\n"
+"Otherwise the settings of the EMC setup are used."
+msgstr "قائمة المربع حسب السكن المتوفر"
+
+#, fuzzy
+msgid ""
+"Use the original EMC skin instead of the active skin.\n"
+"EMC has to be reopened afterwards."
+msgstr "الأصلي لمركز مشغل الأفلام - السكن (تحتاج إعادة فتحه)"
+
+#, fuzzy
+msgid "Use your own path for the picons."
+msgstr "المسار الخاص بايقونات الافلام"
+
+msgid "Uzbek"
+msgstr ""
+
 msgid "VLC"
 msgstr "مشغل الوسائط"
 
 msgid "VLC Server not reachable"
 msgstr "سيرفر مشغل الوسائط غير قابل للوصول"
+
+msgid "VLC servers"
+msgstr ""
 
 msgid "VLC-Dir"
 msgstr "مسار مشغل الوسائط"
@@ -2105,8 +2858,17 @@ msgstr "مسار مشغل الوسائط"
 msgid "VLC-Server"
 msgstr "سيرفر مشغل الوسائط"
 
+msgid "Venda"
+msgstr ""
+
 msgid "Video-button"
 msgstr "زر الفيديو"
+
+msgid "Vietnamese"
+msgstr ""
+
+msgid "Volapük"
+msgstr ""
 
 msgid "Vote:"
 msgstr "التصويت:"
@@ -2132,14 +2894,45 @@ msgstr "WD YYYY/MM/DD HH:MM"
 msgid "Wake device when entering dir from emc-noscan.cfg"
 msgstr "جهاز تنبيه عند دخول المسار من مركز مشغل الافلام"
 
+#, fuzzy
+msgid "Wake up the device when a directory listed in '/etc/enigma2/emc-noscan.cfg' is entered."
+msgstr "جهاز تنبيه عند دخول المسار من مركز مشغل الافلام"
+
+msgid "Walloon"
+msgstr ""
+
 msgid "Week"
 msgstr "الأسبوع"
 
 msgid "Weeks"
 msgstr "أسبوع"
 
+msgid "Welsh"
+msgstr ""
+
+msgid "Western Frisian"
+msgstr ""
+
+#, fuzzy
+msgid ""
+"When a recording has been played to the end, the EMC movie list is shown again.\n"
+"(Otherwise you return to live TV.)"
+msgstr "إعادة فتح قائمة مركز مشغل الأفلام بعد إنتهاء الفلم"
+
+#, fuzzy
+msgid ""
+"When playback is stopped, the EMC movie list is shown again.\n"
+"(Otherwise you return to live TV.)"
+msgstr "إعادة فتح قائمة مركز مشغل الأفلام بعد ضغط زر التوقف"
+
 msgid "White"
 msgstr "أبيض"
+
+msgid "Wolof"
+msgstr ""
+
+msgid "Xhosa"
+msgstr ""
 
 msgid "YYYY/MM/DD"
 msgstr "YYYY/MM/DD"
@@ -2164,6 +2957,12 @@ msgstr "نعم ، مع رسالة"
 
 msgid "Yes, without Message"
 msgstr "نعم ، بدون رسالة"
+
+msgid "Yiddish"
+msgstr ""
+
+msgid "Yoruba"
+msgstr ""
 
 msgid ""
 "Your Box is about to go into DeepStandby, continue?\n"
@@ -2196,6 +2995,12 @@ msgstr ""
 msgid "Zap to channel after record EOF"
 msgstr "أنتقل إلى القناة بعد التسجيل"
 
+msgid "Zhuang"
+msgstr ""
+
+msgid "Zulu"
+msgstr ""
+
 msgid "after reload list"
 msgstr "بعد إعادة تحميل القائمة"
 
@@ -2219,6 +3024,11 @@ msgstr "بدء تشغيل النافذة تلقائيا"
 
 msgid "auto-start window end"
 msgstr "إنهاء تشغيل النافذة تلقائيا"
+
+msgid ""
+"by\n"
+"Coolman, betonme, Swiss-MAD & the many other volunteers."
+msgstr ""
 
 msgid "center"
 msgstr "وسط"
@@ -2294,6 +3104,9 @@ msgstr "لا يعمـل"
 
 msgid "only initially"
 msgstr "في البداية فقط"
+
+msgid "or"
+msgstr ""
 
 msgid "overall"
 msgstr "العام"

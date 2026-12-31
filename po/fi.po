@@ -1,8 +1,9 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: EMC\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-03-12 09:04+0100\n"
+"POT-Creation-Date: 2026-12-31 15:31+0100\n"
 "PO-Revision-Date: 2021-06-23 20:22+0300\n"
 "Last-Translator: tomppaa www.huoltovalikko.com\n"
 "Language-Team: \n"
@@ -11,8 +12,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Poedit-Basepath: ..\n"
 "X-Generator: Poedit 3.0\n"
+"X-Poedit-Basepath: ..\n"
 "X-Poedit-SearchPath-0: src\n"
 
 msgid " Deleting remotely recorded and it will display an rec-error dialog on the other DB."
@@ -66,6 +67,15 @@ msgstr ""
 msgid "*** Multiselection active ***"
 msgstr "*** Monivalinta aktivoitu ***"
 
+msgid "-- CUT --"
+msgstr ""
+
+msgid "-- REC --"
+msgstr ""
+
+msgid "-- rec --"
+msgstr ""
+
 #, fuzzy
 msgid ".../foldername.jpg"
 msgstr "Hakemiston nimi:"
@@ -75,6 +85,30 @@ msgstr ""
 
 msgid ".../foldername/foldername.jpg"
 msgstr ""
+
+msgid "A recording that was already watched to the end is played from the beginning the next time."
+msgstr "Määrittää, kelataanko katsotuiksi luokitellut tallenteet alkuun ennen niiden toistoa vai jatketaanko siitä, mihin viimeksi jäätiin."
+
+msgid "A selection of functions can be assigned to the blue button (long press)."
+msgstr "Määrittää, mitä sinisen näppäimen pitkä painallus tekee."
+
+msgid "A selection of functions can be assigned to the blue button."
+msgstr "Määrittää, mitä sinisen näppäimen lyhyt painallus tekee."
+
+msgid "A selection of functions can be assigned to the info button (long press)."
+msgstr "Määrittää, mitä Info-näppäimen pitkä painallus tekee."
+
+msgid "A selection of functions can be assigned to the red button (long press)."
+msgstr "Määrittää, mitä punaisen näppäimen pitkä painallus tekee."
+
+msgid "A selection of functions can be assigned to the red button."
+msgstr "Määrittää, mitä punaisen näppäimen lyhyt painallus tekee."
+
+msgid "A selection of functions can be assigned to the yellow button (long press)."
+msgstr "Määrittää, mitä keltaisen näppäimen pitkä painallus tekee."
+
+msgid "A selection of functions can be assigned to the yellow button."
+msgstr "Määrittää, mitä keltaisen näppäimen lyhyt painallus tekee."
 
 msgid ""
 "ATTENTION\n"
@@ -91,6 +125,9 @@ msgstr "Ääni metatieto"
 msgid "AUTOSTART"
 msgstr "Automaattinen käynnistys"
 
+msgid "Abkhazian"
+msgstr ""
+
 msgid "About"
 msgstr "Tietoja"
 
@@ -106,12 +143,35 @@ msgstr "Lisää soittolistaan"
 msgid "Add to current Playlist"
 msgstr "Lisää nykyiselle soittolistalle"
 
+msgid "Afar"
+msgstr ""
+
+msgid "Afrikaans"
+msgstr ""
+
 msgid "After file OPs only re-scan affected dirs"
 msgstr ""
+
+msgid "After file operations only the directories that were affected are scanned again."
+msgstr ""
+
+msgid ""
+"After selecting an entry with the VIDEO/PVR button the cursor moves in the direction specified here.\n"
+"With 'up/down' the cursor follows the last direction used."
+msgstr ""
+"Kun valitset [VIDEO / PVR] -näppäimellä, kohdistin sijoitetaan\"\n"
+"\"Aseta suunta siirtyy eteenpäin.\n"
+"\"Ylös / alas\" -kohdassa on hyppy viimeksi liikkuneeseen suuntaan."
 
 #, fuzzy
 msgid "Age of finished movies in movie folder (days)"
 msgstr "Siirrä katsotut tallenteet roskakoriin"
+
+msgid "Akan"
+msgstr ""
+
+msgid "Albanian"
+msgstr ""
 
 msgid "Album:"
 msgstr "Albumi:"
@@ -160,19 +220,87 @@ msgstr "Aakkosjärjestys"
 msgid "Alpha sort meta date newest"
 msgstr ""
 
+msgid ""
+"Also search linked directories (symlinks) for media structures (e.g. DVD).\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr ""
+"Symboli linkin alihakemistot tallennetaan myös mediarakenteisiin (esim. DVD)\n"
+"Tämä voi Estä tahattomien kiintolevyjen tai verkkoasemien herääminen."
+
 msgid "Always save current Playlist"
 msgstr "Tallenna aina nykyinen soittolista"
 
 msgid "Always save last played progress as marker"
 msgstr "Tallenna viimeksi katsottu kohta automaattisesti kirjanmerkiksi"
 
+msgid "Amharic"
+msgstr ""
+
+msgid "Arabic"
+msgstr ""
+
+msgid "Aragonese"
+msgstr ""
+
+msgid "Armenian"
+msgstr ""
+
 msgid "Artist:"
 msgstr "Artisti:"
+
+#, fuzzy
+msgid ""
+"Ask for confirmation before files are moved to the trashcan.\n"
+"Deleting files permanently always requires a confirmation."
+msgstr "Määrittää, pyydetäänkö vahvistusta tallennetta poistettaessa."
+
+msgid "Assamese"
+msgstr ""
 
 msgid "Automatic timers list cleaning"
 msgstr "Automaattinen ajastusluettelon siivous"
 
 msgid "Available plugins menu"
+msgstr ""
+
+msgid "Avaric"
+msgstr ""
+
+msgid "Avestan"
+msgstr ""
+
+#, fuzzy
+msgid "Avoid file operations in the directories listed in '/etc/enigma2/emc-noscan.cfg' while the device is in standby."
+msgstr "Viimeisimpien tallenteiden hakemistossa emc-noscan.cfg"
+
+msgid "Aymara"
+msgstr ""
+
+msgid "Azerbaijani"
+msgstr ""
+
+msgid "Bambara"
+msgstr ""
+
+msgid "Bashkir"
+msgstr ""
+
+msgid "Basque"
+msgstr ""
+
+msgid "Begin of the time window for the automatic restart."
+msgstr "Automaattisen uudelleenkäynnistyksen aikaikkunan alku."
+
+msgid "Belarusian"
+msgstr ""
+
+msgid "Bengali"
+msgstr ""
+
+msgid "Bihari"
+msgstr ""
+
+msgid "Bislama"
 msgstr ""
 
 msgid "Black"
@@ -184,11 +312,23 @@ msgstr "Sininen näppäin"
 msgid "Bookmark"
 msgstr "Kirjanmerkki"
 
+msgid "Bosnian"
+msgstr ""
+
 msgid "Both"
 msgstr "Kummatkin"
 
 msgid "Bouquet buttons behaviour"
 msgstr "Kanavanäppäimien (+/-) toiminto"
+
+msgid "Breton"
+msgstr ""
+
+msgid "Bulgarian"
+msgstr ""
+
+msgid "Burmese"
+msgstr ""
 
 msgid "Button disabled"
 msgstr "Ei käytössä"
@@ -202,13 +342,21 @@ msgstr "CSFD"
 msgid "CSFD Info"
 msgstr "CSFD Info"
 
-#, fuzzy
-msgid "Can not save "
-msgstr "Nykyisen soittolistan tallennus epäonnistui!"
+msgid "Cache recording information (useful for network shares)"
+msgstr ""
 
-#, fuzzy
-msgid "Can not save Cover in "
-msgstr "Nykyisen soittolistan tallennus epäonnistui!"
+#, python-format
+msgid ""
+"Can not save %(file)s !\n"
+" Save Cover now in %(path)s ?"
+msgstr ""
+
+#, python-format
+msgid ""
+"Can not save Cover in %s !\n"
+"\n"
+" Now you can select another folder to save the Cover."
+msgstr ""
 
 msgid "Can not save current Playlist!"
 msgstr "Nykyisen soittolistan tallennus epäonnistui!"
@@ -234,6 +382,12 @@ msgstr "Peruuta"
 msgid "Cannot delete the parent directory."
 msgstr ""
 
+msgid "Catalan"
+msgstr ""
+
+msgid "Chamorro"
+msgstr ""
+
 msgid "Change File/Moviename and/or Description"
 msgstr ""
 
@@ -254,7 +408,16 @@ msgstr "Kappale"
 msgid "Chapter"
 msgstr "Kappale"
 
+msgid "Chechen"
+msgstr ""
+
 msgid "Check for dead links"
+msgstr ""
+
+msgid "Chichewa; Nyanja"
+msgstr ""
+
+msgid "Chinese"
 msgstr ""
 
 msgid "Choose Directory:"
@@ -275,6 +438,12 @@ msgstr "Valitse lisäosa"
 #, fuzzy
 msgid "Choose script"
 msgstr "Valitse hakemisto"
+
+msgid "Church Slavic"
+msgstr ""
+
+msgid "Chuvash"
+msgstr ""
 
 msgid "Close EMC"
 msgstr "Sulje EMC"
@@ -300,6 +469,12 @@ msgstr "Kopioi tiedostoja"
 
 msgid "Copy file(s):"
 msgstr "Kopioi tiedosto(t):"
+
+msgid "Cornish"
+msgstr ""
+
+msgid "Corsican"
+msgstr ""
 
 #, python-format
 msgid ""
@@ -349,6 +524,12 @@ msgstr "Luo linkki"
 msgid "Creating Search List.."
 msgstr "Luodaan hakulistaa..."
 
+msgid "Cree"
+msgstr ""
+
+msgid "Croatian"
+msgstr ""
+
 msgid "Current Playlist saved successfully!"
 msgstr "Nykyinen soittolista tallennettu onnistuneesti!"
 
@@ -383,8 +564,14 @@ msgstr "Näyttö asetukset"
 msgid "DVD / BLU-RAY / FOLDERS"
 msgstr "DVD / BLU-RAY / Kansiot"
 
+msgid "DVD Menu"
+msgstr ""
+
 msgid "Daily cleanup time"
 msgstr "Päivittäisen siivoamisen ajankohta"
+
+msgid "Danish"
+msgstr ""
 
 msgid "Dark green"
 msgstr "Tumman vihreä"
@@ -456,6 +643,24 @@ msgstr "Oletus väri katsotuissa tallenteissa"
 msgid "Default sort mode"
 msgstr "Oletus lajittelujärjestys"
 
+#, fuzzy
+msgid ""
+"Delay before the cover is shown.\n"
+"This way covers are not loaded while you are scrolling through the movie list."
+msgstr "Määrittää, kauanko odotetaan (millisekunteina) ennenkuin tallenteen esikatselu käynnistetään."
+
+msgid ""
+"Delay before the description is shown in the movie list.\n"
+"(Speeds up scrolling with the up/down buttons, because the description is only loaded after this delay.)"
+msgstr ""
+"Näytä kuvauskentän viive tallenne listassa.\n"
+"(Nopeuttaa ylös / alas-nuolinäppäinten painamista useita kertoja, koskaTallenne kuvaus luetaan vasta asetetun viiveen jälkeen.)"
+
+msgid ""
+"Delay before the movie preview starts.\n"
+"This way the preview does not start while you are scrolling through the movie list, and a cover can be shown first."
+msgstr "Määrittää, kauanko odotetaan (millisekunteina) ennenkuin tallenteen esikatselu käynnistetään."
+
 msgid "Delete"
 msgstr "Poista"
 
@@ -497,6 +702,18 @@ msgstr "Päivitä viive kuvauskenttä"
 msgid "Description:"
 msgstr "Kuvaus:"
 
+msgid ""
+"Detect recordings another receiver is making on a shared volume.\n"
+"These recordings are shown with their own icon."
+msgstr ""
+"Tunnistaa, kun jaettua vastaanotinta käytetään, kun toinen vastaanotin tallentaa.\n"
+"Nauhoituksella on oma kuvake tämän aikana."
+
+msgid "Directories are sorted in between the movies instead of being shown at the beginning of the movie list."
+msgstr ""
+"Jos tämä aktivoidaan, hakemistot eivät ole tallennusluettelon alussa\n"
+"mutta näytetään lajiteltuina tallenneluettelossa"
+
 msgid "Directory"
 msgstr "Hakemisto"
 
@@ -523,8 +740,24 @@ msgstr "Kansikuvahaku"
 msgid "Disable EMC"
 msgstr "Poista EMC käytöstä"
 
+msgid ""
+"Disable EMC (the movie list) completely.\n"
+"Some functions like timer list cleaning, trashcan cleanup and auto-restart remain active in the background."
+msgstr "Määrittää, onko EMC käytössä vai ei."
+
 msgid "Display directory reading text"
 msgstr "Näytä teksti luettaessa hakemistoa"
+
+msgid "Divehi"
+msgstr ""
+
+msgid ""
+"Do not search the directories listed in '/etc/enigma2/emc-noscan.cfg' for media structures (e.g. DVD).\n"
+"This can avoid an unwanted wake-up of hard disks or network drives. Changing this setting requires a GUI restart!"
+msgstr ""
+"Jos ne on aktivoitu, ne luetellaan hakemistossa /etc/enigma2/emc-noscan.cfg\n"
+"Hakemistoista ei ole tarkistettu mediarakenteita (esim. DVD). \n"
+"Tämä voi Estä tahattomien kiintolevyjen tai verkkoasemien herääminen."
 
 msgid ""
 "Do you really want to delete the cut file?\n"
@@ -568,12 +801,21 @@ msgstr "Lataa elokuvan tiedot"
 msgid "Download Movie Information"
 msgstr "Lataa tallenteen tiedot"
 
+msgid "Download a cut list for the recording from Cutlist.at."
+msgstr ""
+
 msgid "Download cutlist from Cutlist.at"
 msgstr ""
 
 #, python-format
 msgid "Download: %s"
 msgstr "Lataa: %s"
+
+msgid "Dutch"
+msgstr ""
+
+msgid "Dzongkha"
+msgstr ""
 
 msgid "E2 Bookmark"
 msgstr "E2 kirjanmerkki"
@@ -630,6 +872,11 @@ msgstr "Ota roskakori käyttöön"
 msgid "EMC always reload after open"
 msgstr "Lue aina uudelleen, kun avaat Tallennelistan"
 
+msgid ""
+"EMC always starts in the 'Movie home' directory.\n"
+"Otherwise EMC opens the last used directory."
+msgstr "Valitse näytetäänkö tallenne lista käynnistyksen yhteydessä"
+
 msgid "EMC output directory"
 msgstr "EMC hakemiston kohde kansio"
 
@@ -675,14 +922,30 @@ msgstr "Näytä tekstitys automaattisesti"
 msgid "Enable remote recordings"
 msgstr "Salli etätallennukset"
 
+msgid ""
+"Enable the debug output of EMC. The log file is saved in the 'EMC output directory'.\n"
+"ONLY ENABLE THIS FOR TROUBLESHOOTING!"
+msgstr ""
+"Aktivoi virheenkorjaustilan lokitiedosto tallennetaan EMC hakemistoon\n"
+"AKTIVOI VAIN VIANETSINTÄÄ VARTEN!!!"
+
+msgid "End of the time window for the automatic restart."
+msgstr "Automaattisen uudelleenkäynnistyksen aikaikkunan loppu."
+
 msgid "English"
 msgstr "Englanti"
 
-msgid "Enter Name for Playlist"
-msgstr "Määritä soittolistan nimi"
-
 msgid "Enter name for new directory:"
 msgstr "Anna uuden hakemiston nimi:"
+
+msgid "Esperanto"
+msgstr ""
+
+msgid "Estonian"
+msgstr ""
+
+msgid "Ewe"
+msgstr ""
 
 msgid "Exist"
 msgstr "Löytynyt"
@@ -695,11 +958,24 @@ msgstr "Löytynyt"
 msgid "F1-button"
 msgstr "TV-näppäin"
 
+msgid "Faroese"
+msgstr ""
+
+msgid "Fijian"
+msgstr ""
+
+#, python-format
+msgid "File %s already exists!"
+msgstr ""
+
 msgid "File added to current Playlist."
 msgstr "Tiedosto lisätty nykyiseen soittolistaan."
 
 msgid "File exists in current Playlist."
 msgstr "Tiedosto löytyy jo nykyiseltä soittolistalta!"
+
+msgid "File name of the debug log file."
+msgstr "Loki tiedoston nimi."
 
 msgid "File not available."
 msgstr ""
@@ -726,8 +1002,22 @@ msgid ""
 "%s"
 msgstr "Tiedosto löytyy jo nykyiseltä soittolistalta!"
 
+msgid "Finished timers are removed from the timer list automatically."
+msgstr "Valmiit ajastukset poistetaan automaattisesti ajastinluettelosta."
+
 msgid "Finished watching percent"
 msgstr "Luokittele tallenne katsotuksi, kun katsottu vähintään (%)"
+
+msgid "Finnish"
+msgstr ""
+
+#, fuzzy
+msgid "First audio language to be selected, if available."
+msgstr "Valitsee ääniraita automaattisen kielen valinnan mukaan."
+
+#, fuzzy
+msgid "First subtitle language to be selected, if available."
+msgstr "Asetettujen tekstityskielien automaattinen valinta kun tämä aktivoitu."
 
 msgid "Foldername:"
 msgstr "Hakemiston nimi:"
@@ -749,11 +1039,23 @@ msgstr ""
 msgid "French"
 msgstr ""
 
+msgid "Fulah"
+msgstr ""
+
 msgid "GENERAL"
 msgstr "Yleiset asetukset"
 
+msgid "Galician"
+msgstr ""
+
+msgid "Ganda"
+msgstr ""
+
 msgid "Genre:"
 msgstr "Laji:"
+
+msgid "Georgian"
+msgstr ""
 
 msgid "German"
 msgstr "Saksa"
@@ -765,507 +1067,32 @@ msgstr ""
 msgid "Go to trashcan"
 msgstr "Siirry roskakoriin"
 
+msgid "Greek, Modern (1453-)"
+msgstr ""
+
 msgid "Green"
 msgstr "Vihreä"
 
 msgid "Grey"
 msgstr "Harmaa"
 
-msgid "HELP_About"
-msgstr "Näyttää tietoja EMC -lisäosasta."
-
-msgid "HELP_After file OPs only re-scan affected dirs"
+msgid "Guarani"
 msgstr ""
 
-#, fuzzy
-msgid "HELP_Age of finished movies in movie folder (days)"
-msgstr "Määrittää, siirretäänkö loppuun asti katsotut tallenteet automaattisesti roskakoriin. Huomioi erillinen asetus, jolla määritetään, missä vaiheessa tallenne luokitellaan loppuun asti katsotuksi!"
-
-msgid "HELP_Always save last played progress as marker"
-msgstr "Määrittää, tallennetaanko viimeksi katsottu kohta automaattisesti kirjanmerkiksi. Jos päällä, mm. stop-näppäimen painallus luo automaattisesti kirjanmerkin, josta voi jatkaa seuraavalla kerralla."
-
-msgid "HELP_Automatic timers list cleaning"
-msgstr "Valmiit ajastukset poistetaan automaattisesti ajastinluettelosta."
-
-msgid "HELP_Blue button function"
-msgstr "Määrittää, mitä sinisen näppäimen lyhyt painallus tekee."
-
-msgid "HELP_Bouquet buttons behaviour"
-msgstr "Määrittää, mitä kanavanäppäimien (+/-) painallus tekee."
-
-#, fuzzy
-msgid "HELP_Check for dead links"
-msgstr "Näytä symlinkit"
-
-msgid "HELP_Configure in etc/enigma2/emc-topdir.cfg"
+msgid "Gujarati"
 msgstr ""
 
-msgid "HELP_Cover background"
+msgid "Haitian Creole"
 msgstr ""
 
-#, fuzzy
-msgid "HELP_Cover delay in ms"
-msgstr "Määrittää, kauanko odotetaan (millisekunteina) ennenkuin tallenteen esikatselu käynnistetään."
-
-msgid "HELP_Cursor predictive move after selection"
+msgid "Hausa"
 msgstr ""
-"Kun valitset [VIDEO / PVR] -näppäimellä, kohdistin sijoitetaan\"\n"
-"\"Aseta suunta siirtyy eteenpäin.\n"
-"\"Ylös / alas\" -kohdassa on hyppy viimeksi liikkuneeseen suuntaan."
 
-msgid "HELP_Daily auto-start"
-msgstr "Päivittäinen automaattinen käynnistys"
-
-msgid "HELP_Daily cleanup time"
-msgstr "Määrittää, mihin aikaan vuorokaudesta roskakorin päivittäinen siivoaminen suoritetaan."
-
-msgid "HELP_Date format"
-msgstr "Piilota päivämäärä tai valitse päivämäärä, joka näytetään tallennus listan jokaiselle tallenukselle."
-
-msgid "HELP_Debug output file name"
-msgstr "Loki tiedoston nimi."
-
-msgid "HELP_Default color highlighted"
-msgstr "Oletus väri kun korostettu tallenne on merkattu"
-
-msgid "HELP_Default color partially watched"
-msgstr "Oletus väri kesken katsomattomissa tallenteissa"
-
-msgid "HELP_Default color recording"
-msgstr "Oletus väri kun ohjelmaa tallennetaan"
-
-msgid "HELP_Default color unwatched"
-msgstr "Oletus väri katsomattomissa tallenteissa"
-
-msgid "HELP_Default color watched"
-msgstr "Oletus väri katsotuissa tallenteissa"
-
-msgid "HELP_Delete validation"
-msgstr "Määrittää, pyydetäänkö vahvistusta tallennetta poistettaessa."
-
-msgid "HELP_Description field update delay"
+msgid "Hebrew"
 msgstr ""
-"Näytä kuvauskentän viive tallenne listassa.\n"
-"(Nopeuttaa ylös / alas-nuolinäppäinten painamista useita kertoja, koskaTallenne kuvaus luetaan vasta asetetun viiveen jälkeen.)"
 
-msgid "HELP_Disable EMC"
-msgstr "Määrittää, onko EMC käytössä vai ei."
-
-msgid "HELP_Display directory reading text"
-msgstr "Piilottaa tekstin \" Lue hakemisto lukiessasi hakemistoa."
-
-#, fuzzy
-msgid "HELP_Don't auto scan size of dirs from emc-noscan.cfg"
-msgstr "Viimeisimpien tallenteiden hakemistossa emc-noscan.cfg"
-
-#, fuzzy
-msgid "HELP_Download cutlist from Cutlist.at"
+msgid "Herero"
 msgstr ""
-"Otsikko ladataan .eit-tiedostosta, jos se on käytettävissä. \n"
-"Muuten otsikko puretaan tiedostonimestä. \n"
-"(Jos .meta ja .eit on aktivoitu, luetaan ensin .meta)"
-
-msgid "HELP_Dynamic trashcan"
-msgstr "Määrittää, näytetäänkö roskakorin tiedot ja jos, niin missä muodossa."
-
-msgid "HELP_EMC always reload after open"
-msgstr "Hakemisto luetaan uudelleen joka kerta, kun Tallennelista avataan"
-
-msgid "HELP_EMC output directory"
-msgstr "Kansio minne loki tiedosto tallennetaan."
-
-msgid "HELP_EMC path access limit"
-msgstr ""
-"Tätä voidaan käyttää rajoittamaan sitä, kuinka pitkälle hakemistorakenteessa \"\n"
-"\"Tallennelistassa \"voidaan navigoida. MENU näppäimellä \n"
-"\"Hakemisto ylös\" voit silti ylittää tämän rajauksen"
-
-msgid "HELP_EMC re-open list after Movie end"
-msgstr "Määrittää, avataanko tallenneluettelo, kun tallenne loppuu. Vaihtoehdolla 'ei' siirrytään TV-kuvaan."
-
-msgid "HELP_EMC re-open list after STOP-press"
-msgstr "Määrittää, avataanko tallenneluettelo, kun STOP-näppäintä painetaan kesken tallenteen katselun. Vaihtoehdolla 'ei' siirrytään TV-kuvaan."
-
-msgid "HELP_Enable EMC debug output"
-msgstr ""
-"Aktivoi virheenkorjaustilan lokitiedosto tallennetaan EMC hakemistoon\n"
-"AKTIVOI VAIN VIANETSINTÄÄ VARTEN!!!"
-
-msgid "HELP_Enable daily trashcan cleanup"
-msgstr "Määrittää, siivotaanko roskakorista päivittäin automaattisesti vanhat tallenteet."
-
-#, fuzzy
-msgid "HELP_Enable playback AC3-track first"
-msgstr "Asetettujen tekstityskielien automaattinen valinta kun tämä aktivoitu."
-
-msgid "HELP_Enable playback auto-language selection"
-msgstr "Valitsee ääniraita automaattisen kielen valinnan mukaan."
-
-msgid "HELP_Enable playback auto-subtitling"
-msgstr "Asetettujen tekstityskielien automaattinen valinta kun tämä aktivoitu."
-
-msgid "HELP_Enable remote recordings"
-msgstr ""
-"Tunnistaa, kun jaettua vastaanotinta käytetään, kun toinen vastaanotin tallentaa.\n"
-"Nauhoituksella on oma kuvake tämän aikana."
-
-msgid "HELP_Fallback Cover"
-msgstr "Määrittää, näytetäänkö tallenteen takakannen kuva, mikäli sellainen löytyy."
-
-msgid "HELP_Finished watching percent"
-msgstr "Määrittää, kuinka monta prosenttia tallenteesta pitää olla vähintään katsottu, jotta se luokitellaan katsotuksi."
-
-msgid "HELP_Force standby after auto-start"
-msgstr "Automaattisen uudelleenkäynnistyksen jälkeen vastaanotin siirtyy valmiustilaan"
-
-msgid "HELP_Hide movies being deleted"
-msgstr ""
-"Piilottaa poistettavan tallenteen\n"
-"(kun sitä poistettaan taustalla.)"
-
-msgid "HELP_Hide movies being moved"
-msgstr "Tallenne on jo elokuvalistassa, kun sitä siirretään(Sitä siirretään aina taustalla.)"
-
-msgid "HELP_Horizontal alignment for count / size"
-msgstr ""
-"Tässä tekstin vaakasuuntainen tasaus lukuun, kokoon tai Määritettävän hakemiston ja roskakorin tiedot.\n"
-"Näytetäänkö näyttö vasemmalla, keskellä vai oikealla."
-
-msgid "HELP_Horizontal alignment for date"
-msgstr ""
-"Tässä vaakasuora tekstin tasaus kohteelle \n"
-"määritettävä päivämäärä.\n"
-"Näytetäänkö näyttö vasemmalla, keskellä vai oikealla."
-
-msgid "HELP_How many days files may remain in trashcan"
-msgstr "Määrittää, kuinka monta päivää poistettuja tallenteita säilytetään roskakorissa ennen kuin ne poistetaan lopullisesti."
-
-msgid "HELP_Icon shown for initially unknown count / size"
-msgstr ""
-"Tässä voit määrittää, onko hakemistojen symboli\n"
-"näkyy, jos tiedostojen määrä ja / tai\n"
-"Käytetty tila on tuntematon"
-
-msgid "HELP_Jump to first mark when playing movie"
-msgstr "Määrittää, hypätäänkö tallennetta toistettaessa suoraan ensimmäiseen kirjanmerkkiin vai aloitetaanko aivan alusta. "
-
-msgid "HELP_Key period value (50-900)"
-msgstr "Aika, kunnes näppäin lähetetään toistuvasti, jos sitä pidetään painettuna."
-
-msgid "HELP_Key repeat value (250-900)"
-msgstr "Aika, kunnes näppäin lähetetään toistuvasti, jos sitä pidetään painettuna."
-
-msgid "HELP_Latest Recordings directory limit"
-msgstr "Määrittää, kuinka kauan uusia tallenteita säilytetään hakemistossa 'Viimeisimmät tallennukset'."
-
-msgid "HELP_Latest Recordings directory use emc-noscan.cfg"
-msgstr "Viimeisimpien tallenteiden hakemistossa emc-noscan.cfg"
-
-msgid "HELP_Leave Movie with Exit"
-msgstr "Poistuu Exit näppäimellä elokuvasta/nauhoituksen katselusta"
-
-#, fuzzy
-msgid "HELP_Limit file operations in dirs from emc-noscan.cfg"
-msgstr "Viimeisimpien tallenteiden hakemistossa emc-noscan.cfg"
-
-msgid "HELP_List entries to skip"
-msgstr "Määrittää, kuinka monta tallennetta hypätään yhdellä kertaa, kun painetaan kanavanäppäimiä (+/-)."
-
-msgid "HELP_Listbox is skin able"
-msgstr ""
-"Tallennelistan ulkonäkö on - jos saatavilla - käytetystä teemastaotettu (vain <widgetin nimi = \"luettelo\").\n"
-"Muuten EMC asetusten mukaisesti."
-
-msgid "HELP_Long Blue button function"
-msgstr "Määrittää, mitä sinisen näppäimen pitkä painallus tekee."
-
-msgid "HELP_Long Red button function"
-msgstr "Määrittää, mitä punaisen näppäimen pitkä painallus tekee."
-
-msgid "HELP_Long Yellow button function"
-msgstr "Määrittää, mitä keltaisen näppäimen pitkä painallus tekee."
-
-msgid "HELP_LongInfo Button"
-msgstr "Määrittää, mitä Info-näppäimen pitkä painallus tekee."
-
-msgid "HELP_Mark new recordings with a star"
-msgstr "Määrittää, merkitäänkö uudet tallenteet tähdellä tallennelistassa."
-
-#, fuzzy
-msgid "HELP_Minimum file cache limit"
-msgstr ""
-"Tätä voidaan käyttää rajoittamaan sitä, kuinka pitkälle hakemistorakenteessa \"\n"
-"\"Tallennelistassa \"voidaan navigoida. MENU näppäimellä \n"
-"\"Hakemisto ylös\" voit silti ylittää tämän rajauksen"
-
-msgid "HELP_Move finished movies in trashcan"
-msgstr "Määrittää, siirretäänkö loppuun asti katsotut tallenteet automaattisesti roskakoriin. Huomioi erillinen asetus, jolla määritetään, missä vaiheessa tallenne luokitellaan loppuun asti katsotuksi!"
-
-msgid "HELP_Movie home at start"
-msgstr "Valitse näytetäänkö tallenne lista käynnistyksen yhteydessä"
-
-msgid "HELP_Movie home home path"
-msgstr "Oletus tallennuslista polku"
-
-msgid "HELP_Movie preview delay in ms"
-msgstr "Määrittää, kauanko odotetaan (millisekunteina) ennenkuin tallenteen esikatselu käynnistetään."
-
-msgid "HELP_Movie preview offset in seconds"
-msgstr "Määrittää, kuinka monta sekuntia aiemmin esikatselu käynnistetään kuin mihin tallennetta on viimeksi katsottu."
-
-msgid "HELP_No resume below 10 seconds"
-msgstr ""
-"Ohittaa aloitusmerkin alle 10 sekunnissa.\n"
-"Jos pysähdyt ensimmäisten 10 sekunnin kuluessa, jatkoa ei tehdä"
-
-#, fuzzy
-msgid "HELP_Own Path to movie picons"
-msgstr "Määrittää hakemiston, jossa kanavalogot sijaitsevat."
-
-msgid "HELP_Path to movie picons"
-msgstr "Määrittää hakemiston, jossa kanavalogot sijaitsevat."
-
-#, fuzzy
-msgid "HELP_Position movie picons"
-msgstr "Kanavalogojen sijainti"
-
-msgid "HELP_Preferred EPG language"
-msgstr "Määrittää ohjelmaoppaan ensisijaisen kielen"
-
-#, fuzzy
-msgid "HELP_Primary playback audio language"
-msgstr "Valitsee ääniraita automaattisen kielen valinnan mukaan."
-
-#, fuzzy
-msgid "HELP_Primary playback subtitle language"
-msgstr "Asetettujen tekstityskielien automaattinen valinta kun tämä aktivoitu."
-
-msgid "HELP_Red button function"
-msgstr "Määrittää, mitä punaisen näppäimen lyhyt painallus tekee."
-
-msgid "HELP_Replace special chars in title"
-msgstr "Korvaa tallennus luettelossa alaviivat ja pisteet tiedostonimessä"
-
-msgid "HELP_Resolve links and show real path"
-msgstr "Ratkaise linkit ja näytä todellinen polku"
-
-msgid "HELP_Rewind finished movies before playing"
-msgstr "Määrittää, kelataanko katsotuiksi luokitellut tallenteet alkuun ennen niiden toistoa vai jatketaanko siitä, mihin viimeksi jäätiin."
-
-msgid "HELP_Scan for DVD structures"
-msgstr ""
-"Tätä voidaan käyttää DVD-rakenteiden hakemiseen hakemistoista yleensäyleensä.\n"
-"Tämä voi tahattomasti herättää kiintolevyt tai verkkoasemat"
-
-msgid "HELP_Scan for bluray structures"
-msgstr "Tämä mahdollistaa Bluray hakemistojen etsimisen"
-
-msgid "HELP_Scan for bluray structures in .iso"
-msgstr "Tämä mahdollistaa Blu-ray-rakenteiden etsimisen hakemistosta .iso"
-
-msgid "HELP_Scan for movie structures"
-msgstr "Tämä mahdollistaa elokuvat hakemistojen etsimisen"
-
-#, fuzzy
-msgid "HELP_Secondary playback audio language"
-msgstr "Valitsee ääniraita automaattisen kielen valinnan mukaan."
-
-#, fuzzy
-msgid "HELP_Secondary playback subtitle language"
-msgstr "Asetettujen tekstityskielien automaattinen valinta kun tämä aktivoitu."
-
-msgid "HELP_Short watching percent"
-msgstr "Määrittää, kuinka monta prosenttia tallenteesta saa olla korkeintaa katsottu, jotta se luokitellaan katsomattomaksi."
-
-msgid "HELP_Show Bookmarks in movielist"
-msgstr "Määrittää, näytetäänkö kirjanmerkkejä tallennelistassa. Ja jos kyllä, niin mitkä kirjanmerkit."
-
-msgid "HELP_Show Cover"
-msgstr "Määrittää, näytetäänkö tallenteen kansikuva, mikäli sellainen löytyy."
-
-msgid "HELP_Show Cut-Nr if exist"
-msgstr ""
-"Jos Enigma2 käynnistyy uudelleen tallennuksen aikana, tallennus E2:stajatkuu automaattisesti ja uusi tiedosto peräkkäin\n"
-"Tämä lisää tämän numeron otsikkoon."
-
-msgid "HELP_Show EMC in extensions menu"
-msgstr "Määrittää, näytetäänkö EMC laajennusvalikossa."
-
-msgid "HELP_Show EMC in main menu"
-msgstr "Näytä EMC päävalikossa"
-
-msgid "HELP_Show Latest Recordings directory"
-msgstr "Määrittää, näytetäänkö hakemistoa 'Viimeisimmät tallennukset' tallennelistassa."
-
-msgid "HELP_Show Movie Format"
-msgstr "Määrittää, näytetäänkö tallennelistassa tallenteen nimen perässä sen formaatti (ts, mpg jne..)."
-
-msgid "HELP_Show Path if no extended description available"
-msgstr "Määrittää, näytetäänkö tallenteen hakemistopolku silloin, kun laajennettua ohjelmakuvausta ei ole saatavilla."
-
-msgid "HELP_Show VLC directory"
-msgstr "Määrittää, näytetäänkö VLC-hakemistoa."
-
-msgid "HELP_Show audio metadata"
-msgstr "Näytä äänen metatiedot tallenne listassa."
-
-msgid "HELP_Show directories"
-msgstr "Näytä hakemistot"
-
-msgid "HELP_Show directories information"
-msgstr ""
-"Hakemistojen osalta tallenteiden lukumäärä,\n"
-"käytetty tallennustila tai molemmat näytetään yhdessä"
-
-msgid "HELP_Show directories within movielist"
-msgstr ""
-"Jos tämä aktivoidaan, hakemistot eivät ole tallennusluettelon alussa\n"
-"mutta näytetään lajiteltuina tallenneluettelossa"
-
-msgid "HELP_Show directory size in skin"
-msgstr "Määrittää, näytetäänkö tallennelistassa hakemiston koko."
-
-msgid "HELP_Show experimental options"
-msgstr "Määrittää, näytetäänkö valikoissa ominaisuuksia, jotka ovat vasta testikäytössä."
-
-msgid "HELP_Show link arrow"
-msgstr "Näytä linkin nuoli"
-
-msgid "HELP_Show message if file added to playlist"
-msgstr "Määrittää, näytetäänkö viesti, kun tiedosto lisätään soittolistalle."
-
-msgid "HELP_Show movie icons"
-msgstr "Määrittää, näytetäänkö tallenteen nimen edessä kuvaketta vai ei."
-
-msgid "HELP_Show movie picons"
-msgstr "Määrittää, näytetäänkö tallenteen nimen yhteydessä sen kanavan logo, jolta tallennus on tehty."
-
-msgid "HELP_Show movie preview"
-msgstr "Määrittää, käytetäänkö tallenteen esikatselua vai ei. Mikäli esikatselu on käytössä, se käynnistyy, kun valintapalkin pysäyttää ko. tallenteen kohdalle ja odottaa erikseen määritellyn viiveen verran."
-
-msgid "HELP_Show movie progress"
-msgstr "Määrittää, näytetäänkö tallenneluettelossa tilakuvaketta, joka kertoo, kuinka pitkälle tallennetta on katsottu."
-
-msgid "HELP_Show plugin config in extensions menu"
-msgstr "Näytä asetukset laajennus valikossa."
-
-msgid "HELP_Show real length of running records"
-msgstr "Näytää tallennuksen todellinen pituuden"
-
-msgid "HELP_Show symlinks"
-msgstr "Näytä symlinkit"
-
-msgid "HELP_Show trashcan directory"
-msgstr ""
-"Näyttää roskakorin tallenusluottelossa.\n"
-"(Roskakori voidaan aina avata myös valikon kautta kun se on piilotettu.)"
-
-msgid "HELP_Sort mode at startup"
-msgstr "Määrittää oletus lajittelujärjestyksen, kun tallennelista käynnistetään."
-
-msgid "HELP_Start EMC with"
-msgstr "Määrittää, millä näppäimellä EMC käynnistyy."
-
-#, fuzzy
-msgid "HELP_Style for original EMC-skin (needs reopen)"
-msgstr "Käytä oletus teemaa (uudelleen käynnistys tarvittaan valinnan jälkeen"
-
-#, fuzzy
-msgid "HELP_Tertiary playback audio language"
-msgstr "Valitsee ääniraita automaattisen kielen valinnan mukaan."
-
-#, fuzzy
-msgid "HELP_Tertiary playback subtitle language"
-msgstr "Asetettujen tekstityskielien automaattinen valinta kun tämä aktivoitu."
-
-msgid "HELP_Text shown for initially unknown count and size"
-msgstr ""
-"Tässä voit määrittää, miten hakemistojen teksti\n"
-"pitäisi näyttää tältä näyttää, kun\n"
-"Tiedostoja ja käytettyä tilaa ei tunneta"
-
-msgid "HELP_Text shown for initially unknown directory size"
-msgstr ""
-"Tässä voit määrittää, miten hakemistojen teksti\n"
-"pitäisi näyttää tältä näyttää\n"
-"Käytetty tila on tuntematon"
-
-msgid "HELP_Text shown for initially unknown file count"
-msgstr ""
-"Tässä voit määrittää, miten hakemistojen teksti\n"
-"pitäisi näyttää tältä näyttää, kun\n"
-"Tiedostoja ei tunneta."
-
-#, fuzzy
-msgid "HELP_Trashcan enable"
-msgstr "Ota roskakori käyttöön"
-
-msgid "HELP_Trashcan path"
-msgstr "Määrittää roskakorin käyttämän hakemiston."
-
-msgid "HELP_Try to load extra title and more from .meta files"
-msgstr "Yritä lukea lisää otsikoita ja muuta .meta-tiedostoista"
-
-msgid "HELP_Try to load titles from .eit files"
-msgstr ""
-"Otsikko ladataan .eit-tiedostosta, jos se on käytettävissä. \n"
-"Muuten otsikko puretaan tiedostonimestä. \n"
-"(Jos .meta ja .eit on aktivoitu, luetaan ensin .meta)"
-
-msgid "HELP_Try to load titles from .meta files"
-msgstr ""
-"Otsikko ladataan .metasta, jos se on käytettävissä.\n"
-"Muuten otsikko puretaan tiedostonimestä.\n"
-"(Jos .meta ja .eit on aktivoitu, luetaan ensin .meta.)"
-
-msgid "HELP_Use cache for files and directories"
-msgstr "Määrittää, käytetäänkö tiedostoille ja hakemistoille välimuistia. Välimuistin käyttö nopeuttaa toimintaa."
-
-msgid "HELP_Use original EMC-skin (needs reopen)"
-msgstr "Käytä oletus teemaa (uudelleen käynnistys tarvittaan valinnan jälkeen"
-
-#, fuzzy
-msgid "HELP_Wake device when entering dir from emc-noscan.cfg"
-msgstr "Viimeisimpien tallenteiden hakemistossa emc-noscan.cfg"
-
-msgid "HELP_Yellow button function"
-msgstr "Määrittää, mitä keltaisen näppäimen lyhyt painallus tekee."
-
-msgid "HELP_Zap to channel after record EOF"
-msgstr "Toistettaessa vielä kesken olevaa äänitystä, kun loppu on saavutettu,esim. pikakelaus eteenpäin tai\" hyppääminen eteenpäin `suoraan live-kuvaan"
-
-msgid "HELP_auto-start window begin"
-msgstr "Automaattisen uudelleenkäynnistyksen aikaikkunan alku."
-
-msgid "HELP_auto-start window end"
-msgstr "Automaattisen uudelleenkäynnistyksen aikaikkunan loppu."
-
-msgid "HELP_cfghide_enable"
-msgstr ""
-"Jos se on aktivoitu, käytetään tiedostossa '/etc/enigma2/emc-hide.cfg'Tiedostoja ja hakemistoja ei näytetä.\n"
-"Tämän asetuksen muuttaminen vaatii järjestelmän:n uudelleenkäynnistyksen!"
-
-msgid "HELP_cfgscan_suppress"
-msgstr ""
-"Jos ne on aktivoitu, ne luetellaan hakemistossa /etc/enigma2/emc-noscan.cfg\n"
-"Hakemistoista ei ole tarkistettu mediarakenteita (esim. DVD). \n"
-"Tämä voi Estä tahattomien kiintolevyjen tai verkkoasemien herääminen."
-
-msgid "HELP_hide_MiniTV"
-msgstr "Määrittää, missä tilanteissa PieniTV pitäisi piilottaa."
-
-msgid "HELP_hide_MiniTV cover"
-msgstr "Määrittää, pitäisikö PieniTV piilottaa taustalla, kun lista näytetään"
-
-msgid "HELP_hide_MiniTV_method"
-msgstr ""
-"Tallenteen toistoa vastaan ​​vääristynyt kuvasuhde (esim. Gigablue Quad)\n"
-"Älä lopeta suoraa televisiota, sen sijaan pienennä PieniTV"
-
-msgid "HELP_scan_linked"
-msgstr ""
-"Symboli linkin alihakemistot tallennetaan myös mediarakenteisiin (esim. DVD)\n"
-"Tämä voi Estä tahattomien kiintolevyjen tai verkkoasemien herääminen."
 
 msgid "Hide Cover"
 msgstr "Piilota kansikuva"
@@ -1284,6 +1111,22 @@ msgstr "Piilottaa poistettavan tallenteen"
 
 msgid "Hide movies being moved"
 msgstr "Piilota siirrettävä tallenne"
+
+msgid "Hide the MiniTV in the background while a cover is shown."
+msgstr "Määrittää, pitäisikö PieniTV piilottaa taustalla, kun lista näytetään"
+
+msgid ""
+"Hide the files and directories listed in '/etc/enigma2/emc-hide.cfg'.\n"
+"Changing this setting requires a GUI restart!"
+msgstr ""
+"Jos se on aktivoitu, käytetään tiedostossa '/etc/enigma2/emc-hide.cfg'Tiedostoja ja hakemistoja ei näytetä.\n"
+"Tämän asetuksen muuttaminen vaatii järjestelmän:n uudelleenkäynnistyksen!"
+
+msgid "Hindi"
+msgstr ""
+
+msgid "Hiri Motu"
+msgstr ""
 
 msgid "HomeEnd"
 msgstr "Tallennelistan alkuun/loppuun"
@@ -1307,6 +1150,9 @@ msgid ""
 "Select some movies with the VIDEO-button, move the cursor on top of the destination directory and press yellow."
 msgstr ""
 
+msgid "Hungarian"
+msgstr ""
+
 msgid "IMDBSearch / EMC-TMDBInfo / TMDBInfo / TMBDInfo / CSFDInfo"
 msgstr "IMDBSearch / EMC-TMDBInfo / TMDBInfo / TMBDInfo / CSFDInfo"
 
@@ -1316,14 +1162,74 @@ msgstr "IMDb"
 msgid "IMDb Search"
 msgstr "IMDb Haku"
 
+msgid "Icelandic"
+msgstr ""
+
 msgid "Icon shown for initially unknown count / size"
 msgstr "Näytä symboli, jos numero ja koko eivät ole tiedossa alussa"
+
+msgid "Ido"
+msgstr ""
+
+msgid "If movies are played with a distorted aspect ratio, it can help not to stop live TV but to reduce the MiniTV to a single pixel."
+msgstr ""
+"Tallenteen toistoa vastaan ​​vääristynyt kuvasuhde (esim. Gigablue Quad)\n"
+"Älä lopeta suoraa televisiota, sen sijaan pienennä PieniTV"
+
+msgid "If the end of a running recording is reached during playback, e.g. by fast forward or by skipping, EMC is closed and the live channel of the recording is shown."
+msgstr "Toistettaessa vielä kesken olevaa äänitystä, kun loppu on saavutettu,esim. pikakelaus eteenpäin tai\" hyppääminen eteenpäin `suoraan live-kuvaan"
+
+msgid ""
+"If the receiver restarts during a recording, the recording is continued in a new file with a number at the end of the file name.\n"
+"With this option the number is appended to the title."
+msgstr ""
+"Jos Enigma2 käynnistyy uudelleen tallennuksen aikana, tallennus E2:stajatkuu automaattisesti ja uusi tiedosto peräkkäin\n"
+"Tämä lisää tämän numeron otsikkoon."
+
+msgid "Igbo"
+msgstr ""
+
+msgid ""
+"Ignore a resume position within the first 10 seconds.\n"
+"If playback is stopped during the first 10 seconds, no resume is offered the next time."
+msgstr ""
+"Ohittaa aloitusmerkin alle 10 sekunnissa.\n"
+"Jos pysähdyt ensimmäisten 10 sekunnin kuluessa, jatkoa ei tehdä"
+
+msgid "Indonesian"
+msgstr ""
 
 msgid "Information"
 msgstr "Tiedot"
 
+msgid "Interlingua (International Auxiliary Language Association)"
+msgstr ""
+
+msgid "Interlingue"
+msgstr ""
+
+msgid "Inuktitut"
+msgstr ""
+
+msgid "Inupiaq"
+msgstr ""
+
+msgid "Irish"
+msgstr ""
+
 msgid "Italian"
 msgstr ""
+
+msgid "Japanese"
+msgstr ""
+
+msgid "Javanese"
+msgstr ""
+
+msgid ""
+"Jump automatically to the first marker if it is located at the beginning of the recording.\n"
+"(This can help to skip the lead time automatically.)"
+msgstr "Määrittää, hypätäänkö tallennetta toistettaessa suoraan ensimmäiseen kirjanmerkkiin vai aloitetaanko aivan alusta."
 
 msgid "Jump to first mark when playing movie"
 msgstr "Hyppää ensimmäiseen kirjanmerkkiin tallennetta toistettaessa"
@@ -1331,17 +1237,67 @@ msgstr "Hyppää ensimmäiseen kirjanmerkkiin tallennetta toistettaessa"
 msgid "KEYMAPPING"
 msgstr "Näppäin asettelu"
 
+msgid "Kalaallisut"
+msgstr ""
+
+msgid "Kannada"
+msgstr ""
+
+msgid "Kanuri"
+msgstr ""
+
+msgid "Kashmiri"
+msgstr ""
+
+msgid "Kazakh"
+msgstr ""
+
+msgid ""
+"Keep the content of directories that were already read in memory.\n"
+"The movie list opens faster and sleeping disks are not woken up."
+msgstr "Määrittää, käytetäänkö tiedostoille ja hakemistoille välimuistia. Välimuistin käyttö nopeuttaa toimintaa."
+
 msgid "Key period value (50-900)"
 msgstr "Näppäin painalluksen arvo (50-900)"
 
 msgid "Key repeat value (250-900)"
 msgstr "Näppäin painalluksen arvo (250-900)"
 
+msgid "Khmer"
+msgstr ""
+
+msgid "Kikuyu"
+msgstr ""
+
+msgid "Kinyarwanda"
+msgstr ""
+
+msgid "Kirghiz"
+msgstr ""
+
+msgid "Komi"
+msgstr ""
+
+msgid "Kongo"
+msgstr ""
+
+msgid "Korean"
+msgstr ""
+
+msgid "Kuanyama"
+msgstr ""
+
+msgid "Kurdish"
+msgstr ""
+
 msgid "LANGUAGE"
 msgstr "Valitse Kieli"
 
 msgid "Language:"
 msgstr "Kieli:"
+
+msgid "Lao"
+msgstr ""
 
 msgid "Last played movie/playlist not available..."
 msgstr ""
@@ -1358,8 +1314,17 @@ msgstr "Hakemiston 'Viimeisimmät tallennukset' aikaraja"
 msgid "Latest Recordings directory use emc-noscan.cfg"
 msgstr "Hakemistossa Viimeisimmät tallenteet jotka käyttävät emc-noscan.cfg"
 
+msgid "Latin"
+msgstr ""
+
+msgid "Latvian"
+msgstr ""
+
 msgid "Leave Movie with Exit"
 msgstr "Poistu toistosta Exit näppäimellä"
+
+msgid "Leave out the directories listed in '/etc/enigma2/emc-noscan.cfg' when the 'Latest Recordings' directory is created."
+msgstr "Viimeisimpien tallenteiden hakemistossa emc-noscan.cfg"
 
 msgid "Light green"
 msgstr "Valean vihreä"
@@ -1373,18 +1338,40 @@ msgstr "Vaalean oranssi"
 msgid "Light red"
 msgstr "Vaalean punainen"
 
+msgid "Limburgish"
+msgstr ""
+
 #, fuzzy
 msgid "Limit file operations in dirs from emc-noscan.cfg"
 msgstr "Hakemistossa Viimeisimmät tallenteet jotka käyttävät emc-noscan.cfg"
 
+msgid ""
+"Limits how far you can navigate up from 'Movie home' in the directory tree.\n"
+"With 'Directory up' in the EMC menu it is still possible to go beyond this limit."
+msgstr ""
+"Tätä voidaan käyttää rajoittamaan sitä, kuinka pitkälle hakemistorakenteessa \"\n"
+"\"Tallennelistassa \"voidaan navigoida. MENU näppäimellä \n"
+"\"Hakemisto ylös\" voit silti ylittää tämän rajauksen"
+
+msgid "Lingala"
+msgstr ""
+
 msgid "Link"
 msgstr "Linkki"
+
+msgid ""
+"Links are resolved and the real path is shown as extended description.\n"
+"Disable this option if you have problems with the spinner or with a NAS being woken up."
+msgstr "Ratkaise linkit ja näytä todellinen polku"
 
 msgid "List entries to skip"
 msgstr "Kuinka monta tallennetta hypätään kerralla"
 
 msgid "Listbox is skin able"
 msgstr "Teema tallenneluettolossa"
+
+msgid "Lithuanian"
+msgstr ""
 
 #, fuzzy
 msgid "Load Genre:"
@@ -1405,6 +1392,9 @@ msgstr "Kesto:"
 #, fuzzy
 msgid "Load Vote:"
 msgstr "Pisteet:"
+
+msgid "Load additional information for the title, e.g. the episode title, from the .meta file."
+msgstr "Yritä lukea lisää otsikoita ja muuta .meta-tiedostoista"
 
 msgid "Load default settings will overwrite all settings, really load them?"
 msgstr ""
@@ -1427,17 +1417,65 @@ msgstr "Keltainen näppäin (pitkä)"
 msgid "LongInfo Button"
 msgstr "Info näppäin (pitkä)"
 
+msgid "Luba-Katanga"
+msgstr ""
+
+msgid "Luxembourgish"
+msgstr ""
+
 msgid "MM/DD HH:MM"
+msgstr ""
+
+msgid "MOVIE HOME"
+msgstr ""
+
+msgid "MOVIE LIST"
+msgstr ""
+
+msgid "Macedonian"
+msgstr ""
+
+msgid "Malagasy"
+msgstr ""
+
+msgid "Malay"
+msgstr ""
+
+msgid "Malayalam"
+msgstr ""
+
+msgid "Maltese"
 msgstr ""
 
 msgid "Manage Cover"
 msgstr "Hallitse kuvia"
+
+msgid "Manx"
+msgstr ""
+
+msgid "Maori"
+msgstr ""
+
+msgid "Marathi"
+msgstr ""
 
 msgid "Mark all movies"
 msgstr "Valitse kaikki tallenteet"
 
 msgid "Mark new recordings with a star"
 msgstr "Merkitse uudet tallenteet tähdellä"
+
+msgid "Mark recordings that are less than one day old and have not been watched yet with a star."
+msgstr "Määrittää, merkitäänkö uudet tallenteet tähdellä tallennelistassa."
+
+msgid "Marshallese"
+msgstr ""
+
+msgid "Maximum age of the recordings shown in the 'Latest Recordings' directory."
+msgstr "Määrittää, kuinka kauan uusia tallenteita säilytetään hakemistossa 'Viimeisimmät tallennukset'."
+
+msgid "Menu"
+msgstr ""
 
 msgid "Method of hiding MiniTV"
 msgstr "Menetelmä piilottaa PieniTV"
@@ -1447,6 +1485,12 @@ msgstr ""
 
 msgid "Minutes"
 msgstr "minuuttia"
+
+msgid "Miscellaneous languages"
+msgstr ""
+
+msgid "Mongolian"
+msgstr ""
 
 msgid "Month"
 msgstr "kuukausi"
@@ -1465,6 +1509,9 @@ msgstr "Siirrä"
 
 msgid "Move Files"
 msgstr "Siirrä tiedostoja"
+
+msgid "Move all watched recordings in 'Movie home' and its subdirectories to the trashcan when they have reached the age specified below."
+msgstr "Määrittää, siirretäänkö loppuun asti katsotut tallenteet automaattisesti roskakoriin. Huomioi erillinen asetus, jolla määritetään, missä vaiheessa tallenne luokitellaan loppuun asti katsotuksi!"
 
 msgid "Move cursor down"
 msgstr "Siirrä kursoria alaspäin"
@@ -1560,12 +1607,27 @@ msgstr "Päälistan alkuun"
 msgid "Movietitle:"
 msgstr ""
 
+msgid "Multiple languages"
+msgstr ""
+
 msgid "N/A"
 msgstr "N/A"
 
-#, fuzzy
-msgid "Next auto-start in "
-msgstr "automaattinen käynnistysikkuna loppuu"
+msgid "Nauru"
+msgstr ""
+
+msgid "Navajo"
+msgstr ""
+
+msgid "Ndonga"
+msgstr ""
+
+msgid "Nepali"
+msgstr ""
+
+#, python-format
+msgid "Next auto-start in %(hours)d h %(minutes)d min"
+msgstr ""
 
 msgid "No"
 msgstr "Ei"
@@ -1573,9 +1635,6 @@ msgstr "Ei"
 #, python-format
 msgid "No Cover: %s"
 msgstr "Ei löytynyt: %s"
-
-msgid "No DVD-Player found!"
-msgstr "DVD-soitinta ei löydy!"
 
 msgid "No Movies found!"
 msgstr "Tallenteita ei löydy!"
@@ -1585,6 +1644,9 @@ msgstr ""
 
 msgid "No limit"
 msgstr "Ei rajoitettu"
+
+msgid "No linguistic content"
+msgstr ""
 
 msgid "No override"
 msgstr "Älä korvaa"
@@ -1599,21 +1661,61 @@ msgstr "Tallenteita ei löydy!"
 msgid "No script operation for VLC streams."
 msgstr ""
 
+msgid "North Ndebele"
+msgstr ""
+
+msgid "Northern Sami"
+msgstr ""
+
+msgid "Norwegian"
+msgstr ""
+
+msgid "Norwegian Bokmål"
+msgstr ""
+
+msgid "Norwegian Nynorsk"
+msgstr ""
+
 msgid "Not all timers have been stopped. Modify them with the timer editor."
 msgstr ""
 
 msgid "Nothing was found !"
 msgstr "Mitään ei löytynyt!"
 
-msgid "OSError - please reload list (EMC menu)"
-msgstr ""
+msgid "Number of days files remain in the trashcan before they are deleted permanently."
+msgstr "Määrittää, kuinka monta päivää poistettuja tallenteita säilytetään roskakorissa ennen kuin ne poistetaan lopullisesti."
+
+#, fuzzy
+msgid "Number of days watched recordings remain in 'Movie home' before they are moved to the trashcan."
+msgstr "Määrittää, siirretäänkö loppuun asti katsotut tallenteet automaattisesti roskakoriin. Huomioi erillinen asetus, jolla määritetään, missä vaiheessa tallenne luokitellaan loppuun asti katsotuksi!"
+
+msgid ""
+"Number of list entries the bouquet buttons jump over at once.\n"
+"Only used when 'Bouquet buttons behaviour' is set to 'Skip'."
+msgstr "Määrittää, kuinka monta tallennetta hypätään yhdellä kertaa, kun painetaan kanavanäppäimiä (+/-)."
 
 msgid "OTHER"
 msgstr "Muut"
 
+msgid "Occitan (post 1500); Provençal"
+msgstr ""
+
 #, fuzzy
 msgid "Off"
 msgstr "pois"
+
+msgid "Ojibwa"
+msgstr ""
+
+msgid "Once a day EMC deletes the files that have been in the trashcan longer than specified below."
+msgstr "Määrittää, siivotaanko roskakorista päivittäin automaattisesti vanhat tallenteet."
+
+#, fuzzy
+msgid "Only directories with more entries than specified here are kept in the cache."
+msgstr ""
+"Tätä voidaan käyttää rajoittamaan sitä, kuinka pitkälle hakemistorakenteessa \"\n"
+"\"Tallennelistassa \"voidaan navigoida. MENU näppäimellä \n"
+"\"Hakemisto ylös\" voit silti ylittää tämän rajauksen"
 
 msgid "Open"
 msgstr "Avaa"
@@ -1633,12 +1735,33 @@ msgstr "Avaa ajastusluettelo"
 msgid "Open menu"
 msgstr "Avaa valikko"
 
+msgid "Opens the About dialog box."
+msgstr "Näyttää tietoja EMC -lisäosasta."
+
 msgid "Orange"
 msgstr "Oranssi"
+
+msgid "Oriya"
+msgstr ""
+
+msgid "Oromo"
+msgstr ""
+
+msgid "Ossetian; Ossetic"
+msgstr ""
 
 #, fuzzy
 msgid "Own Path to movie picons"
 msgstr "Kanavalogojen sijainti"
+
+msgid "PLAYBACK"
+msgstr ""
+
+msgid "Pali"
+msgstr ""
+
+msgid "Panjabi"
+msgstr ""
 
 msgid "Path to movie picons"
 msgstr "Kanavalogojen sijainti"
@@ -1646,11 +1769,24 @@ msgstr "Kanavalogojen sijainti"
 msgid "Percent (%)"
 msgstr "Prosenttia (%)"
 
+msgid ""
+"Percentage from which a movie counts as partially watched.\n"
+"The color of the progress display changes then."
+msgstr "Määrittää, kuinka monta prosenttia tallenteesta saa olla korkeintaa katsottu, jotta se luokitellaan katsomattomaksi."
+
+msgid ""
+"Percentage from which a movie counts as watched.\n"
+"The color of the progress display changes then."
+msgstr "Määrittää, kuinka monta prosenttia tallenteesta pitää olla vähintään katsottu, jotta se luokitellaan katsotuksi."
+
 msgid "Performance"
 msgstr "Suorituskyky"
 
 msgid "Permanently delete all files in trashcan?"
 msgstr "Poista pysyvästi kaikki roskakorissa olevat tiedostot?"
+
+msgid "Persian"
+msgstr ""
 
 msgid "Play All"
 msgstr "Toista kaikki"
@@ -1675,6 +1811,12 @@ msgstr "Toista nykyinen soittolista satunnaisjärj."
 msgid "Play selected movie(s)"
 msgstr "Toista valitut tallenteet"
 
+msgid "Play the selected recording in the MiniTV after the delay set below."
+msgstr "Määrittää, käytetäänkö tallenteen esikatselua vai ei. Mikäli esikatselu on käytössä, se käynnistyy, kun valintapalkin pysäyttää ko. tallenteen kohdalle ja odottaa erikseen määritellyn viiveen verran."
+
+msgid "Playback can be stopped with the EXIT button in addition to the STOP button."
+msgstr "Poistuu Exit näppäimellä elokuvasta/nauhoituksen katselusta"
+
 msgid "Playlist Options"
 msgstr "Soittolistan valinnat"
 
@@ -1691,14 +1833,21 @@ msgid ""
 "Try to save the Playlist with another name?"
 msgstr ""
 
+msgid "Plugin not found!"
+msgstr ""
+
+msgid "Polish"
+msgstr ""
+
 msgid "Portuguese"
 msgstr ""
 
 msgid "Position movie picons"
 msgstr "Kanavalogojen sijainti"
 
-msgid "Preferred EPG language"
-msgstr "Ensisijainen ohjelmaoppaan kieli"
+#, fuzzy
+msgid "Prefer AC3 tracks when an audio track is selected automatically."
+msgstr "Asetettujen tekstityskielien automaattinen valinta kun tämä aktivoitu."
 
 msgid "Preferred cover resolution (if possible):"
 msgstr ""
@@ -1731,6 +1880,12 @@ msgstr "Päivämäärän laskevasti"
 
 msgid "ProgressBar"
 msgstr "Etenemispalkki"
+
+msgid "Pushto"
+msgstr ""
+
+msgid "Quechua"
+msgstr ""
 
 msgid "REC"
 msgstr ""
@@ -1805,6 +1960,9 @@ msgstr "Uudelleennimeä valitut tallenteet"
 msgid "Replace special chars in title"
 msgstr "Korvaa erikoismerkit tallenteiden otsikoissa"
 
+msgid "Replace underscores and dots in titles with spaces."
+msgstr "Korvaa tallennus luettelossa alaviivat ja pisteet tiedostonimessä"
+
 #, fuzzy
 msgid "Reset marker from selected movie(s)"
 msgstr "Uudelleennimeä valitut tallenteet"
@@ -1823,14 +1981,38 @@ msgstr "piilota toisto"
 msgid "Rewind finished movies before playing"
 msgstr "Kelaa katsotut tallenteet alkuun ennen toistoa"
 
+msgid "Romanian"
+msgstr ""
+
+msgid "Romansh"
+msgstr ""
+
+msgid "Rundi"
+msgstr ""
+
 msgid "Runtime:"
 msgstr "Kesto:"
+
+msgid "Russian"
+msgstr ""
 
 msgid "SINGLE COVER-SEARCH"
 msgstr ""
 
 msgid "SKIN-SETTINGS"
 msgstr "Teema asetukset"
+
+msgid "Samoan"
+msgstr ""
+
+msgid "Sango"
+msgstr ""
+
+msgid "Sanskrit"
+msgstr ""
+
+msgid "Sardinian"
+msgstr ""
 
 msgid "Save"
 msgstr "Tallenna"
@@ -1843,6 +2025,11 @@ msgstr "Tallenna nykyinen soittolista"
 
 msgid "Save description to movie.txt file:"
 msgstr "Tallenna ohjelmakuvaus movie.txt tiedostoon"
+
+msgid ""
+"Save title, description and length of the recordings in a file on the receiver.\n"
+"This way large directories, especially on network shares, open quickly even after a restart."
+msgstr ""
 
 msgid "Scan for DVD structures"
 msgstr "Hae DVD hakemistot"
@@ -1859,8 +2046,16 @@ msgstr "Hae elokuva hakemistot"
 msgid "Scan linked folders"
 msgstr "Skannaa linkitetyt hakemistot"
 
+msgid "Scottish Gaelic"
+msgstr ""
+
 msgid "Search"
 msgstr "Hae"
+
+msgid ""
+"Search .iso files for Blu-ray structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr "Tämä mahdollistaa Blu-ray-rakenteiden etsimisen hakemistosta .iso"
 
 #, fuzzy
 msgid "Search Results per Search Site (without counting cover range):"
@@ -1869,6 +2064,23 @@ msgstr "Hakutulokset tallenteelle:"
 #, fuzzy
 msgid "Search Results per Search Site:"
 msgstr "Hakutulokset tallenteelle:"
+
+msgid ""
+"Search directories for Blu-ray structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr "Tämä mahdollistaa Bluray hakemistojen etsimisen"
+
+msgid ""
+"Search directories for DVD structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr ""
+"Tätä voidaan käyttää DVD-rakenteiden hakemiseen hakemistoista yleensäyleensä.\n"
+"Tämä voi tahattomasti herättää kiintolevyt tai verkkoasemat"
+
+msgid ""
+"Search directories for movie structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr "Tämä mahdollistaa elokuvat hakemistojen etsimisen"
 
 msgid "Search filter for matching existing terms in the title:"
 msgstr ""
@@ -1882,6 +2094,14 @@ msgstr "Haetaan %s"
 
 msgid "Searching..."
 msgstr "Haetaan..."
+
+#, fuzzy
+msgid "Second audio language to be selected, if available."
+msgstr "Valitsee ääniraita automaattisen kielen valinnan mukaan."
+
+#, fuzzy
+msgid "Second subtitle language to be selected, if available."
+msgstr "Asetettujen tekstityskielien automaattinen valinta kun tämä aktivoitu."
 
 #, fuzzy
 msgid "Secondary playback audio language"
@@ -1900,11 +2120,100 @@ msgstr "Kelaa eteenpäin"
 msgid "Select Location"
 msgstr "Valitse sijainti"
 
+msgid "Select in which situations the MiniTV is hidden."
+msgstr "Määrittää, missä tilanteissa PieniTV pitäisi piilottaa."
+
+msgid "Select the audio track automatically by the languages set below."
+msgstr "Valitsee ääniraita automaattisen kielen valinnan mukaan."
+
+msgid "Select the background of the cover."
+msgstr ""
+
+msgid "Select the button that opens EMC."
+msgstr "Määrittää, millä näppäimellä EMC käynnistyy."
+
+msgid "Select the directory for the debug log file."
+msgstr "Kansio minne loki tiedosto tallennetaan."
+
+msgid "Select the format of the date shown for each recording in the movie list, or hide the date."
+msgstr "Piilota päivämäärä tai valitse päivämäärä, joka näytetään tallennus listan jokaiselle tallenukselle."
+
+#, fuzzy
+msgid ""
+"Select the layout of the original EMC skin.\n"
+"EMC has to be reopened afterwards."
+msgstr "Käytä oletus teemaa (uudelleen käynnistys tarvittaan valinnan jälkeen"
+
+msgid "Select the sort order of the movie list when EMC is started."
+msgstr "Määrittää oletus lajittelujärjestyksen, kun tallennelista käynnistetään."
+
+msgid "Select the subtitles automatically by the languages set below."
+msgstr "Asetettujen tekstityskielien automaattinen valinta kun tämä aktivoitu."
+
+msgid "Select what the bouquet buttons do in the movie list: jump to the beginning or end of the list, skip a number of entries or change the folder."
+msgstr "Määrittää, mitä kanavanäppäimien (+/-) painallus tekee."
+
+msgid "Select what the receiver does automatically once a day."
+msgstr "Päivittäinen automaattinen käynnistys"
+
+#, fuzzy
+msgid ""
+"Select when EMC checks for dead links.\n"
+"Fewer checks help to keep external disks in standby, but files that no longer exist may still be shown."
+msgstr "Näytä symlinkit"
+
+#, fuzzy
+msgid "Select where the picons are shown."
+msgstr "Kanavalogojen sijainti"
+
+msgid "Select whether number, size or description of the directories and the trashcan are aligned left, centered or right."
+msgstr ""
+"Tässä tekstin vaakasuuntainen tasaus lukuun, kokoon tai Määritettävän hakemiston ja roskakorin tiedot.\n"
+"Näytetäänkö näyttö vasemmalla, keskellä vai oikealla."
+
+msgid "Select whether the date is aligned left, centered or right."
+msgstr ""
+"Tässä vaakasuora tekstin tasaus kohteelle \n"
+"määritettävä päivämäärä.\n"
+"Näytetäänkö näyttö vasemmalla, keskellä vai oikealla."
+
+msgid "Select which bookmarks are shown in the movie list."
+msgstr "Määrittää, näytetäänkö kirjanmerkkejä tallennelistassa. Ja jos kyllä, niin mitkä kirjanmerkit."
+
+msgid "Serbian"
+msgstr ""
+
 msgid "Set path to save the folder Cover:"
 msgstr ""
 
 msgid "Set permanent sort"
 msgstr "Määritä pysyvä lajittelujärjestys"
+
+msgid ""
+"Set the path of the trashcan.\n"
+"If the trashcan is enabled, deleted files are moved to this directory."
+msgstr "Määrittää roskakorin käyttämän hakemiston."
+
+msgid "Set the path of your 'Movie home' directory."
+msgstr "Oletus tallennuslista polku"
+
+msgid "Set the path where the picons are stored."
+msgstr "Määrittää hakemiston, jossa kanavalogot sijaitsevat."
+
+msgid "Sets the default color for partially watched movies."
+msgstr "Oletus väri kesken katsomattomissa tallenteissa"
+
+msgid "Sets the default color for running recordings."
+msgstr "Oletus väri kun ohjelmaa tallennetaan"
+
+msgid "Sets the default color for the highlighted movie."
+msgstr "Oletus väri kun korostettu tallenne on merkattu"
+
+msgid "Sets the default color for unwatched movies."
+msgstr "Oletus väri katsomattomissa tallenteissa"
+
+msgid "Sets the default color for watched movies."
+msgstr "Oletus väri katsotuissa tallenteissa"
 
 msgid "Settings have been Saved."
 msgstr ""
@@ -1915,6 +2224,9 @@ msgstr "Asetukset"
 #, fuzzy
 msgid "Setup open"
 msgstr "Asetukset"
+
+msgid "Shona"
+msgstr ""
 
 msgid "Short watching percent"
 msgstr "Luokittele tallenne katsomattomaksi, kun katsottu enintään (%)"
@@ -1946,8 +2258,37 @@ msgstr "Näytä hakemistopolku laajennetun ohjelmakuvauksen puuttuessa"
 msgid "Show VLC directory"
 msgstr "Näytä VLC-hakemisto"
 
+msgid "Show a VLC directory if the VLC player plugin is installed."
+msgstr "Määrittää, näytetäänkö VLC-hakemistoa."
+
+msgid "Show a default cover if no cover is available."
+msgstr "Määrittää, näytetäänkö tallenteen takakannen kuva, mikäli sellainen löytyy."
+
+msgid "Show a matching icon in front of each recording in the movie list."
+msgstr "Määrittää, näytetäänkö tallenteen nimen edessä kuvaketta vai ei."
+
+msgid "Show a message whether a file could be added to the playlist or not."
+msgstr "Määrittää, näytetäänkö viesti, kun tiedosto lisätään soittolistalle."
+
+msgid ""
+"Show a virtual directory with the latest recordings in 'Movie home'.\n"
+"It also contains the recordings from the subdirectories of 'Movie home'."
+msgstr "Määrittää, näytetäänkö hakemistoa 'Viimeisimmät tallennukset' tallennelistassa."
+
+msgid "Show an arrow for symlinks."
+msgstr "Näytä linkin nuoli"
+
+msgid "Show an icon instead of the text as long as the number of files and/or the used disk space of a directory are not known yet."
+msgstr ""
+"Tässä voit määrittää, onko hakemistojen symboli\n"
+"näkyy, jos tiedostojen määrä ja / tai\n"
+"Käytetty tila on tuntematon"
+
 msgid "Show audio metadata"
 msgstr "Näytä äänen metatiedot"
+
+msgid "Show covers if available."
+msgstr "Määrittää, näytetäänkö tallenteen kansikuva, mikäli sellainen löytyy."
 
 msgid "Show current Playlist"
 msgstr "Näytä nykyinen soittolista"
@@ -1971,8 +2312,16 @@ msgstr "Näytä tallennekuvakkeet tallennelistassa"
 msgid "Show experimental options"
 msgstr "Näytä testikäytössä olevat ominaisuudet"
 
+msgid "Show experimental options that prevent devices (hard disks, NAS) from being woken up."
+msgstr "Määrittää, näytetäänkö valikoissa ominaisuuksia, jotka ovat vasta testikäytössä."
+
 msgid "Show fallback cover"
 msgstr "Näytä takakannen kuva"
+
+msgid ""
+"Show how much of a recording was watched, as a progress bar or in percent.\n"
+"With 'Movie Color' the progress is only shown by the color of the icon and the text."
+msgstr "Määrittää, näytetäänkö tallenneluettelossa tilakuvaketta, joka kertoo, kuinka pitkälle tallennetta on katsottu."
 
 msgid "Show info at the bottom"
 msgstr ""
@@ -2004,6 +2353,25 @@ msgstr "Käytä tallenteen esikatselua"
 msgid "Show movie progress"
 msgstr "Tallenneluettelon tilakuvakkeet"
 
+msgid ""
+"Show or hide EMC in the extensions menu.\n"
+"The extensions menu is normally opened with the blue button."
+msgstr "Määrittää, näytetäänkö EMC laajennusvalikossa."
+
+msgid "Show or hide EMC in the main menu."
+msgstr "Näytä EMC päävalikossa"
+
+msgid "Show or hide directories in the movie list."
+msgstr "Näytä hakemistot"
+
+msgid "Show or hide symlinks in the movie list."
+msgstr "Näytä symlinkit"
+
+msgid ""
+"Show or hide the EMC setup in the extensions menu.\n"
+"The extensions menu is normally opened with the blue button."
+msgstr "Näytä asetukset laajennus valikossa."
+
 msgid "Show plugin config in extensions menu"
 msgstr "Näytä EMC asetukset laajennusvalikossa"
 
@@ -2012,6 +2380,39 @@ msgstr "Näytä tallennuksen todellinen pituus"
 
 msgid "Show symlinks"
 msgstr "Näytä symlinkit"
+
+msgid "Show the actual length of recordings that are still running."
+msgstr "Näytää tallennuksen todellinen pituuden"
+
+msgid "Show the message 'Reading directory...' while a directory is being read."
+msgstr "Piilottaa tekstin \" Lue hakemisto lukiessasi hakemistoa."
+
+msgid "Show the metadata (tags) of audio files in the movie list."
+msgstr "Näytä äänen metatiedot tallenne listassa."
+
+msgid "Show the number of recordings and/or the used disk space of the directories."
+msgstr ""
+"Hakemistojen osalta tallenteiden lukumäärä,\n"
+"käytetty tallennustila tai molemmat näytetään yhdessä"
+
+msgid "Show the number of recordings and/or the used disk space of the trashcan."
+msgstr "Määrittää, näytetäänkö roskakorin tiedot ja jos, niin missä muodossa."
+
+msgid "Show the path if no extended description is available."
+msgstr "Määrittää, näytetäänkö tallenteen hakemistopolku silloin, kun laajennettua ohjelmakuvausta ei ole saatavilla."
+
+msgid "Show the picon of the channel next to the movie title."
+msgstr "Määrittää, näytetäänkö tallenteen nimen yhteydessä sen kanavan logo, jolta tallennus on tehty."
+
+msgid "Show the size of the selected directory in the info area of the skin."
+msgstr "Määrittää, näytetäänkö tallennelistassa hakemiston koko."
+
+msgid ""
+"Show the trashcan directory in the movie list.\n"
+"(The trashcan can always be opened with the EMC menu, even if it is hidden.)"
+msgstr ""
+"Näyttää roskakorin tallenusluottelossa.\n"
+"(Roskakori voidaan aina avata myös valikon kautta kun se on piilotettu.)"
 
 msgid "Show trashcan directory"
 msgstr "Näytä roskakorin hakemisto"
@@ -2026,11 +2427,20 @@ msgstr "Toista kaikki satunnaisessa järjestyksessä"
 msgid "Shuffle All starting"
 msgstr "Toista kaikki satunnaisessa järjestyksessä"
 
+msgid "Sichuan Yi"
+msgstr ""
+
+msgid "Sindhi"
+msgstr ""
+
 msgid "Single Search:"
 msgstr "Yksittäinen haku"
 
 msgid "Single search"
 msgstr "Yksittäinen haku"
+
+msgid "Sinhalese"
+msgstr ""
 
 msgid "Skip"
 msgstr "Hyppää tallennelistassa"
@@ -2038,6 +2448,15 @@ msgstr "Hyppää tallennelistassa"
 msgid ""
 "Skipping movie, the file does not exist.\n"
 "\n"
+msgstr ""
+
+msgid "Slovak"
+msgstr ""
+
+msgid "Slovenian"
+msgstr ""
+
+msgid "Somali"
 msgstr ""
 
 msgid "Some settings changes require GUI restart to take effect."
@@ -2051,6 +2470,12 @@ msgstr "Lajitteluasetukset"
 
 msgid "Sort Order"
 msgstr "Lajittelujärjestys"
+
+msgid "Sotho, Southern"
+msgstr ""
+
+msgid "South Ndebele"
+msgstr ""
 
 msgid "Spanish"
 msgstr ""
@@ -2077,8 +2502,20 @@ msgstr "Pysäytä toisto"
 msgid "Style for original EMC-skin (needs reopen)"
 msgstr "Käytä oletus teemaa"
 
+msgid "Sundanese"
+msgstr ""
+
 msgid "Suppress scan in selected folders"
 msgstr "Estä skannaus valituissa hakemistoissa "
+
+msgid "Swahili"
+msgstr ""
+
+msgid "Swati"
+msgstr ""
+
+msgid "Swedish"
+msgstr ""
 
 msgid "TMBD Info"
 msgstr "TMBD Info"
@@ -2098,6 +2535,24 @@ msgstr ""
 msgid "TV-button"
 msgstr "TV-näppäin"
 
+msgid "Tagalog"
+msgstr ""
+
+msgid "Tahitian"
+msgstr ""
+
+msgid "Tajik"
+msgstr ""
+
+msgid "Tamil"
+msgstr ""
+
+msgid "Tatar"
+msgstr ""
+
+msgid "Telugu"
+msgstr ""
+
 #, fuzzy
 msgid "Tertiary playback audio language"
 msgstr "Valitse ääniraita automaattisesti"
@@ -2105,6 +2560,24 @@ msgstr "Valitse ääniraita automaattisesti"
 #, fuzzy
 msgid "Tertiary playback subtitle language"
 msgstr "Näytä tekstitys automaattisesti"
+
+msgid "Text shown for a directory as long as the number of files and the used disk space are not known yet."
+msgstr ""
+"Tässä voit määrittää, miten hakemistojen teksti\n"
+"pitäisi näyttää tältä näyttää, kun\n"
+"Tiedostoja ja käytettyä tilaa ei tunneta"
+
+msgid "Text shown for a directory as long as the number of files is not known yet."
+msgstr ""
+"Tässä voit määrittää, miten hakemistojen teksti\n"
+"pitäisi näyttää tältä näyttää, kun\n"
+"Tiedostoja ei tunneta."
+
+msgid "Text shown for a directory as long as the used disk space is not known yet."
+msgstr ""
+"Tässä voit määrittää, miten hakemistojen teksti\n"
+"pitäisi näyttää tältä näyttää\n"
+"Käytetty tila on tuntematon"
 
 msgid "Text shown for initially unknown count and size"
 msgstr "Teksti näytetään aluksi tuntemattomalle määrälle ja koolle"
@@ -2115,9 +2588,28 @@ msgstr "Alun tuntemattoman hakemistokoon teksti"
 msgid "Text shown for initially unknown file count"
 msgstr "Teksti aluksi tuntemattomalle tiedostomäärälle\""
 
+msgid "Thai"
+msgstr ""
+
+msgid ""
+"The current position is saved as a marker every time playback is stopped.\n"
+"Later you can jump to these markers with the < and > buttons, independent of the resume function."
+msgstr "Määrittää, tallennetaanko viimeksi katsottu kohta automaattisesti kirjanmerkiksi. Jos päällä, mm. stop-näppäimen painallus luo automaattisesti kirjanmerkin, josta voi jatkaa seuraavalla kerralla."
+
+msgid "The directories listed in '/etc/enigma2/emc-topdir.cfg' are shown at the beginning of the movie list."
+msgstr ""
+
 #, python-format
 msgid "The directory %s is already locked. Do you want to unlock it and all its subfolders?"
 msgstr "Hakemisto %s on jo lukittu. Haluatko poistaa lukituksen (mukaanlukien kaikki sen alihakemistot)?"
+
+msgid ""
+"The directory is read again every time EMC is opened.\n"
+"(Otherwise the list from the last time is shown.)"
+msgstr "Hakemisto luetaan uudelleen joka kerta, kun Tallennelista avataan"
+
+msgid "The file extension (file format) is appended to the title."
+msgstr "Määrittää, näytetäänkö tallennelistassa tallenteen nimen perässä sen formaatti (ts, mpg jne..)."
 
 #, python-format
 msgid ""
@@ -2128,11 +2620,74 @@ msgid ""
 "%s"
 msgstr ""
 
+msgid "The movie preview starts this number of seconds before the last playback position."
+msgstr "Määrittää, kuinka monta sekuntia aiemmin esikatselu käynnistetään kuin mihin tallennetta on viimeksi katsottu."
+
+msgid "The receiver is put into standby after an automatic restart."
+msgstr "Automaattisen uudelleenkäynnistyksen jälkeen vastaanotin siirtyy valmiustilaan"
+
+msgid ""
+"The recording is hidden from the movie list while it is being deleted.\n"
+"(It is deleted in the background in any case.)"
+msgstr ""
+"Piilottaa poistettavan tallenteen\n"
+"(kun sitä poistettaan taustalla.)"
+
+msgid ""
+"The recording is hidden from the movie list while it is being moved.\n"
+"(It is moved in the background in any case.)"
+msgstr "Tallenne on jo elokuvalistassa, kun sitä siirretään(Sitä siirretään aina taustalla.)"
+
+#, fuzzy
+msgid "The size of the directories listed in '/etc/enigma2/emc-noscan.cfg' is not determined automatically."
+msgstr "Viimeisimpien tallenteiden hakemistossa emc-noscan.cfg"
+
+msgid ""
+"The title is loaded from the .eit file if available, otherwise it is taken from the file name.\n"
+"(If .meta and .eit are enabled, the .meta file is read first.)"
+msgstr ""
+"Otsikko ladataan .eit-tiedostosta, jos se on käytettävissä. \n"
+"Muuten otsikko puretaan tiedostonimestä. \n"
+"(Jos .meta ja .eit on aktivoitu, luetaan ensin .meta)"
+
+msgid ""
+"The title is loaded from the .meta file if available, otherwise it is taken from the file name.\n"
+"(If .meta and .eit are enabled, the .meta file is read first.)"
+msgstr ""
+"Otsikko ladataan .metasta, jos se on käytettävissä.\n"
+"Muuten otsikko puretaan tiedostonimestä.\n"
+"(Jos .meta ja .eit on aktivoitu, luetaan ensin .meta.)"
+
+#, fuzzy
+msgid "Third audio language to be selected, if available."
+msgstr "Valitsee ääniraita automaattisen kielen valinnan mukaan."
+
+#, fuzzy
+msgid "Third subtitle language to be selected, if available."
+msgstr "Asetettujen tekstityskielien automaattinen valinta kun tämä aktivoitu."
+
 msgid "This element belongs to a locked folder and cannot be deleted!"
 msgstr ""
 
 msgid "This folder is locked or contains a locked subfolder, unlock it first!"
 msgstr ""
+
+msgid "Tibetan"
+msgstr ""
+
+msgid "Tigrinya"
+msgstr ""
+
+#, fuzzy
+msgid "Time between two repetitions while a button is held down."
+msgstr "Aika, kunnes näppäin lähetetään toistuvasti, jos sitä pidetään painettuna."
+
+msgid "Time of day when the old files in the trashcan are deleted."
+msgstr "Määrittää, mihin aikaan vuorokaudesta roskakorin päivittäinen siivoaminen suoritetaan."
+
+#, fuzzy
+msgid "Time until the repetition starts when a button is held down."
+msgstr "Aika, kunnes näppäin lähetetään toistuvasti, jos sitä pidetään painettuna."
 
 msgid "Title"
 msgstr ""
@@ -2145,6 +2700,9 @@ msgid "Toggle service selection"
 msgstr "Näytä/piilota kansikuva"
 
 msgid "Toggle viewed / not viewed"
+msgstr ""
+
+msgid "Tonga (Tonga Islands)"
 msgstr ""
 
 msgid "Total"
@@ -2171,11 +2729,47 @@ msgstr "Yritä ladata tallenteiden otsikot .eit tiedostoista"
 msgid "Try to load titles from .meta files"
 msgstr "Yritä ladata tallenteiden otsikot .meta tiedostoista"
 
+msgid "Tsonga"
+msgstr ""
+
+msgid "Tswana"
+msgstr ""
+
+msgid "Turkish"
+msgstr ""
+
+msgid "Turkmen"
+msgstr ""
+
+msgid "Twi"
+msgstr ""
+
 msgid "UNKNOWN"
+msgstr ""
+
+msgid "Uighur"
+msgstr ""
+
+msgid "Ukrainian"
+msgstr ""
+
+msgid "Unable to load movie information. Please try again later."
+msgstr ""
+
+msgid "Undetermined"
 msgstr ""
 
 msgid "Up"
 msgstr "Ylös"
+
+msgid "Urdu"
+msgstr ""
+
+#, fuzzy
+msgid ""
+"Use a trashcan. Deleted files are moved to the trashcan directory first.\n"
+"Without the trashcan files are deleted immediately after a confirmation."
+msgstr "Ota roskakori käyttöön"
 
 msgid "Use cache for files and directories"
 msgstr "Käytä välimuistia tiedostoille ja hakemistoille"
@@ -2183,11 +2777,33 @@ msgstr "Käytä välimuistia tiedostoille ja hakemistoille"
 msgid "Use original EMC-skin (needs reopen)"
 msgstr "Käytä oletus teemaa"
 
+msgid ""
+"Use the look of the movie list from the active skin if available (only <widget name=\"list\">).\n"
+"Otherwise the settings of the EMC setup are used."
+msgstr ""
+"Tallennelistan ulkonäkö on - jos saatavilla - käytetystä teemastaotettu (vain <widgetin nimi = \"luettelo\").\n"
+"Muuten EMC asetusten mukaisesti."
+
+msgid ""
+"Use the original EMC skin instead of the active skin.\n"
+"EMC has to be reopened afterwards."
+msgstr "Käytä oletus teemaa (uudelleen käynnistys tarvittaan valinnan jälkeen"
+
+#, fuzzy
+msgid "Use your own path for the picons."
+msgstr "Määrittää hakemiston, jossa kanavalogot sijaitsevat."
+
+msgid "Uzbek"
+msgstr ""
+
 msgid "VLC"
 msgstr "VLC"
 
 msgid "VLC Server not reachable"
 msgstr "VLC-palvelimeen ei saada yhteyttä"
+
+msgid "VLC servers"
+msgstr ""
 
 msgid "VLC-Dir"
 msgstr ""
@@ -2195,8 +2811,17 @@ msgstr ""
 msgid "VLC-Server"
 msgstr ""
 
+msgid "Venda"
+msgstr ""
+
 msgid "Video-button"
 msgstr "Video painike"
+
+msgid "Vietnamese"
+msgstr ""
+
+msgid "Volapük"
+msgstr ""
 
 msgid "Vote:"
 msgstr "Pisteet:"
@@ -2227,14 +2852,43 @@ msgstr "vvvv/kk/pp"
 msgid "Wake device when entering dir from emc-noscan.cfg"
 msgstr "Hakemistossa Viimeisimmät tallenteet jotka käyttävät emc-noscan.cfg"
 
+#, fuzzy
+msgid "Wake up the device when a directory listed in '/etc/enigma2/emc-noscan.cfg' is entered."
+msgstr "Viimeisimpien tallenteiden hakemistossa emc-noscan.cfg"
+
+msgid "Walloon"
+msgstr ""
+
 msgid "Week"
 msgstr "viikko"
 
 msgid "Weeks"
 msgstr "viikkoa"
 
+msgid "Welsh"
+msgstr ""
+
+msgid "Western Frisian"
+msgstr ""
+
+msgid ""
+"When a recording has been played to the end, the EMC movie list is shown again.\n"
+"(Otherwise you return to live TV.)"
+msgstr "Määrittää, avataanko tallenneluettelo, kun tallenne loppuu. Vaihtoehdolla 'ei' siirrytään TV-kuvaan."
+
+msgid ""
+"When playback is stopped, the EMC movie list is shown again.\n"
+"(Otherwise you return to live TV.)"
+msgstr "Määrittää, avataanko tallenneluettelo, kun STOP-näppäintä painetaan kesken tallenteen katselun. Vaihtoehdolla 'ei' siirrytään TV-kuvaan."
+
 msgid "White"
 msgstr "Valkoinen"
+
+msgid "Wolof"
+msgstr ""
+
+msgid "Xhosa"
+msgstr ""
 
 msgid "YYYY/MM/DD"
 msgstr "vvvv/kk/pp"
@@ -2261,6 +2915,12 @@ msgstr "Kyllä, näytä viesti"
 msgid "Yes, without Message"
 msgstr "Kyllä, älä näytä viestiä"
 
+msgid "Yiddish"
+msgstr ""
+
+msgid "Yoruba"
+msgstr ""
+
 msgid ""
 "Your Box is about to go into DeepStandby, continue?\n"
 " Select no to delay one hour"
@@ -2283,6 +2943,12 @@ msgstr ""
 
 msgid "Zap to channel after record EOF"
 msgstr "Vaihda kanavalle tallenteen jälkeen"
+
+msgid "Zhuang"
+msgstr ""
+
+msgid "Zulu"
+msgstr ""
 
 msgid "after reload list"
 msgstr ""
@@ -2308,6 +2974,11 @@ msgstr "automaattinen käynnistysikkuna alkaa"
 
 msgid "auto-start window end"
 msgstr "automaattinen käynnistysikkuna loppuu"
+
+msgid ""
+"by\n"
+"Coolman, betonme, Swiss-MAD & the many other volunteers."
+msgstr ""
 
 msgid "center"
 msgstr "keskellä"
@@ -2385,6 +3056,9 @@ msgid "off"
 msgstr "pois"
 
 msgid "only initially"
+msgstr ""
+
+msgid "or"
 msgstr ""
 
 msgid "overall"

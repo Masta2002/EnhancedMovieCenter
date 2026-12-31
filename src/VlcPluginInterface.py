@@ -21,6 +21,7 @@ from urllib.error import URLError
 from enigma import eServiceReference, eServiceCenter
 from .EMCTasker import emcDebugOut
 from Screens.MessageBox import MessageBox
+from . import _
 
 global vlcSrv, vlcDir, vlcFil
 

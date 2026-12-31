@@ -1,8 +1,9 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: EMC - betonme git\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-03-12 09:04+0100\n"
+"POT-Creation-Date: 2026-12-31 15:31+0100\n"
 "PO-Revision-Date: 2021-01-24 15:11+0200\n"
 "Last-Translator: Vytenis P. <vyteniui@gmail.com>\n"
 "Language-Team: Vytenis P. <vyteniui@gmail.com>\n"
@@ -10,12 +11,12 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 2.4.2\n"
-"X-Poedit-KeywordsList: _;gettext;gettext_noop;_\n"
-"X-Poedit-Basepath: ..\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Poedit-SourceCharset: UTF-8\n"
+"X-Generator: Poedit 2.4.2\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: _;gettext;gettext_noop;_\n"
 "X-Poedit-SearchPath-0: src\n"
+"X-Poedit-SourceCharset: UTF-8\n"
 
 msgid " Deleting remotely recorded and it will display an rec-error dialog on the other DB."
 msgstr " Nuotolinių įrašų pašalinimas ir kitoje DB parodys REC klaidos pranešimą."
@@ -68,6 +69,15 @@ msgstr "(rodyti pasirinktinį DVD garso meniu)"
 msgid "*** Multiselection active ***"
 msgstr "*** Įjungtas daugiapasirinkiminis režimas ***"
 
+msgid "-- CUT --"
+msgstr ""
+
+msgid "-- REC --"
+msgstr ""
+
+msgid "-- rec --"
+msgstr ""
+
 msgid ".../foldername.jpg"
 msgstr ".../katalogo_pavad.jpg"
 
@@ -76,6 +86,30 @@ msgstr ".../katalogo_pavad/katlogas.jpg"
 
 msgid ".../foldername/foldername.jpg"
 msgstr ".../katalogo_pavad/katalogo_pavad.jpg"
+
+msgid "A recording that was already watched to the end is played from the beginning the next time."
+msgstr "Jeu įrašas su žyme \"peržiūrėtas\" paleidžiamas iš naujo, jis bus rodomas iš pradžios."
+
+msgid "A selection of functions can be assigned to the blue button (long press)."
+msgstr "Nustatykite, kas vyks, ilgai spaudžiant 'MĖLYNĄ' mygtuką."
+
+msgid "A selection of functions can be assigned to the blue button."
+msgstr "Nustatykite, kas vyks, paspaudus 'MĖLYNĄ' mygtuką."
+
+msgid "A selection of functions can be assigned to the info button (long press)."
+msgstr "Nustatykite, kas vyks, ilgai spaudžiant 'INFO' mygtuką."
+
+msgid "A selection of functions can be assigned to the red button (long press)."
+msgstr "Nustatykite, kas vyks, ilgai spaudžiant 'RAUDONĄ' mygtuką."
+
+msgid "A selection of functions can be assigned to the red button."
+msgstr "Nustatykite, kas vyks, paspaudus 'RAUDONĄ' mygtuką."
+
+msgid "A selection of functions can be assigned to the yellow button (long press)."
+msgstr "Nustatykite, kas vyks, ilgai spaudžiant 'GELTONĄ' mygtuką."
+
+msgid "A selection of functions can be assigned to the yellow button."
+msgstr "Nustatykite, kas vyks, paspaudus 'GELTONĄ' mygtuką."
 
 msgid ""
 "ATTENTION\n"
@@ -98,6 +132,9 @@ msgstr "GARSO DUOMENYS"
 msgid "AUTOSTART"
 msgstr "AUTOPALEIDIMAS"
 
+msgid "Abkhazian"
+msgstr ""
+
 msgid "About"
 msgstr "Apie"
 
@@ -113,11 +150,33 @@ msgstr "Įtraukti į grojaraštį"
 msgid "Add to current Playlist"
 msgstr "Įtraukti į šį grojaraštį"
 
+msgid "Afar"
+msgstr ""
+
+msgid "Afrikaans"
+msgstr ""
+
 msgid "After file OPs only re-scan affected dirs"
 msgstr "Po operacijų su failais, perskenuoti tik susijusius katalogus"
 
+msgid "After file operations only the directories that were affected are scanned again."
+msgstr "Po operacijų su failais, perskenuoti tik su jomis susijusius katalogus."
+
+msgid ""
+"After selecting an entry with the VIDEO/PVR button the cursor moves in the direction specified here.\n"
+"With 'up/down' the cursor follows the last direction used."
+msgstr ""
+"Pasirinkus 'VIDEO/PVR' mygtuku, žymeklis judės nurodyta kryptimi.\n"
+"Su 'Aukštyn/Žemyn' mygtuku, žymeklis judės paskutine nustatyta kryptimi."
+
 msgid "Age of finished movies in movie folder (days)"
 msgstr "Pabaigtų filmų, esančių filmų kataloge, amžius (dienų)"
+
+msgid "Akan"
+msgstr ""
+
+msgid "Albanian"
+msgstr ""
 
 msgid "Album:"
 msgstr "Albumas:"
@@ -158,20 +217,85 @@ msgstr "pagal metaduomenis"
 msgid "Alpha sort meta date newest"
 msgstr "pagal metaduomenis, naujumą"
 
+msgid ""
+"Also search linked directories (symlinks) for media structures (e.g. DVD).\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr "Išjungti DVD struktūros nuskaitymą pagal pakatalogių simbolines nuorodas. Taip išvengiama nepageidaujamų (tinklo) diskų pabudimų."
+
 msgid "Always save current Playlist"
 msgstr "Visada išsaugoti dabartinį grojaraštį"
 
 msgid "Always save last played progress as marker"
 msgstr "Visada išsaugoti paskutinį atkūrimo stovį, kaip žymę"
 
+msgid "Amharic"
+msgstr ""
+
+msgid "Arabic"
+msgstr ""
+
+msgid "Aragonese"
+msgstr ""
+
+msgid "Armenian"
+msgstr ""
+
 msgid "Artist:"
 msgstr "Atlikėjas:"
+
+#, fuzzy
+msgid ""
+"Ask for confirmation before files are moved to the trashcan.\n"
+"Deleting files permanently always requires a confirmation."
+msgstr "Kai naudojama šiukšliadėžė, EMC klaus, arba neklaus pašalinimo patvirtinimo."
+
+msgid "Assamese"
+msgstr ""
 
 msgid "Automatic timers list cleaning"
 msgstr "Automatinis laikmačių sąrašo valymas"
 
 msgid "Available plugins menu"
 msgstr "Prieinamas įskiepių meniu"
+
+msgid "Avaric"
+msgstr ""
+
+msgid "Avestan"
+msgstr ""
+
+msgid "Avoid file operations in the directories listed in '/etc/enigma2/emc-noscan.cfg' while the device is in standby."
+msgstr "Įjungus čia, atvertas EMC vengs operacijų su failais kataloguose, esančiuose /etc/enigma2/emc-noscan.cfg."
+
+msgid "Aymara"
+msgstr ""
+
+msgid "Azerbaijani"
+msgstr ""
+
+msgid "Bambara"
+msgstr ""
+
+msgid "Bashkir"
+msgstr ""
+
+msgid "Basque"
+msgstr ""
+
+msgid "Begin of the time window for the automatic restart."
+msgstr "Langų autopaleidimo pradžios laikas."
+
+msgid "Belarusian"
+msgstr ""
+
+msgid "Bengali"
+msgstr ""
+
+msgid "Bihari"
+msgstr ""
+
+msgid "Bislama"
+msgstr ""
 
 msgid "Black"
 msgstr "juoda"
@@ -182,11 +306,23 @@ msgstr "'MĖLYNO' mygtuko funkcija"
 msgid "Bookmark"
 msgstr "Žymelė"
 
+msgid "Bosnian"
+msgstr ""
+
 msgid "Both"
 msgstr "Abu"
 
 msgid "Bouquet buttons behaviour"
 msgstr "'Bukietų' mygtuko elgesys"
+
+msgid "Breton"
+msgstr ""
+
+msgid "Bulgarian"
+msgstr ""
+
+msgid "Burmese"
+msgstr ""
 
 msgid "Button disabled"
 msgstr "Mygtukas išjungtas"
@@ -200,11 +336,21 @@ msgstr "CSFD"
 msgid "CSFD Info"
 msgstr "CSFD informacija"
 
-msgid "Can not save "
-msgstr "Nepavyksta išsaugoti "
+msgid "Cache recording information (useful for network shares)"
+msgstr ""
 
-msgid "Can not save Cover in "
-msgstr "Nepavyksta išsaugoti viršelio į "
+#, python-format
+msgid ""
+"Can not save %(file)s !\n"
+" Save Cover now in %(path)s ?"
+msgstr ""
+
+#, python-format
+msgid ""
+"Can not save Cover in %s !\n"
+"\n"
+" Now you can select another folder to save the Cover."
+msgstr ""
 
 msgid "Can not save current Playlist!"
 msgstr "Išsaugoti šio grojaraščio nepavyksta!"
@@ -237,6 +383,12 @@ msgstr "Atšaukti"
 msgid "Cannot delete the parent directory."
 msgstr "Negalite pašalinti aukštesniojo katalogo."
 
+msgid "Catalan"
+msgstr ""
+
+msgid "Chamorro"
+msgstr ""
+
 msgid "Change File/Moviename and/or Description"
 msgstr "Pakeisti failo/filmo pavadinimą ir/arba aprašymą"
 
@@ -255,8 +407,17 @@ msgstr "Skyr."
 msgid "Chapter"
 msgstr "Skyrius"
 
+msgid "Chechen"
+msgstr ""
+
 msgid "Check for dead links"
 msgstr "Tikrinti, ar yra neveikiančių nuorodų"
+
+msgid "Chichewa; Nyanja"
+msgstr ""
+
+msgid "Chinese"
+msgstr ""
 
 msgid "Choose Directory:"
 msgstr "Pasirinkite katalogą:"
@@ -275,6 +436,12 @@ msgstr "Pasirinkite įskiepį"
 
 msgid "Choose script"
 msgstr "Pasirinkite scenarijų"
+
+msgid "Church Slavic"
+msgstr ""
+
+msgid "Chuvash"
+msgstr ""
 
 msgid "Close EMC"
 msgstr "Uždaryti EMC"
@@ -299,6 +466,12 @@ msgstr "Kopijuoti failus"
 
 msgid "Copy file(s):"
 msgstr "Kopijuoti failą(us):"
+
+msgid "Cornish"
+msgstr ""
+
+msgid "Corsican"
+msgstr ""
 
 #, python-format
 msgid ""
@@ -349,6 +522,12 @@ msgstr "Sukurti nuorodą"
 msgid "Creating Search List.."
 msgstr "Kuriamas paieškos sąrašas..."
 
+msgid "Cree"
+msgstr ""
+
+msgid "Croatian"
+msgstr ""
+
 msgid "Current Playlist saved successfully!"
 msgstr "Šis grojaraštis sėkmingai išsaugotas!"
 
@@ -382,8 +561,14 @@ msgstr "EKRANO NUSTATYMAI"
 msgid "DVD / BLU-RAY / FOLDERS"
 msgstr "DVD / BLU-RAY / APLANKAI"
 
+msgid "DVD Menu"
+msgstr ""
+
 msgid "Daily cleanup time"
 msgstr "Kasdienio ištuštinimo laikas"
+
+msgid "Danish"
+msgstr ""
 
 msgid "Dark green"
 msgstr "tamsiai žalia"
@@ -457,6 +642,23 @@ msgstr "Numatytoji spalva žiūrėtam filmui"
 msgid "Default sort mode"
 msgstr "Numatytasis rūšiavimo būdas"
 
+msgid ""
+"Delay before the cover is shown.\n"
+"This way covers are not loaded while you are scrolling through the movie list."
+msgstr "Kai pasirinkta rodyti viršelį, čia galite nustatyti jo rodymo trukmę."
+
+msgid ""
+"Delay before the description is shown in the movie list.\n"
+"(Speeds up scrolling with the up/down buttons, because the description is only loaded after this delay.)"
+msgstr ""
+"Aprašymo lango filmų sąraše atvaizdavimo delsa.\n"
+"(pagreitina navigaciją filmų sąrašu aukštyn/žemyn mygtukais, nes aprašymas parodomas tik po pasirinkto uždelsimo)."
+
+msgid ""
+"Delay before the movie preview starts.\n"
+"This way the preview does not start while you are scrolling through the movie list, and a cover can be shown first."
+msgstr "Jeigu aukščiau pasirinkta rodyti filmo peržiūrą, čia galite nustatyti uždelsimą (ms), reikalingą pradėti peržiūrai. Tai apsaugo nuo atsitiktinių peržiūrų įsijungimo, slenkant sąrašu."
+
 msgid "Delete"
 msgstr "Pašalinti"
 
@@ -496,6 +698,16 @@ msgstr "Aprašymo lango atvaizdavimo delsa"
 msgid "Description:"
 msgstr "Aprašymas:"
 
+msgid ""
+"Detect recordings another receiver is making on a shared volume.\n"
+"These recordings are shown with their own icon."
+msgstr ""
+"Atpažinti įrašus, darytus kitų aparatų į bendrą laikmeną.\n"
+"Šie įrašai pažymimi specialia piktograma."
+
+msgid "Directories are sorted in between the movies instead of being shown at the beginning of the movie list."
+msgstr "Filmų sąrašo viduje rodyti/nerodyti katalogus."
+
 msgid "Directory"
 msgstr "Katalogas"
 
@@ -523,8 +735,23 @@ msgstr "Katalogas - viršelių paieška"
 msgid "Disable EMC"
 msgstr "Išjungti EMC"
 
+msgid ""
+"Disable EMC (the movie list) completely.\n"
+"Some functions like timer list cleaning, trashcan cleanup and auto-restart remain active in the background."
+msgstr "Visiškai išjungs EMC, išskyrus kelias specialias funkcijas, kaip laikmačių išvalymas ir auto matinis paleidimas iš naujo, kurios išliks aktyvios fone."
+
 msgid "Display directory reading text"
 msgstr "Rodyti 'Katalogas skaitomas...' pranešimą"
+
+msgid "Divehi"
+msgstr ""
+
+msgid ""
+"Do not search the directories listed in '/etc/enigma2/emc-noscan.cfg' for media structures (e.g. DVD).\n"
+"This can avoid an unwanted wake-up of hard disks or network drives. Changing this setting requires a GUI restart!"
+msgstr ""
+"Kataloguose, išvardintuose /etc/enigma2/emc-noscan.cfg, stabdyti DVD struktūros nuskaitymą. Taip išvengiama nepageidaujamų (tinklo) diskų pabudimų.\n"
+"Pakeitus šį nustatymą, būtina grafinę aplinką paleisti iš naujo!"
 
 msgid ""
 "Do you really want to delete the cut file?\n"
@@ -576,12 +803,21 @@ msgstr "Parsisiųsti informaciją apie filmą"
 msgid "Download Movie Information"
 msgstr "Parsisiųsti informaciją apie filmą"
 
+msgid "Download a cut list for the recording from Cutlist.at."
+msgstr "Parsisiųsti iškarpų sąrašą iš Cutlist.at, jei toks ten yra."
+
 msgid "Download cutlist from Cutlist.at"
 msgstr "Parsisiųsti iškarpų sąrašą iš Cutlist.at"
 
 #, python-format
 msgid "Download: %s"
 msgstr "Parsisiųsti: %s"
+
+msgid "Dutch"
+msgstr ""
+
+msgid "Dzongkha"
+msgstr ""
 
 msgid "E2 Bookmark"
 msgstr "E2 žymelė"
@@ -636,6 +872,13 @@ msgstr "EMC šiukšliadėžės ištuštinti nepavyko!"
 msgid "EMC always reload after open"
 msgstr "Atvėrus EMC, visada katalogą įkelti iš naujo"
 
+msgid ""
+"EMC always starts in the 'Movie home' directory.\n"
+"Otherwise EMC opens the last used directory."
+msgstr ""
+"EMC visada pirmiausiai atveria \"Filmų katalogą\".\n"
+"(Žemiau galite pasirinkti pageidaujamą \"Filmų katalogą\")."
+
 msgid "EMC output directory"
 msgstr "EMC išvesties katalogas"
 
@@ -682,14 +925,30 @@ msgstr "Įjungti automatinius subtitrus"
 msgid "Enable remote recordings"
 msgstr "Atpažinti nutolusį įrašymą"
 
+msgid ""
+"Enable the debug output of EMC. The log file is saved in the 'EMC output directory'.\n"
+"ONLY ENABLE THIS FOR TROUBLESHOOTING!"
+msgstr ""
+"Įjungti EMC klaidų derinimo žurnalą. Klaidų žurnalo failas bus išsaugotas EMC išvesties kataloge.\n"
+"!!! ĮJUNKITE ČIA TIK TADA, KAI TURITE PROBLEMŲ SU EMC !!!"
+
+msgid "End of the time window for the automatic restart."
+msgstr "Langų autopaleidimo pabaigos laikas."
+
 msgid "English"
 msgstr "Anglų"
 
-msgid "Enter Name for Playlist"
-msgstr "Įrašykite grojaraščio pavadinimą"
-
 msgid "Enter name for new directory:"
 msgstr "Įrašykite naujojo katalogo pavadinimą:"
+
+msgid "Esperanto"
+msgstr ""
+
+msgid "Estonian"
+msgstr ""
+
+msgid "Ewe"
+msgstr ""
 
 msgid "Exist"
 msgstr "Yra"
@@ -702,11 +961,24 @@ msgstr "Yra: %s"
 msgid "F1-button"
 msgstr "'TV' mygtukas"
 
+msgid "Faroese"
+msgstr ""
+
+msgid "Fijian"
+msgstr ""
+
+#, python-format
+msgid "File %s already exists!"
+msgstr ""
+
 msgid "File added to current Playlist."
 msgstr "Failas, įtrauktas į šį grojaraštį."
 
 msgid "File exists in current Playlist."
 msgstr "Failas jau yra šiame grojaraštyje."
+
+msgid "File name of the debug log file."
+msgstr "Klaidų derinimo žurnalo išvesties failo pavadinimas."
 
 msgid "File not available."
 msgstr "Šis failas neprieinamas."
@@ -739,8 +1011,20 @@ msgstr ""
 "Failai jau yra šiame grojaraštyje:\n"
 "%s"
 
+msgid "Finished timers are removed from the timer list automatically."
+msgstr "Baigti vykdyti laikmačiai iš laikmačių sąrašo bus šalinami automatiškai."
+
 msgid "Finished watching percent"
 msgstr "Peržiūrėtas, kai peržiūrėta %"
+
+msgid "Finnish"
+msgstr ""
+
+msgid "First audio language to be selected, if available."
+msgstr "Pagrindinė garso takelio kalba, kuri turėtų būti parenkama, jei yra tokia galimybė."
+
+msgid "First subtitle language to be selected, if available."
+msgstr "Pagrindinė subtitrų kalba, kuri turėtų būti parenkama, jei yra tokios kalbos subtitrai."
 
 msgid "Foldername:"
 msgstr "Katalogo pavadinimas:"
@@ -762,11 +1046,23 @@ msgstr "Laisva: "
 msgid "French"
 msgstr "Prancūzų"
 
+msgid "Fulah"
+msgstr ""
+
 msgid "GENERAL"
 msgstr "BENDRIEJI"
 
+msgid "Galician"
+msgstr ""
+
+msgid "Ganda"
+msgstr ""
+
 msgid "Genre:"
 msgstr "Žanras:"
+
+msgid "Georgian"
+msgstr ""
 
 msgid "German"
 msgstr "Vokiečių"
@@ -778,492 +1074,32 @@ msgstr "Nurodytas kelias %s neegzistuoja. Pakeiskite jį."
 msgid "Go to trashcan"
 msgstr "Į šiukšliadėžę"
 
+msgid "Greek, Modern (1453-)"
+msgstr ""
+
 msgid "Green"
 msgstr "žalia"
 
 msgid "Grey"
 msgstr "pilka"
 
-msgid "HELP_About"
-msgstr "Atidaro įskiepį aprašantį langą."
-
-msgid "HELP_After file OPs only re-scan affected dirs"
-msgstr "Po operacijų su failais, perskenuoti tik su jomis susijusius katalogus."
-
-msgid "HELP_Age of finished movies in movie folder (days)"
-msgstr "Nustatykite, kiek dienų pabaigti (peržiūrėti) įrašai turi būti saugomi \"Filmų namų\" kataloge, prieš perkeliant į šiukšliadėžę."
-
-msgid "HELP_Always save last played progress as marker"
+msgid "Guarani"
 msgstr ""
-"Pasirinkus 'Taip', žymė nustatoma kiekvienąkart, sustabdžius atkūrimą.\n"
-"Tęsiant atkūrimą, mygtukais '<' ir '>' galima šokinėti per šias žymes (nepriklausomai nuo pratęsimo vietos)."
 
-msgid "HELP_Automatic timers list cleaning"
-msgstr "Baigti vykdyti laikmačiai iš laikmačių sąrašo bus šalinami automatiškai."
-
-msgid "HELP_Blue button function"
-msgstr "Nustatykite, kas vyks, paspaudus 'MĖLYNĄ' mygtuką."
-
-msgid "HELP_Bouquet buttons behaviour"
-msgstr "Nustatykite, kas vyks, paspaudus 'Bouquet' mygtuką."
-
-msgid "HELP_Check for dead links"
+msgid "Gujarati"
 msgstr ""
-"Kadangi daugelis nuorodų būna į nešiojamas/atjungiamas/tinklines laikmenas, kurios bet kada gali būti atjungtos, tokios nuorodos dažnai keičiasi.\n"
-"Ši funkcija ir skirta patikrinti, ar jos dar galioja."
 
-msgid "HELP_Configure in etc/enigma2/emc-topdir.cfg"
-msgstr "Kelias į /etc/enigma2/emc-topdir.cfg konfigūravimo failą."
-
-msgid "HELP_Cover background"
-msgstr "Čia galite pasirinkti viršelio fono spalvą."
-
-msgid "HELP_Cover delay in ms"
-msgstr "Kai pasirinkta rodyti viršelį, čia galite nustatyti jo rodymo trukmę."
-
-msgid "HELP_Cursor predictive move after selection"
+msgid "Haitian Creole"
 msgstr ""
-"Pasirinkus 'VIDEO/PVR' mygtuku, žymeklis judės nurodyta kryptimi.\n"
-"Su 'Aukštyn/Žemyn' mygtuku, žymeklis judės paskutine nustatyta kryptimi."
 
-msgid "HELP_Daily auto-start"
-msgstr "Leidžia kasdieną atlikti operacijas joms numatytu metu."
-
-msgid "HELP_Daily cleanup time"
-msgstr "Laikas, kuriam praėjus EMC ištrins visus failus iš šiukšlinės."
-
-msgid "HELP_Date format"
-msgstr "Pasirinkite datos ir laiko, kurie bus rodomi prie failo, formatą."
-
-msgid "HELP_Debug output file name"
-msgstr "Klaidų derinimo žurnalo išvesties failo pavadinimas."
-
-msgid "HELP_Default color highlighted"
-msgstr "Pasirinkite numatytąją spalvą pažymėtam filmui"
-
-msgid "HELP_Default color partially watched"
-msgstr "Pasirinkite numatytąją spalvą dalinai žiūrėtiems filmams."
-
-msgid "HELP_Default color recording"
-msgstr "Pasirinkite numatytąją spalvą įrašomiems filmams."
-
-msgid "HELP_Default color unwatched"
-msgstr "Pasirinkite numatytąją spalvą dar nežiūrėtiems filmams."
-
-msgid "HELP_Default color watched"
-msgstr "Pasirinkite numatytąją spalvą jau žiūrėtiems filmams."
-
-msgid "HELP_Delete validation"
-msgstr "Kai naudojama šiukšliadėžė, EMC klaus, arba neklaus pašalinimo patvirtinimo."
-
-msgid "HELP_Description field update delay"
+msgid "Hausa"
 msgstr ""
-"Aprašymo lango filmų sąraše atvaizdavimo delsa.\n"
-"(pagreitina navigaciją filmų sąrašu aukštyn/žemyn mygtukais, nes aprašymas parodomas tik po pasirinkto uždelsimo)."
 
-msgid "HELP_Disable EMC"
-msgstr "Visiškai išjungs EMC, išskyrus kelias specialias funkcijas, kaip laikmačių išvalymas ir auto matinis paleidimas iš naujo, kurios išliks aktyvios fone."
-
-msgid "HELP_Display directory reading text"
-msgstr "Bus rodomas \"Katalogas skaitomas...\" pranešimas, kol skaitomas to katalogo turinys."
-
-msgid "HELP_Don't auto scan size of dirs from emc-noscan.cfg"
-msgstr "Nenuskaityti automatiškai dydžio katalogų, įtrauktų į emc-noscan.cfg."
-
-msgid "HELP_Download cutlist from Cutlist.at"
-msgstr "Parsisiųsti iškarpų sąrašą iš Cutlist.at, jei toks ten yra."
-
-msgid "HELP_Dynamic trashcan"
-msgstr "Rodyti šiukšliadėžėje esančių įrašų kiekį ir/arba jų užimamos vietos dydį."
-
-msgid "HELP_EMC always reload after open"
+msgid "Hebrew"
 msgstr ""
-"Atidarant EMC, katalogo turinys kiekvienąkart bus perskaitomas iš naujo.\n"
-"Jei ne, paleidžiant EMC antrąkart, katalogo turinys bus skaitomas iš atminties podėlio."
 
-msgid "HELP_EMC output directory"
-msgstr "EMC išvesties katalogas, kuriame bus saugomas klaidų derinimo žurnalo failas."
-
-msgid "HELP_EMC path access limit"
+msgid "Herero"
 msgstr ""
-"Čia galite apriboti, kiek giliai galima nueiti \"Filmų namų\" pakatalogiais.\n"
-"'<' ir '>' mygtukais (šalia '0' mygtuko) šį limitą galima peržengti."
-
-msgid "HELP_EMC re-open list after Movie end"
-msgstr ""
-"Kai filmas pasibaigia, bus atveriamas EMC įrašų sąrašas.\n"
-"Jei ne, vėl įjungiamas ankstesnės TV transliacijos režimas."
-
-msgid "HELP_EMC re-open list after STOP-press"
-msgstr ""
-"Kai atkūrimas sustabdytas, bus atvertas EMC įrašų sąrašas.\n"
-"Jei ne, vėl įjungiamas ankstesnės TV transliacijos režimas."
-
-msgid "HELP_Enable EMC debug output"
-msgstr ""
-"Įjungti EMC klaidų derinimo žurnalą. Klaidų žurnalo failas bus išsaugotas EMC išvesties kataloge.\n"
-"!!! ĮJUNKITE ČIA TIK TADA, KAI TURITE PROBLEMŲ SU EMC !!!"
-
-msgid "HELP_Enable daily trashcan cleanup"
-msgstr "EMC ištrins senus failus iš šiukšliadėžės, kai jie pasieks žemiau nurodytą laiko limitą."
-
-msgid "HELP_Enable playback AC3-track first"
-msgstr "Jei yra galimybė, pirmenybę teikti AC3 garso takeliui."
-
-msgid "HELP_Enable playback auto-language selection"
-msgstr "Įjungti automatinį atkuriamos kalbos parinkimą."
-
-msgid "HELP_Enable playback auto-subtitling"
-msgstr "Čia galite įjungti automatinį subtitrų kalbos parinkimą."
-
-msgid "HELP_Enable remote recordings"
-msgstr ""
-"Atpažinti įrašus, darytus kitų aparatų į bendrą laikmeną.\n"
-"Šie įrašai pažymimi specialia piktograma."
-
-msgid "HELP_Fallback Cover"
-msgstr "Pasirinkus 'Ne\", fono paveikslėlis rodomas tik tada, kai yra pagrindinis viršelis."
-
-msgid "HELP_Finished watching percent"
-msgstr ""
-"Galite nurodyti, kiek procentų peržiūrėjus, įrašas bus skaitomas, kaip \"peržiūrėtas\".\n"
-"Eigos juosta pasikeis į žalią."
-
-msgid "HELP_Force standby after auto-start"
-msgstr "Po autopaleidimo iš naujo imtuvas bus perjungtas į budėjimo būseną."
-
-msgid "HELP_Hide movies being deleted"
-msgstr ""
-"Įrašas bus paslėptas, t.y. šalinimo metu filmų sąraše nebus rodomas\n"
-"(bet kokiu atveju, šalinimas vis tiek vyks fono režime)."
-
-msgid "HELP_Hide movies being moved"
-msgstr ""
-"Įrašas bus paslėptas, t.y. perkėlimo metu filmų sąraše nebus rodomas\n"
-"(bet kokiu atveju, perkėlimas vis tiek vyks fono režime)."
-
-msgid "HELP_Horizontal alignment for count / size"
-msgstr "Horizontalus teksto išdėstymas pagal žinomus skaičių/dydį."
-
-msgid "HELP_Horizontal alignment for date"
-msgstr "Horizontalus teksto išdėstymas pagal žinomas datas."
-
-msgid "HELP_How many days files may remain in trashcan"
-msgstr ""
-"Nustatykite, kiek dienų failai turi išbūti šiukšliadėžėje, kol EMC juos ištrins galutinai.\n"
-"Kai pasirinkta [0], failai visada bus trinami iškart."
-
-msgid "HELP_Icon shown for initially unknown count / size"
-msgstr "Ar bus rodoma piktograma, esant iš anksto nežinomam skaičiui / dydžiui."
-
-msgid "HELP_Jump to first mark when playing movie"
-msgstr ""
-"Automatiškai pereis prie pirmos įrašo žymės, jei tai įmanoma.\n"
-"(gali padėti automatiškai praleisti pradinio laiko intarpus)."
-
-msgid "HELP_Key period value (50-900)"
-msgstr "Laikotarpis, iki komanda pakartojama, jei mygtukas laikomas nuspaustas."
-
-msgid "HELP_Key repeat value (250-900)"
-msgstr "Komandos kartojimo greitis, jei mygtukas laikomas nuspaustas."
-
-msgid "HELP_Latest Recordings directory limit"
-msgstr ""
-"Nustatykite virtualaus \"Naujausių įrašų\" katalogo apribojimus.\n"
-"VTI galimi apribojimai dienomis."
-
-msgid "HELP_Latest Recordings directory use emc-noscan.cfg"
-msgstr "\"Naujausių įrašų\" katalogo nustatymams naudoti emc-noscan.cfg."
-
-msgid "HELP_Leave Movie with Exit"
-msgstr "Atkūrimas gali būti sustabdytas ne tik 'STOP', bet ir 'EXIT' mygtuku."
-
-msgid "HELP_Limit file operations in dirs from emc-noscan.cfg"
-msgstr "Įjungus čia, atvertas EMC vengs operacijų su failais kataloguose, esančiuose /etc/enigma2/emc-noscan.cfg."
-
-msgid "HELP_List entries to skip"
-msgstr "Praleidžiamų , ignoruojamų sąrašas."
-
-msgid "HELP_Listbox is skin able"
-msgstr "Jei įmanoma, naudojama filmų sąrašo vizualizacija iš vartotojo temos (tiktai <widget name=\"list\"). Jei ne, tada, kaip nurodyta EMC sąrankoje."
-
-msgid "HELP_Long Blue button function"
-msgstr "Nustatykite, kas vyks, ilgai spaudžiant 'MĖLYNĄ' mygtuką."
-
-msgid "HELP_Long Red button function"
-msgstr "Nustatykite, kas vyks, ilgai spaudžiant 'RAUDONĄ' mygtuką."
-
-msgid "HELP_Long Yellow button function"
-msgstr "Nustatykite, kas vyks, ilgai spaudžiant 'GELTONĄ' mygtuką."
-
-msgid "HELP_LongInfo Button"
-msgstr "Nustatykite, kas vyks, ilgai spaudžiant 'INFO' mygtuką."
-
-msgid "HELP_Mark new recordings with a star"
-msgstr "Visi nauji įrašai bus pažymėti žvaigždute."
-
-msgid "HELP_Minimum file cache limit"
-msgstr "Nustatykite minimalų failams naudojamos atminties podėlio dydį."
-
-msgid "HELP_Move finished movies in trashcan"
-msgstr "Visus pabaigtus (peržiūrėtus) filmus iš \"Filmų namų\" perkelti į šiukšliadėžę, kai jie pasieks žemiau nurodytą laiko limitą."
-
-msgid "HELP_Movie home at start"
-msgstr ""
-"EMC visada pirmiausiai atveria \"Filmų katalogą\".\n"
-"(Žemiau galite pasirinkti pageidaujamą \"Filmų katalogą\")."
-
-msgid "HELP_Movie home home path"
-msgstr "Kelio į \"Filmų namų\" katalogą nustatymas."
-
-msgid "HELP_Movie preview delay in ms"
-msgstr "Jeigu aukščiau pasirinkta rodyti filmo peržiūrą, čia galite nustatyti uždelsimą (ms), reikalingą pradėti peržiūrai. Tai apsaugo nuo atsitiktinių peržiūrų įsijungimo, slenkant sąrašu."
-
-msgid "HELP_Movie preview offset in seconds"
-msgstr "Paleidžia peržiūrą nurodytą sekundžių skaičių anksčiau, nei paskutinė atkūrimo pozicija."
-
-msgid "HELP_No resume below 10 seconds"
-msgstr ""
-"Trumpesnės, kaip 10 sek. paleidimo žymės bus ignoruojamos.\n"
-"Jeigu atkūrimas sustabdytas per pirmąsias 10 sekundžių, paleidus iš naujo, pratęsti siūloma nebus."
-
-msgid "HELP_Own Path to movie picons"
-msgstr "Čia galite nurodyti savo kelią į filmų piktogramas."
-
-msgid "HELP_Path to movie picons"
-msgstr "Standartinis kelias į filmų piktogramas."
-
-msgid "HELP_Position movie picons"
-msgstr "Pasirinkite, kur bus filmų piktogramų vieta."
-
-msgid "HELP_Preferred EPG language"
-msgstr "Čia galite nurodyti pageidaujamą EPG kalbą."
-
-msgid "HELP_Primary playback audio language"
-msgstr "Pagrindinė garso takelio kalba, kuri turėtų būti parenkama, jei yra tokia galimybė."
-
-msgid "HELP_Primary playback subtitle language"
-msgstr "Pagrindinė subtitrų kalba, kuri turėtų būti parenkama, jei yra tokios kalbos subtitrai."
-
-msgid "HELP_Red button function"
-msgstr "Nustatykite, kas vyks, paspaudus 'RAUDONĄ' mygtuką."
-
-msgid "HELP_Replace special chars in title"
-msgstr "Pabraukimai ir taškai pavadinimuose bus pakeičiami tarpais."
-
-msgid "HELP_Resolve links and show real path"
-msgstr ""
-"Bus tikrinami nuorodų keliai.\n"
-"Ilgai rodant suktuką, ar esant NAS prisijungimo problemų, išjunkite šią parinktį. Kelias bus rodomas, kaip \"Išplėstinis aprašymas\"."
-
-msgid "HELP_Rewind finished movies before playing"
-msgstr "Jeu įrašas su žyme \"peržiūrėtas\" paleidžiamas iš naujo, jis bus rodomas iš pradžios."
-
-msgid "HELP_Scan for DVD structures"
-msgstr ""
-"Leidžia išjungti DVD struktūros nuskaitymą visuose kataloguose.\n"
-"Išjungus, išvengiama nepageidaujamų (tinklo) diskų pabudimų."
-
-msgid "HELP_Scan for bluray structures"
-msgstr ""
-"Leidžia išjungti Blu-ray diskų struktūros nuskaitymą.\n"
-"Išjungus, išvengiama nepageidaujamų (tinklo) diskų pabudimų."
-
-msgid "HELP_Scan for bluray structures in .iso"
-msgstr ""
-"Leidžia išjungti Blu-ray diskų struktūros nuskaitymą ISO faile.\n"
-"Išjungus, išvengiama nepageidaujamų (tinklo) diskų pabudimų."
-
-msgid "HELP_Scan for movie structures"
-msgstr ""
-"Leidžia išjungti filmų struktūros nuskaitymą kataloguose.\n"
-"Išjungus, išvengiama nepageidaujamų (tinklo) diskų pabudimų."
-
-msgid "HELP_Secondary playback audio language"
-msgstr "Antroji garso takelio kalba, kuri turėtų būti parenkama, jei būtų tokia galimybė."
-
-msgid "HELP_Secondary playback subtitle language"
-msgstr "Antroji subtitrų kalba, kuri turėtų būti parenkama, jei yra tokios kalbos subtitrai."
-
-msgid "HELP_Short watching percent"
-msgstr ""
-"Galite nurodyti, kiek procentų peržiūrėjus, įrašas bus skaitomas, kaip \"trumpai žiūrėtas\".\n"
-"Eigos juosta pasikeis į mėlyną."
-
-msgid "HELP_Show Bookmarks in movielist"
-msgstr "Filmų sąraše rodyti/nerodyti žymeles."
-
-msgid "HELP_Show Cover"
-msgstr "Jei viršelis prieinamas, tada jis bus parodytas."
-
-msgid "HELP_Show Cut-Nr if exist"
-msgstr ""
-"Jei įrašymo metu Enigma2 pasileis iš naujo, įrašymas bus tęsiamas automatiškai, failo pavadinimo gale pridedant skaitmenį.\n"
-"Kitaip sakant, čia įjungus, prie pavadinimo, nutraukus ir vėliau pratęsus įrašą, bus pridedamas skaičius."
-
-msgid "HELP_Show EMC in extensions menu"
-msgstr ""
-"Pasirinkite, rodyti, ar ne EMC paleidimą plėtinių meniu lange.\n"
-"Šis meniu paprastai atsidaro 'MĖLYNO' mygtuko paspaudimu."
-
-msgid "HELP_Show EMC in main menu"
-msgstr ""
-"Pasirinkite, rodyti, ar ne EMC paleidimą plėtinių meniu lange.\n"
-"Šis meniu paprastai atsidaro 'MĖLYNO' mygtuko paspaudimu."
-
-msgid "HELP_Show Latest Recordings directory"
-msgstr "\"Filmų namų\" kataloge (ir pakatalogiuose) rodyti virtualų \"Naujausių įrašų\" katalogą."
-
-msgid "HELP_Show Movie Format"
-msgstr "Prie failo pavadinimo bus rodomas ir jo plėtinys."
-
-msgid "HELP_Show Path if no extended description available"
-msgstr "Jei nėra išplėstinio aprašymo, vietoje jo bus rodomas kelias į failą."
-
-msgid "HELP_Show VLC directory"
-msgstr "Rodyti/nerodyti VLC katalogą (kai įdiegtas VLC išplėstinis įskiepis)."
-
-msgid "HELP_Show audio metadata"
-msgstr ""
-"Rodyti garso metaduomenis filmų sąraše.\n"
-"Kad jie būtų korektiškai atvaizduojami, reikės atlikti pakeitimus EMC aplinkos temoje."
-
-msgid "HELP_Show directories"
-msgstr "Filmų sąraše rodyti/nerodyti katalogus."
-
-msgid "HELP_Show directories information"
-msgstr "Rodyti informaciją apie įrašus, jų trukmę ir užimamą vietą diske."
-
-msgid "HELP_Show directories within movielist"
-msgstr "Filmų sąrašo viduje rodyti/nerodyti katalogus."
-
-msgid "HELP_Show directory size in skin"
-msgstr "Rodyti vartotojo aplinkos temoje numatytą dydį."
-
-msgid "HELP_Show experimental options"
-msgstr "Rodyti ir eksperimentines EMC parinktis."
-
-msgid "HELP_Show link arrow"
-msgstr "Prie simbolinių nuorodų rodyti krypties rodyklę."
-
-msgid "HELP_Show message if file added to playlist"
-msgstr "Rodyti ar nerodyti pranešimą, kai failas pridėtas į grojaraštį."
-
-msgid "HELP_Show movie icons"
-msgstr "Filmų sąraše bus rodomos filmo turinį atitinkančios piktogramos."
-
-msgid "HELP_Show movie picons"
-msgstr "Prie filmų pavadinimų bus rodomos filmų piktogramos."
-
-msgid "HELP_Show movie preview"
-msgstr "Užlaikius kursorių ties filmu, po nurodyto laiko rodomas PiG filmo fragmentas."
-
-msgid "HELP_Show movie progress"
-msgstr "Filmų sąraše prieš filmą bus rodoma eigos juosta, arba procentai. Įrašymo režimas identifikuojamas pagal piktogramos, arba šrifto spalvą (spalvos rodymą galima atjungti aplinkos temos nustatymuose)."
-
-msgid "HELP_Show plugin config in extensions menu"
-msgstr ""
-"Pasirinkite, rodyti, ar ne įskiepio konfigūravimą plėtinių meniu lange.\n"
-"Šis meniu paprastai atsidaro 'MĖLYNO' mygtuko paspaudimu."
-
-msgid "HELP_Show real length of running records"
-msgstr "Bus rodomas faktiškas vykdomų įrašų dydis."
-
-msgid "HELP_Show symlinks"
-msgstr "Rodyti/nerodyti simbolines nuorodas."
-
-msgid "HELP_Show trashcan directory"
-msgstr ""
-"Šiukšliadėžės katalogą rodyti EMC\n"
-"(kai šiukšliadėžė nerodoma, ją galite atsidaryti EMC paspaudę 'MENU')."
-
-msgid "HELP_Sort mode at startup"
-msgstr "Nustatykite, kokia tvarka bus surūšiuotas filmų sąrašas, paleidžiant EMC."
-
-msgid "HELP_Start EMC with"
-msgstr "Nustatykite EMC tiesioginio paleidimo mygtuką."
-
-msgid "HELP_Style for original EMC-skin (needs reopen)"
-msgstr "Įjungti originalią EMC vartotojo aplinkos temą (reikės EMC paleisti iš naujo)."
-
-msgid "HELP_Tertiary playback audio language"
-msgstr "Trečioji garso takelio kalba, kuri turėtų būti parenkama, jei yra tokia galimybė."
-
-msgid "HELP_Tertiary playback subtitle language"
-msgstr "Trečioji subtitrų kalba, kuri turėtų būti parenkama, jei yra tokios kalbos subtitrai."
-
-msgid "HELP_Text shown for initially unknown count and size"
-msgstr "Ši funkcija nustato, koks tekstas bus prie katalogų su iš anksto nežinomais failų skaičiumi ir jų dydžiu."
-
-msgid "HELP_Text shown for initially unknown directory size"
-msgstr "Ši funkcija nustato, koks tekstas bus prie katalogų su iš anksto nežinomu jų dydžiu."
-
-msgid "HELP_Text shown for initially unknown file count"
-msgstr "Ši funkcija nustato, koks tekstas bus prie katalogų su iš anksto nežinomu failų skaičiumi."
-
-msgid "HELP_Trashcan enable"
-msgstr ""
-"Čia galite įjungti-išjungti šiukšliadėžę.\n"
-"Išjungus, šalinamas turinys bus ištrintas iškart po užklausimo."
-
-msgid "HELP_Trashcan path"
-msgstr "Nurodykite kelią į šiukšliadėžę. Šalinami failai bus perkelti į šį katalogą, o ne trinami iš karto."
-
-msgid "HELP_Try to load extra title and more from .meta files"
-msgstr "Pavadinimus bus bandoma įkelti iš .meta failų. Nepavykus, pavadinimas bus imamas iš failo pavadinimo (jei aktyvūs ir .meta, ir .eit, pirmiausiai bus skaitoma iš .meta)."
-
-msgid "HELP_Try to load titles from .eit files"
-msgstr ""
-"Pavadinimus bus bandoma įkelti iš .eit failų. Jei nepavyks, pavadinimas bus imamas iš failo pavadinimo.\n"
-"(Jei aktyvūs ir .meta, ir .eit, pirmiausiai bus skaitoma iš .meta)"
-
-msgid "HELP_Try to load titles from .meta files"
-msgstr "Pavadinimus bus bandoma įkelti iš .meta failų. Nepavykus, pavadinimas bus imamas iš failo pavadinimo (jei aktyvūs ir .meta, ir .eit, pirmiausiai bus skaitoma iš .meta)."
-
-msgid "HELP_Use cache for files and directories"
-msgstr "Failams ir katalogams naudoti atminties podėlį."
-
-msgid "HELP_Use original EMC-skin (needs reopen)"
-msgstr "Įjungti originalią EMC vartotojo aplinkos temą (reikės EMC paleisti iš naujo)."
-
-msgid "HELP_Wake device when entering dir from emc-noscan.cfg"
-msgstr "Prižadinti prietaisą, kai atveriamas katalogas, esantis /etc/enigma2/emc-noscan.cfg."
-
-msgid "HELP_Yellow button function"
-msgstr "Nustatykite, kas vyks, paspaudus 'GELTONĄ' mygtuką."
-
-msgid "HELP_Zap to channel after record EOF"
-msgstr "Kai grotuvas pasiekia vykdomo įrašo pabaigą (greit persukant, ar peršokant), uždaryti EMC ir atverti įrašomą kanalą tiesioginės TV transliacijos lange."
-
-msgid "HELP_auto-start window begin"
-msgstr "Langų autopaleidimo pradžios laikas."
-
-msgid "HELP_auto-start window end"
-msgstr "Langų autopaleidimo pabaigos laikas."
-
-msgid "HELP_cfghide_enable"
-msgstr ""
-"Slėpti failus ir katalogus, įtrauktus į /etc/enigma2/emc-hide.cfg.\n"
-"Pakeitus šį nustatymą, būtina grafinę aplinką paleisti iš naujo!"
-
-msgid "HELP_cfgscan_suppress"
-msgstr ""
-"Kataloguose, išvardintuose /etc/enigma2/emc-noscan.cfg, stabdyti DVD struktūros nuskaitymą. Taip išvengiama nepageidaujamų (tinklo) diskų pabudimų.\n"
-"Pakeitus šį nustatymą, būtina grafinę aplinką paleisti iš naujo!"
-
-msgid "HELP_hide_MiniTV"
-msgstr "Nurodo situacijas, kada turi būti paslėptas mini TV ekranas"
-
-msgid "HELP_hide_MiniTV cover"
-msgstr "Nurodo situacijas, kada turi būti paslėptas mini TV ekranas."
-
-msgid "HELP_hide_MiniTV_method"
-msgstr ""
-"Pasirenkamas mažojo ekrano slėpimo būdas. Panaudotinas, pvz., kai Gigablue Quad iškraipo teisingą kraštinių santykį.\n"
-"Tiesioginė transliacija nebus nutraukta, bet mini TV alternatyviai sumažins pikselių skaičių."
-
-msgid "HELP_scan_linked"
-msgstr "Išjungti DVD struktūros nuskaitymą pagal pakatalogių simbolines nuorodas. Taip išvengiama nepageidaujamų (tinklo) diskų pabudimų."
 
 msgid "Hide Cover"
 msgstr "Slėpti viršelį"
@@ -1282,6 +1118,22 @@ msgstr "Slėpti šalinamus filmus"
 
 msgid "Hide movies being moved"
 msgstr "Slėpti perkeliamus filmus"
+
+msgid "Hide the MiniTV in the background while a cover is shown."
+msgstr "Nurodo situacijas, kada turi būti paslėptas mini TV ekranas."
+
+msgid ""
+"Hide the files and directories listed in '/etc/enigma2/emc-hide.cfg'.\n"
+"Changing this setting requires a GUI restart!"
+msgstr ""
+"Slėpti failus ir katalogus, įtrauktus į /etc/enigma2/emc-hide.cfg.\n"
+"Pakeitus šį nustatymą, būtina grafinę aplinką paleisti iš naujo!"
+
+msgid "Hindi"
+msgstr ""
+
+msgid "Hiri Motu"
+msgstr ""
 
 msgid "HomeEnd"
 msgstr "Sąrašo pabaiga"
@@ -1309,6 +1161,9 @@ msgstr ""
 "Kaip perkelti failus:\n"
 "pasirinkite reikiamus filmus 'VIDEO' mygtuku, perkelkite žymeklį ant paskirties katalogo ir paspauskite 'GELTONĄ' mygtuką."
 
+msgid "Hungarian"
+msgstr ""
+
 msgid "IMDBSearch / EMC-TMDBInfo / TMDBInfo / TMBDInfo / CSFDInfo"
 msgstr "IMDB paieška / EMC-TMDB info / TMDB info / TMBD info / CSFD info"
 
@@ -1318,14 +1173,76 @@ msgstr "IMDb"
 msgid "IMDb Search"
 msgstr "IMDb paieška"
 
+msgid "Icelandic"
+msgstr ""
+
 msgid "Icon shown for initially unknown count / size"
 msgstr "Piktograma, rodoma iš pradžių nežinomam skaičiui / dydžiui"
+
+msgid "Ido"
+msgstr ""
+
+msgid "If movies are played with a distorted aspect ratio, it can help not to stop live TV but to reduce the MiniTV to a single pixel."
+msgstr ""
+"Pasirenkamas mažojo ekrano slėpimo būdas. Panaudotinas, pvz., kai Gigablue Quad iškraipo teisingą kraštinių santykį.\n"
+"Tiesioginė transliacija nebus nutraukta, bet mini TV alternatyviai sumažins pikselių skaičių."
+
+msgid "If the end of a running recording is reached during playback, e.g. by fast forward or by skipping, EMC is closed and the live channel of the recording is shown."
+msgstr "Kai grotuvas pasiekia vykdomo įrašo pabaigą (greit persukant, ar peršokant), uždaryti EMC ir atverti įrašomą kanalą tiesioginės TV transliacijos lange."
+
+msgid ""
+"If the receiver restarts during a recording, the recording is continued in a new file with a number at the end of the file name.\n"
+"With this option the number is appended to the title."
+msgstr ""
+"Jei įrašymo metu Enigma2 pasileis iš naujo, įrašymas bus tęsiamas automatiškai, failo pavadinimo gale pridedant skaitmenį.\n"
+"Kitaip sakant, čia įjungus, prie pavadinimo, nutraukus ir vėliau pratęsus įrašą, bus pridedamas skaičius."
+
+msgid "Igbo"
+msgstr ""
+
+msgid ""
+"Ignore a resume position within the first 10 seconds.\n"
+"If playback is stopped during the first 10 seconds, no resume is offered the next time."
+msgstr ""
+"Trumpesnės, kaip 10 sek. paleidimo žymės bus ignoruojamos.\n"
+"Jeigu atkūrimas sustabdytas per pirmąsias 10 sekundžių, paleidus iš naujo, pratęsti siūloma nebus."
+
+msgid "Indonesian"
+msgstr ""
 
 msgid "Information"
 msgstr "Informacija"
 
+msgid "Interlingua (International Auxiliary Language Association)"
+msgstr ""
+
+msgid "Interlingue"
+msgstr ""
+
+msgid "Inuktitut"
+msgstr ""
+
+msgid "Inupiaq"
+msgstr ""
+
+msgid "Irish"
+msgstr ""
+
 msgid "Italian"
 msgstr "Italų"
+
+msgid "Japanese"
+msgstr ""
+
+msgid "Javanese"
+msgstr ""
+
+msgid ""
+"Jump automatically to the first marker if it is located at the beginning of the recording.\n"
+"(This can help to skip the lead time automatically.)"
+msgstr ""
+"Automatiškai pereis prie pirmos įrašo žymės, jei tai įmanoma.\n"
+"(gali padėti automatiškai praleisti pradinio laiko intarpus)."
 
 msgid "Jump to first mark when playing movie"
 msgstr "Atkuriant filmą, pereiti į pirmą žymę"
@@ -1333,17 +1250,67 @@ msgstr "Atkuriant filmą, pereiti į pirmą žymę"
 msgid "KEYMAPPING"
 msgstr "MYGTUKŲ IŠDĖSTYMAS"
 
+msgid "Kalaallisut"
+msgstr ""
+
+msgid "Kannada"
+msgstr ""
+
+msgid "Kanuri"
+msgstr ""
+
+msgid "Kashmiri"
+msgstr ""
+
+msgid "Kazakh"
+msgstr ""
+
+msgid ""
+"Keep the content of directories that were already read in memory.\n"
+"The movie list opens faster and sleeping disks are not woken up."
+msgstr "Failams ir katalogams naudoti atminties podėlį."
+
 msgid "Key period value (50-900)"
 msgstr "Mygtuko nuspaudimo trukmė (50-900)"
 
 msgid "Key repeat value (250-900)"
 msgstr "Mygtuko kartojimo trukmė (250-900)"
 
+msgid "Khmer"
+msgstr ""
+
+msgid "Kikuyu"
+msgstr ""
+
+msgid "Kinyarwanda"
+msgstr ""
+
+msgid "Kirghiz"
+msgstr ""
+
+msgid "Komi"
+msgstr ""
+
+msgid "Kongo"
+msgstr ""
+
+msgid "Korean"
+msgstr ""
+
+msgid "Kuanyama"
+msgstr ""
+
+msgid "Kurdish"
+msgstr ""
+
 msgid "LANGUAGE"
 msgstr "KALBA"
 
 msgid "Language:"
 msgstr "Kalba:"
+
+msgid "Lao"
+msgstr ""
 
 msgid "Last played movie/playlist not available..."
 msgstr "Paskutinis žiūrėtas filmas/grojaraštis neprieinamas..."
@@ -1360,8 +1327,17 @@ msgstr "Naujausių įrašų katalogo apribojimas"
 msgid "Latest Recordings directory use emc-noscan.cfg"
 msgstr "Naujausių įrašų katalogui naudoti emc-noscan.cfg"
 
+msgid "Latin"
+msgstr ""
+
+msgid "Latvian"
+msgstr ""
+
 msgid "Leave Movie with Exit"
 msgstr "Užverti filmą 'EXIT' mygtuku"
+
+msgid "Leave out the directories listed in '/etc/enigma2/emc-noscan.cfg' when the 'Latest Recordings' directory is created."
+msgstr "\"Naujausių įrašų\" katalogo nustatymams naudoti emc-noscan.cfg."
 
 msgid "Light green"
 msgstr "šviesiai žalia"
@@ -1375,17 +1351,40 @@ msgstr "šviesiai oranžinė"
 msgid "Light red"
 msgstr "šviesiai raudona"
 
+msgid "Limburgish"
+msgstr ""
+
 msgid "Limit file operations in dirs from emc-noscan.cfg"
 msgstr "Apriboti operacijas su failais emc-noscan.cfg kataloguose"
 
+msgid ""
+"Limits how far you can navigate up from 'Movie home' in the directory tree.\n"
+"With 'Directory up' in the EMC menu it is still possible to go beyond this limit."
+msgstr ""
+"Čia galite apriboti, kiek giliai galima nueiti \"Filmų namų\" pakatalogiais.\n"
+"'<' ir '>' mygtukais (šalia '0' mygtuko) šį limitą galima peržengti."
+
+msgid "Lingala"
+msgstr ""
+
 msgid "Link"
 msgstr "Nuoroda"
+
+msgid ""
+"Links are resolved and the real path is shown as extended description.\n"
+"Disable this option if you have problems with the spinner or with a NAS being woken up."
+msgstr ""
+"Bus tikrinami nuorodų keliai.\n"
+"Ilgai rodant suktuką, ar esant NAS prisijungimo problemų, išjunkite šią parinktį. Kelias bus rodomas, kaip \"Išplėstinis aprašymas\"."
 
 msgid "List entries to skip"
 msgstr "Įrašai, kuriuos praleisti"
 
 msgid "Listbox is skin able"
 msgstr "Sąrašo langas pritaikytinas temai"
+
+msgid "Lithuanian"
+msgstr ""
 
 msgid "Load Genre:"
 msgstr "Žanras:"
@@ -1401,6 +1400,9 @@ msgstr "Trukmė:"
 
 msgid "Load Vote:"
 msgstr "Atsiliepimai:"
+
+msgid "Load additional information for the title, e.g. the episode title, from the .meta file."
+msgstr "Pavadinimus bus bandoma įkelti iš .meta failų. Nepavykus, pavadinimas bus imamas iš failo pavadinimo (jei aktyvūs ir .meta, ir .eit, pirmiausiai bus skaitoma iš .meta)."
 
 msgid "Load default settings will overwrite all settings, really load them?"
 msgstr "Numatytieji nustatymai perrašys dabartinius, tikrai įkelti numatytuosius?"
@@ -1423,17 +1425,67 @@ msgstr "'GELTONO' mygtuko ilgas paspaudimas"
 msgid "LongInfo Button"
 msgstr "'INFO' mygtuko ilgas paspaudimas"
 
+msgid "Luba-Katanga"
+msgstr ""
+
+msgid "Luxembourgish"
+msgstr ""
+
 msgid "MM/DD HH:MM"
 msgstr "MM/DD HH:MM"
 
+msgid "MOVIE HOME"
+msgstr ""
+
+msgid "MOVIE LIST"
+msgstr ""
+
+msgid "Macedonian"
+msgstr ""
+
+msgid "Malagasy"
+msgstr ""
+
+msgid "Malay"
+msgstr ""
+
+msgid "Malayalam"
+msgstr ""
+
+msgid "Maltese"
+msgstr ""
+
 msgid "Manage Cover"
 msgstr "Tvarkyti viršelius"
+
+msgid "Manx"
+msgstr ""
+
+msgid "Maori"
+msgstr ""
+
+msgid "Marathi"
+msgstr ""
 
 msgid "Mark all movies"
 msgstr "Pažymėti visus filmus"
 
 msgid "Mark new recordings with a star"
 msgstr "Naujus įrašus pažymėti žvaigždute"
+
+msgid "Mark recordings that are less than one day old and have not been watched yet with a star."
+msgstr "Visi nauji įrašai bus pažymėti žvaigždute."
+
+msgid "Marshallese"
+msgstr ""
+
+msgid "Maximum age of the recordings shown in the 'Latest Recordings' directory."
+msgstr ""
+"Nustatykite virtualaus \"Naujausių įrašų\" katalogo apribojimus.\n"
+"VTI galimi apribojimai dienomis."
+
+msgid "Menu"
+msgstr ""
 
 msgid "Method of hiding MiniTV"
 msgstr "mini TV slėpimo būdas"
@@ -1443,6 +1495,12 @@ msgstr "Minimalus failų podėlio limitas (0 = viską į podėlį)"
 
 msgid "Minutes"
 msgstr "min."
+
+msgid "Miscellaneous languages"
+msgstr ""
+
+msgid "Mongolian"
+msgstr ""
 
 msgid "Month"
 msgstr "mėnuo"
@@ -1461,6 +1519,9 @@ msgstr "Perkelti failą"
 
 msgid "Move Files"
 msgstr "Perkelti failus"
+
+msgid "Move all watched recordings in 'Movie home' and its subdirectories to the trashcan when they have reached the age specified below."
+msgstr "Visus pabaigtus (peržiūrėtus) filmus iš \"Filmų namų\" perkelti į šiukšliadėžę, kai jie pasieks žemiau nurodytą laiko limitą."
 
 msgid "Move cursor down"
 msgstr "Traukti žymeklį žemyn"
@@ -1556,11 +1617,27 @@ msgstr "Filmai"
 msgid "Movietitle:"
 msgstr "Filmo pavadinimas:"
 
+msgid "Multiple languages"
+msgstr ""
+
 msgid "N/A"
 msgstr "N/D"
 
-msgid "Next auto-start in "
-msgstr "Kitas autopaleidimas už "
+msgid "Nauru"
+msgstr ""
+
+msgid "Navajo"
+msgstr ""
+
+msgid "Ndonga"
+msgstr ""
+
+msgid "Nepali"
+msgstr ""
+
+#, python-format
+msgid "Next auto-start in %(hours)d h %(minutes)d min"
+msgstr "Kitas autopaleidimas už %(hours)d h %(minutes)d min"
 
 msgid "No"
 msgstr "ne"
@@ -1568,9 +1645,6 @@ msgstr "ne"
 #, python-format
 msgid "No Cover: %s"
 msgstr "Nėra viršelio: %s"
-
-msgid "No DVD-Player found!"
-msgstr "DVD grotuvo nerasta!"
 
 msgid "No Movies found!"
 msgstr "Filmų nerasta!"
@@ -1580,6 +1654,9 @@ msgstr "Funkcionalumas nenustatytas..."
 
 msgid "No limit"
 msgstr "neribojant"
+
+msgid "No linguistic content"
+msgstr ""
 
 # No overwrite?
 msgid "No override"
@@ -1594,20 +1671,57 @@ msgstr "Neteisingų failų nėra."
 msgid "No script operation for VLC streams."
 msgstr "Jokių scenarijų veiksmų VLC srautams."
 
+msgid "North Ndebele"
+msgstr ""
+
+msgid "Northern Sami"
+msgstr ""
+
+msgid "Norwegian"
+msgstr ""
+
+msgid "Norwegian Bokmål"
+msgstr ""
+
+msgid "Norwegian Nynorsk"
+msgstr ""
+
 msgid "Not all timers have been stopped. Modify them with the timer editor."
 msgstr "Sustabdyt ne visi laikmačiai. Redaguokite juos laikmačių redaktoriumi."
 
 msgid "Nothing was found !"
 msgstr "Nieko nerasta!"
 
-msgid "OSError - please reload list (EMC menu)"
-msgstr "OS klaida - įkelkite sąrašą iš naujo (per EMC meniu)"
+msgid "Number of days files remain in the trashcan before they are deleted permanently."
+msgstr ""
+"Nustatykite, kiek dienų failai turi išbūti šiukšliadėžėje, kol EMC juos ištrins galutinai.\n"
+"Kai pasirinkta [0], failai visada bus trinami iškart."
+
+msgid "Number of days watched recordings remain in 'Movie home' before they are moved to the trashcan."
+msgstr "Nustatykite, kiek dienų pabaigti (peržiūrėti) įrašai turi būti saugomi \"Filmų namų\" kataloge, prieš perkeliant į šiukšliadėžę."
+
+msgid ""
+"Number of list entries the bouquet buttons jump over at once.\n"
+"Only used when 'Bouquet buttons behaviour' is set to 'Skip'."
+msgstr "Praleidžiamų , ignoruojamų sąrašas."
 
 msgid "OTHER"
 msgstr "KITA"
 
+msgid "Occitan (post 1500); Provençal"
+msgstr ""
+
 msgid "Off"
 msgstr "išjungta"
+
+msgid "Ojibwa"
+msgstr ""
+
+msgid "Once a day EMC deletes the files that have been in the trashcan longer than specified below."
+msgstr "EMC ištrins senus failus iš šiukšliadėžės, kai jie pasieks žemiau nurodytą laiko limitą."
+
+msgid "Only directories with more entries than specified here are kept in the cache."
+msgstr "Nustatykite minimalų failams naudojamos atminties podėlio dydį."
 
 msgid "Open"
 msgstr "Atverti"
@@ -1627,11 +1741,32 @@ msgstr "Atidaryti laikmačių sąrašą"
 msgid "Open menu"
 msgstr "Atverti meniu"
 
+msgid "Opens the About dialog box."
+msgstr "Atidaro įskiepį aprašantį langą."
+
 msgid "Orange"
 msgstr "oranžinė"
 
+msgid "Oriya"
+msgstr ""
+
+msgid "Oromo"
+msgstr ""
+
+msgid "Ossetian; Ossetic"
+msgstr ""
+
 msgid "Own Path to movie picons"
 msgstr "Pasirinktinis kelias į filmų piktogramas"
+
+msgid "PLAYBACK"
+msgstr ""
+
+msgid "Pali"
+msgstr ""
+
+msgid "Panjabi"
+msgstr ""
 
 msgid "Path to movie picons"
 msgstr "Kelias į filmų piktogramas"
@@ -1639,11 +1774,28 @@ msgstr "Kelias į filmų piktogramas"
 msgid "Percent (%)"
 msgstr "procentai (%)"
 
+msgid ""
+"Percentage from which a movie counts as partially watched.\n"
+"The color of the progress display changes then."
+msgstr ""
+"Galite nurodyti, kiek procentų peržiūrėjus, įrašas bus skaitomas, kaip \"trumpai žiūrėtas\".\n"
+"Eigos juosta pasikeis į mėlyną."
+
+msgid ""
+"Percentage from which a movie counts as watched.\n"
+"The color of the progress display changes then."
+msgstr ""
+"Galite nurodyti, kiek procentų peržiūrėjus, įrašas bus skaitomas, kaip \"peržiūrėtas\".\n"
+"Eigos juosta pasikeis į žalią."
+
 msgid "Performance"
 msgstr "Našumas"
 
 msgid "Permanently delete all files in trashcan?"
 msgstr "Negrįžtamai pašalinti visus įrašus iš šiukšliadėžės?"
+
+msgid "Persian"
+msgstr ""
 
 msgid "Play All"
 msgstr "Atkurti viską"
@@ -1666,6 +1818,12 @@ msgstr "Paleisti atsitiktinį dabartinį grojaraštį"
 msgid "Play selected movie(s)"
 msgstr "Atkurti pasirinktus filmus"
 
+msgid "Play the selected recording in the MiniTV after the delay set below."
+msgstr "Užlaikius kursorių ties filmu, po nurodyto laiko rodomas PiG filmo fragmentas."
+
+msgid "Playback can be stopped with the EXIT button in addition to the STOP button."
+msgstr "Atkūrimas gali būti sustabdytas ne tik 'STOP', bet ir 'EXIT' mygtuku."
+
 msgid "Playlist Options"
 msgstr "Grojaraščio parinktys"
 
@@ -1684,14 +1842,20 @@ msgstr ""
 "\n"
 "Išsaugoti grojaraštį kitu pavadinimu?"
 
+msgid "Plugin not found!"
+msgstr ""
+
+msgid "Polish"
+msgstr ""
+
 msgid "Portuguese"
 msgstr "Portugalų"
 
 msgid "Position movie picons"
 msgstr "Filmų piktogramos vieta"
 
-msgid "Preferred EPG language"
-msgstr "Pageidaujama EPG kalba"
+msgid "Prefer AC3 tracks when an audio track is selected automatically."
+msgstr "Jei yra galimybė, pirmenybę teikti AC3 garso takeliui."
 
 msgid "Preferred cover resolution (if possible):"
 msgstr "Pageidautina viršelių rezoliucija (jei galima):"
@@ -1719,6 +1883,12 @@ msgstr "pagal progresą mažėjančiai (P-)"
 
 msgid "ProgressBar"
 msgstr "eigos juosta"
+
+msgid "Pushto"
+msgstr ""
+
+msgid "Quechua"
+msgstr ""
 
 msgid "REC"
 msgstr ""
@@ -1789,6 +1959,9 @@ msgstr "Pervadinti pasirinktus filmus"
 msgid "Replace special chars in title"
 msgstr "Pakeisti specialius simbolius pavadinime"
 
+msgid "Replace underscores and dots in titles with spaces."
+msgstr "Pabraukimai ir taškai pavadinimuose bus pakeičiami tarpais."
+
 msgid "Reset marker from selected movie(s)"
 msgstr "Išvalyti žymeklius pasirinktuose filmuose"
 
@@ -1805,14 +1978,38 @@ msgstr "Atkūrimas tęsiamas"
 msgid "Rewind finished movies before playing"
 msgstr "Atsukti baigtus filmus prieš juos rodant"
 
+msgid "Romanian"
+msgstr ""
+
+msgid "Romansh"
+msgstr ""
+
+msgid "Rundi"
+msgstr ""
+
 msgid "Runtime:"
 msgstr "Darbo trukmė:"
+
+msgid "Russian"
+msgstr ""
 
 msgid "SINGLE COVER-SEARCH"
 msgstr ""
 
 msgid "SKIN-SETTINGS"
 msgstr "IŠVAIZDOS NUSTATYMAI"
+
+msgid "Samoan"
+msgstr ""
+
+msgid "Sango"
+msgstr ""
+
+msgid "Sanskrit"
+msgstr ""
+
+msgid "Sardinian"
+msgstr ""
 
 msgid "Save"
 msgstr "Išsaugoti"
@@ -1825,6 +2022,11 @@ msgstr "Išsaugoti šį grojaraštį"
 
 msgid "Save description to movie.txt file:"
 msgstr "Išsaugoti aprašymą movie.txt faile:"
+
+msgid ""
+"Save title, description and length of the recordings in a file on the receiver.\n"
+"This way large directories, especially on network shares, open quickly even after a restart."
+msgstr ""
 
 msgid "Scan for DVD structures"
 msgstr "Nuskaityti DVD struktūrą"
@@ -1841,8 +2043,18 @@ msgstr "Nuskaityti filmo struktūrą"
 msgid "Scan linked folders"
 msgstr "Nuskaityti pakatalogių nuorodas"
 
+msgid "Scottish Gaelic"
+msgstr ""
+
 msgid "Search"
 msgstr "Paieška"
+
+msgid ""
+"Search .iso files for Blu-ray structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr ""
+"Leidžia išjungti Blu-ray diskų struktūros nuskaitymą ISO faile.\n"
+"Išjungus, išvengiama nepageidaujamų (tinklo) diskų pabudimų."
 
 #, fuzzy
 msgid "Search Results per Search Site (without counting cover range):"
@@ -1850,6 +2062,27 @@ msgstr " (neskaitant viršelių grupės)"
 
 msgid "Search Results per Search Site:"
 msgstr "Paieškos rezultatai svetainėje:"
+
+msgid ""
+"Search directories for Blu-ray structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr ""
+"Leidžia išjungti Blu-ray diskų struktūros nuskaitymą.\n"
+"Išjungus, išvengiama nepageidaujamų (tinklo) diskų pabudimų."
+
+msgid ""
+"Search directories for DVD structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr ""
+"Leidžia išjungti DVD struktūros nuskaitymą visuose kataloguose.\n"
+"Išjungus, išvengiama nepageidaujamų (tinklo) diskų pabudimų."
+
+msgid ""
+"Search directories for movie structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr ""
+"Leidžia išjungti filmų struktūros nuskaitymą kataloguose.\n"
+"Išjungus, išvengiama nepageidaujamų (tinklo) diskų pabudimų."
 
 msgid "Search filter for matching existing terms in the title:"
 msgstr "Terminų pavadinime atitikimo paieškos filtras:"
@@ -1863,6 +2096,12 @@ msgstr "Ieškoma  %s"
 
 msgid "Searching..."
 msgstr "Ieškoma..."
+
+msgid "Second audio language to be selected, if available."
+msgstr "Antroji garso takelio kalba, kuri turėtų būti parenkama, jei būtų tokia galimybė."
+
+msgid "Second subtitle language to be selected, if available."
+msgstr "Antroji subtitrų kalba, kuri turėtų būti parenkama, jei yra tokios kalbos subtitrai."
 
 msgid "Secondary playback audio language"
 msgstr "Antroji garso takelio kalba"
@@ -1879,11 +2118,94 @@ msgstr "Ieškoti pirmyn"
 msgid "Select Location"
 msgstr "Pasirinkite vietą"
 
+msgid "Select in which situations the MiniTV is hidden."
+msgstr "Nurodo situacijas, kada turi būti paslėptas mini TV ekranas"
+
+msgid "Select the audio track automatically by the languages set below."
+msgstr "Įjungti automatinį atkuriamos kalbos parinkimą."
+
+msgid "Select the background of the cover."
+msgstr "Čia galite pasirinkti viršelio fono spalvą."
+
+msgid "Select the button that opens EMC."
+msgstr "Nustatykite EMC tiesioginio paleidimo mygtuką."
+
+msgid "Select the directory for the debug log file."
+msgstr "EMC išvesties katalogas, kuriame bus saugomas klaidų derinimo žurnalo failas."
+
+msgid "Select the format of the date shown for each recording in the movie list, or hide the date."
+msgstr "Pasirinkite datos ir laiko, kurie bus rodomi prie failo, formatą."
+
+msgid ""
+"Select the layout of the original EMC skin.\n"
+"EMC has to be reopened afterwards."
+msgstr "Įjungti originalią EMC vartotojo aplinkos temą (reikės EMC paleisti iš naujo)."
+
+msgid "Select the sort order of the movie list when EMC is started."
+msgstr "Nustatykite, kokia tvarka bus surūšiuotas filmų sąrašas, paleidžiant EMC."
+
+msgid "Select the subtitles automatically by the languages set below."
+msgstr "Čia galite įjungti automatinį subtitrų kalbos parinkimą."
+
+msgid "Select what the bouquet buttons do in the movie list: jump to the beginning or end of the list, skip a number of entries or change the folder."
+msgstr "Nustatykite, kas vyks, paspaudus 'Bouquet' mygtuką."
+
+msgid "Select what the receiver does automatically once a day."
+msgstr "Leidžia kasdieną atlikti operacijas joms numatytu metu."
+
+msgid ""
+"Select when EMC checks for dead links.\n"
+"Fewer checks help to keep external disks in standby, but files that no longer exist may still be shown."
+msgstr ""
+"Kadangi daugelis nuorodų būna į nešiojamas/atjungiamas/tinklines laikmenas, kurios bet kada gali būti atjungtos, tokios nuorodos dažnai keičiasi.\n"
+"Ši funkcija ir skirta patikrinti, ar jos dar galioja."
+
+msgid "Select where the picons are shown."
+msgstr "Pasirinkite, kur bus filmų piktogramų vieta."
+
+msgid "Select whether number, size or description of the directories and the trashcan are aligned left, centered or right."
+msgstr "Horizontalus teksto išdėstymas pagal žinomus skaičių/dydį."
+
+msgid "Select whether the date is aligned left, centered or right."
+msgstr "Horizontalus teksto išdėstymas pagal žinomas datas."
+
+msgid "Select which bookmarks are shown in the movie list."
+msgstr "Filmų sąraše rodyti/nerodyti žymeles."
+
+msgid "Serbian"
+msgstr ""
+
 msgid "Set path to save the folder Cover:"
 msgstr "Nurodykite kelią į katalogą viršeliams:"
 
 msgid "Set permanent sort"
 msgstr "Nustatyti pastovų rūšiavimą"
+
+msgid ""
+"Set the path of the trashcan.\n"
+"If the trashcan is enabled, deleted files are moved to this directory."
+msgstr "Nurodykite kelią į šiukšliadėžę. Šalinami failai bus perkelti į šį katalogą, o ne trinami iš karto."
+
+msgid "Set the path of your 'Movie home' directory."
+msgstr "Kelio į \"Filmų namų\" katalogą nustatymas."
+
+msgid "Set the path where the picons are stored."
+msgstr "Standartinis kelias į filmų piktogramas."
+
+msgid "Sets the default color for partially watched movies."
+msgstr "Pasirinkite numatytąją spalvą dalinai žiūrėtiems filmams."
+
+msgid "Sets the default color for running recordings."
+msgstr "Pasirinkite numatytąją spalvą įrašomiems filmams."
+
+msgid "Sets the default color for the highlighted movie."
+msgstr "Pasirinkite numatytąją spalvą pažymėtam filmui"
+
+msgid "Sets the default color for unwatched movies."
+msgstr "Pasirinkite numatytąją spalvą dar nežiūrėtiems filmams."
+
+msgid "Sets the default color for watched movies."
+msgstr "Pasirinkite numatytąją spalvą jau žiūrėtiems filmams."
 
 msgid "Settings have been Saved."
 msgstr "Nustatymai išsaugoti."
@@ -1893,6 +2215,9 @@ msgstr "Sąranka"
 
 msgid "Setup open"
 msgstr "Atverti sąranką"
+
+msgid "Shona"
+msgstr ""
 
 msgid "Short watching percent"
 msgstr "Trumpai žiūrėtas, kai peržiūrėta %"
@@ -1924,8 +2249,34 @@ msgstr "Jei nėra išplėstinio aprašymo, rodyti kelią"
 msgid "Show VLC directory"
 msgstr "Rodyti VLC katalogą"
 
+msgid "Show a VLC directory if the VLC player plugin is installed."
+msgstr "Rodyti/nerodyti VLC katalogą (kai įdiegtas VLC išplėstinis įskiepis)."
+
+msgid "Show a default cover if no cover is available."
+msgstr "Pasirinkus 'Ne\", fono paveikslėlis rodomas tik tada, kai yra pagrindinis viršelis."
+
+msgid "Show a matching icon in front of each recording in the movie list."
+msgstr "Filmų sąraše bus rodomos filmo turinį atitinkančios piktogramos."
+
+msgid "Show a message whether a file could be added to the playlist or not."
+msgstr "Rodyti ar nerodyti pranešimą, kai failas pridėtas į grojaraštį."
+
+msgid ""
+"Show a virtual directory with the latest recordings in 'Movie home'.\n"
+"It also contains the recordings from the subdirectories of 'Movie home'."
+msgstr "\"Filmų namų\" kataloge (ir pakatalogiuose) rodyti virtualų \"Naujausių įrašų\" katalogą."
+
+msgid "Show an arrow for symlinks."
+msgstr "Prie simbolinių nuorodų rodyti krypties rodyklę."
+
+msgid "Show an icon instead of the text as long as the number of files and/or the used disk space of a directory are not known yet."
+msgstr "Ar bus rodoma piktograma, esant iš anksto nežinomam skaičiui / dydžiui."
+
 msgid "Show audio metadata"
 msgstr "Rodyti garso metaduomenis (reikės pakeitimų temoje)"
+
+msgid "Show covers if available."
+msgstr "Jei viršelis prieinamas, tada jis bus parodytas."
 
 msgid "Show current Playlist"
 msgstr "Rodyti dabartinį grojaraštį"
@@ -1948,8 +2299,16 @@ msgstr "Rodyti informaciją apie įvykį"
 msgid "Show experimental options"
 msgstr "Rodyti eksperimentines parinktis"
 
+msgid "Show experimental options that prevent devices (hard disks, NAS) from being woken up."
+msgstr "Rodyti ir eksperimentines EMC parinktis."
+
 msgid "Show fallback cover"
 msgstr "Rodyti fono viršelį"
+
+msgid ""
+"Show how much of a recording was watched, as a progress bar or in percent.\n"
+"With 'Movie Color' the progress is only shown by the color of the icon and the text."
+msgstr "Filmų sąraše prieš filmą bus rodoma eigos juosta, arba procentai. Įrašymo režimas identifikuojamas pagal piktogramos, arba šrifto spalvą (spalvos rodymą galima atjungti aplinkos temos nustatymuose)."
 
 msgid "Show info at the bottom"
 msgstr "Rodyti informaciją apačioje"
@@ -1981,6 +2340,31 @@ msgstr "Rodyti filmo peržiūrą"
 msgid "Show movie progress"
 msgstr "Rodyti filmo eigą"
 
+msgid ""
+"Show or hide EMC in the extensions menu.\n"
+"The extensions menu is normally opened with the blue button."
+msgstr ""
+"Pasirinkite, rodyti, ar ne EMC paleidimą plėtinių meniu lange.\n"
+"Šis meniu paprastai atsidaro 'MĖLYNO' mygtuko paspaudimu."
+
+msgid "Show or hide EMC in the main menu."
+msgstr ""
+"Pasirinkite, rodyti, ar ne EMC paleidimą plėtinių meniu lange.\n"
+"Šis meniu paprastai atsidaro 'MĖLYNO' mygtuko paspaudimu."
+
+msgid "Show or hide directories in the movie list."
+msgstr "Filmų sąraše rodyti/nerodyti katalogus."
+
+msgid "Show or hide symlinks in the movie list."
+msgstr "Rodyti/nerodyti simbolines nuorodas."
+
+msgid ""
+"Show or hide the EMC setup in the extensions menu.\n"
+"The extensions menu is normally opened with the blue button."
+msgstr ""
+"Pasirinkite, rodyti, ar ne įskiepio konfigūravimą plėtinių meniu lange.\n"
+"Šis meniu paprastai atsidaro 'MĖLYNO' mygtuko paspaudimu."
+
 msgid "Show plugin config in extensions menu"
 msgstr "Rodyti įskiepio konfigūravimą plėtinių meniu"
 
@@ -1989,6 +2373,39 @@ msgstr "Rodyti vykdomų įrašų tikrąjį dydį"
 
 msgid "Show symlinks"
 msgstr "Rodyti nuorodas"
+
+msgid "Show the actual length of recordings that are still running."
+msgstr "Bus rodomas faktiškas vykdomų įrašų dydis."
+
+msgid "Show the message 'Reading directory...' while a directory is being read."
+msgstr "Bus rodomas \"Katalogas skaitomas...\" pranešimas, kol skaitomas to katalogo turinys."
+
+msgid "Show the metadata (tags) of audio files in the movie list."
+msgstr ""
+"Rodyti garso metaduomenis filmų sąraše.\n"
+"Kad jie būtų korektiškai atvaizduojami, reikės atlikti pakeitimus EMC aplinkos temoje."
+
+msgid "Show the number of recordings and/or the used disk space of the directories."
+msgstr "Rodyti informaciją apie įrašus, jų trukmę ir užimamą vietą diske."
+
+msgid "Show the number of recordings and/or the used disk space of the trashcan."
+msgstr "Rodyti šiukšliadėžėje esančių įrašų kiekį ir/arba jų užimamos vietos dydį."
+
+msgid "Show the path if no extended description is available."
+msgstr "Jei nėra išplėstinio aprašymo, vietoje jo bus rodomas kelias į failą."
+
+msgid "Show the picon of the channel next to the movie title."
+msgstr "Prie filmų pavadinimų bus rodomos filmų piktogramos."
+
+msgid "Show the size of the selected directory in the info area of the skin."
+msgstr "Rodyti vartotojo aplinkos temoje numatytą dydį."
+
+msgid ""
+"Show the trashcan directory in the movie list.\n"
+"(The trashcan can always be opened with the EMC menu, even if it is hidden.)"
+msgstr ""
+"Šiukšliadėžės katalogą rodyti EMC\n"
+"(kai šiukšliadėžė nerodoma, ją galite atsidaryti EMC paspaudę 'MENU')."
 
 msgid "Show trashcan directory"
 msgstr "Rodyti šiukšliadėžės katalogą"
@@ -2002,11 +2419,20 @@ msgstr "Sumaišyti"
 msgid "Shuffle All starting"
 msgstr "Sumaišomi visi"
 
+msgid "Sichuan Yi"
+msgstr ""
+
+msgid "Sindhi"
+msgstr ""
+
 msgid "Single Search:"
 msgstr "Atskira paieška:"
 
 msgid "Single search"
 msgstr "Atskira paieška"
+
+msgid "Sinhalese"
+msgstr ""
 
 msgid "Skip"
 msgstr "Praleisti"
@@ -2017,6 +2443,15 @@ msgid ""
 msgstr ""
 "Filmas praleidžiamas, tokio failo nėra.\n"
 "\n"
+
+msgid "Slovak"
+msgstr ""
+
+msgid "Slovenian"
+msgstr ""
+
+msgid "Somali"
+msgstr ""
 
 msgid "Some settings changes require GUI restart to take effect."
 msgstr "Kad įsigaliotų parametrų pakeitimai, reikia grafinę aplinką paleisti iš naujo."
@@ -2029,6 +2464,12 @@ msgstr "Rūšiavimo parinktys"
 
 msgid "Sort Order"
 msgstr "Rūšiavimo tvarka"
+
+msgid "Sotho, Southern"
+msgstr ""
+
+msgid "South Ndebele"
+msgstr ""
 
 msgid "Spanish"
 msgstr "Ispanų"
@@ -2054,8 +2495,20 @@ msgstr "Stabdyti atkūrimą"
 msgid "Style for original EMC-skin (needs reopen)"
 msgstr "Naudoti originalią EMC aplinkos temą (reikės paleisti iš naujo)"
 
+msgid "Sundanese"
+msgstr ""
+
 msgid "Suppress scan in selected folders"
 msgstr "Kataloguose iš emc-noscan.cfg išjungti paiešką"
+
+msgid "Swahili"
+msgstr ""
+
+msgid "Swati"
+msgstr ""
+
+msgid "Swedish"
+msgstr ""
 
 msgid "TMBD Info"
 msgstr "TMBD informacija"
@@ -2075,11 +2528,38 @@ msgstr "Pramoginės TV laidos"
 msgid "TV-button"
 msgstr "'TV' mygtukas"
 
+msgid "Tagalog"
+msgstr ""
+
+msgid "Tahitian"
+msgstr ""
+
+msgid "Tajik"
+msgstr ""
+
+msgid "Tamil"
+msgstr ""
+
+msgid "Tatar"
+msgstr ""
+
+msgid "Telugu"
+msgstr ""
+
 msgid "Tertiary playback audio language"
 msgstr "Trečioji garso takelio kalba"
 
 msgid "Tertiary playback subtitle language"
 msgstr "Trečioji subtitrų kalba"
+
+msgid "Text shown for a directory as long as the number of files and the used disk space are not known yet."
+msgstr "Ši funkcija nustato, koks tekstas bus prie katalogų su iš anksto nežinomais failų skaičiumi ir jų dydžiu."
+
+msgid "Text shown for a directory as long as the number of files is not known yet."
+msgstr "Ši funkcija nustato, koks tekstas bus prie katalogų su iš anksto nežinomu failų skaičiumi."
+
+msgid "Text shown for a directory as long as the used disk space is not known yet."
+msgstr "Ši funkcija nustato, koks tekstas bus prie katalogų su iš anksto nežinomu jų dydžiu."
 
 msgid "Text shown for initially unknown count and size"
 msgstr "Tekstas, rodomas iš pradžių nežinomam skaičiui ir dydžiui"
@@ -2090,9 +2570,32 @@ msgstr "Tekstas, rodomas iš pradžių nežinomam katalogo dydžiui"
 msgid "Text shown for initially unknown file count"
 msgstr "Tekstas, rodomas iš pradžių nežinomam failų skaičiui"
 
+msgid "Thai"
+msgstr ""
+
+msgid ""
+"The current position is saved as a marker every time playback is stopped.\n"
+"Later you can jump to these markers with the < and > buttons, independent of the resume function."
+msgstr ""
+"Pasirinkus 'Taip', žymė nustatoma kiekvienąkart, sustabdžius atkūrimą.\n"
+"Tęsiant atkūrimą, mygtukais '<' ir '>' galima šokinėti per šias žymes (nepriklausomai nuo pratęsimo vietos)."
+
+msgid "The directories listed in '/etc/enigma2/emc-topdir.cfg' are shown at the beginning of the movie list."
+msgstr "Kelias į /etc/enigma2/emc-topdir.cfg konfigūravimo failą."
+
 #, python-format
 msgid "The directory %s is already locked. Do you want to unlock it and all its subfolders?"
 msgstr "Katalogas %s jau užrakintas. Ar norite atrakinti jį kartu su visais pakatalogiais?"
+
+msgid ""
+"The directory is read again every time EMC is opened.\n"
+"(Otherwise the list from the last time is shown.)"
+msgstr ""
+"Atidarant EMC, katalogo turinys kiekvienąkart bus perskaitomas iš naujo.\n"
+"Jei ne, paleidžiant EMC antrąkart, katalogo turinys bus skaitomas iš atminties podėlio."
+
+msgid "The file extension (file format) is appended to the title."
+msgstr "Prie failo pavadinimo bus rodomas ir jo plėtinys."
 
 #, python-format
 msgid ""
@@ -2108,11 +2611,67 @@ msgstr ""
 "\n"
 "%s"
 
+msgid "The movie preview starts this number of seconds before the last playback position."
+msgstr "Paleidžia peržiūrą nurodytą sekundžių skaičių anksčiau, nei paskutinė atkūrimo pozicija."
+
+msgid "The receiver is put into standby after an automatic restart."
+msgstr "Po autopaleidimo iš naujo imtuvas bus perjungtas į budėjimo būseną."
+
+msgid ""
+"The recording is hidden from the movie list while it is being deleted.\n"
+"(It is deleted in the background in any case.)"
+msgstr ""
+"Įrašas bus paslėptas, t.y. šalinimo metu filmų sąraše nebus rodomas\n"
+"(bet kokiu atveju, šalinimas vis tiek vyks fono režime)."
+
+msgid ""
+"The recording is hidden from the movie list while it is being moved.\n"
+"(It is moved in the background in any case.)"
+msgstr ""
+"Įrašas bus paslėptas, t.y. perkėlimo metu filmų sąraše nebus rodomas\n"
+"(bet kokiu atveju, perkėlimas vis tiek vyks fono režime)."
+
+msgid "The size of the directories listed in '/etc/enigma2/emc-noscan.cfg' is not determined automatically."
+msgstr "Nenuskaityti automatiškai dydžio katalogų, įtrauktų į emc-noscan.cfg."
+
+msgid ""
+"The title is loaded from the .eit file if available, otherwise it is taken from the file name.\n"
+"(If .meta and .eit are enabled, the .meta file is read first.)"
+msgstr ""
+"Pavadinimus bus bandoma įkelti iš .eit failų. Jei nepavyks, pavadinimas bus imamas iš failo pavadinimo.\n"
+"(Jei aktyvūs ir .meta, ir .eit, pirmiausiai bus skaitoma iš .meta)"
+
+msgid ""
+"The title is loaded from the .meta file if available, otherwise it is taken from the file name.\n"
+"(If .meta and .eit are enabled, the .meta file is read first.)"
+msgstr "Pavadinimus bus bandoma įkelti iš .meta failų. Nepavykus, pavadinimas bus imamas iš failo pavadinimo (jei aktyvūs ir .meta, ir .eit, pirmiausiai bus skaitoma iš .meta)."
+
+msgid "Third audio language to be selected, if available."
+msgstr "Trečioji garso takelio kalba, kuri turėtų būti parenkama, jei yra tokia galimybė."
+
+msgid "Third subtitle language to be selected, if available."
+msgstr "Trečioji subtitrų kalba, kuri turėtų būti parenkama, jei yra tokios kalbos subtitrai."
+
 msgid "This element belongs to a locked folder and cannot be deleted!"
 msgstr "Šis elementas yra užrakintame kataloge ir negali būti pašalintas!"
 
 msgid "This folder is locked or contains a locked subfolder, unlock it first!"
 msgstr "Šis katalogas yra užrakintas, arba jame yra užrakintas pakatalogis. Pirmiausiai atrakinkite!"
+
+msgid "Tibetan"
+msgstr ""
+
+msgid "Tigrinya"
+msgstr ""
+
+msgid "Time between two repetitions while a button is held down."
+msgstr "Komandos kartojimo greitis, jei mygtukas laikomas nuspaustas."
+
+msgid "Time of day when the old files in the trashcan are deleted."
+msgstr "Laikas, kuriam praėjus EMC ištrins visus failus iš šiukšlinės."
+
+msgid "Time until the repetition starts when a button is held down."
+msgstr "Laikotarpis, iki komanda pakartojama, jei mygtukas laikomas nuspaustas."
 
 msgid "Title"
 msgstr "Pavadinimas"
@@ -2125,6 +2684,9 @@ msgstr "Sukeisti kanalų pasirinkimą"
 
 msgid "Toggle viewed / not viewed"
 msgstr "Sukeisti  žiūrėtus / nežiūrėtus"
+
+msgid "Tonga (Tonga Islands)"
+msgstr ""
 
 msgid "Total"
 msgstr "Iš viso"
@@ -2150,11 +2712,48 @@ msgstr "Bandyti įkelti pavadinimus iš .eit failų"
 msgid "Try to load titles from .meta files"
 msgstr "Bandyti įkelti pavadinimus iš .meta failų"
 
+msgid "Tsonga"
+msgstr ""
+
+msgid "Tswana"
+msgstr ""
+
+msgid "Turkish"
+msgstr ""
+
+msgid "Turkmen"
+msgstr ""
+
+msgid "Twi"
+msgstr ""
+
 msgid "UNKNOWN"
 msgstr "NEŽINOMA"
 
+msgid "Uighur"
+msgstr ""
+
+msgid "Ukrainian"
+msgstr ""
+
+msgid "Unable to load movie information. Please try again later."
+msgstr ""
+
+msgid "Undetermined"
+msgstr ""
+
 msgid "Up"
 msgstr "Aukštyn"
+
+msgid "Urdu"
+msgstr ""
+
+msgid ""
+"Use a trashcan. Deleted files are moved to the trashcan directory first.\n"
+"Without the trashcan files are deleted immediately after a confirmation."
+msgstr ""
+"Čia galite įjungti-išjungti šiukšliadėžę.\n"
+"Išjungus, šalinamas turinys bus ištrintas iškart po užklausimo."
 
 msgid "Use cache for files and directories"
 msgstr "Failams ir katalogams naudoti podėlį"
@@ -2162,11 +2761,30 @@ msgstr "Failams ir katalogams naudoti podėlį"
 msgid "Use original EMC-skin (needs reopen)"
 msgstr "Naudoti originalią EMC aplinkos temą (reikės paleisti iš naujo)"
 
+msgid ""
+"Use the look of the movie list from the active skin if available (only <widget name=\"list\">).\n"
+"Otherwise the settings of the EMC setup are used."
+msgstr "Jei įmanoma, naudojama filmų sąrašo vizualizacija iš vartotojo temos (tiktai <widget name=\"list\"). Jei ne, tada, kaip nurodyta EMC sąrankoje."
+
+msgid ""
+"Use the original EMC skin instead of the active skin.\n"
+"EMC has to be reopened afterwards."
+msgstr "Įjungti originalią EMC vartotojo aplinkos temą (reikės EMC paleisti iš naujo)."
+
+msgid "Use your own path for the picons."
+msgstr "Čia galite nurodyti savo kelią į filmų piktogramas."
+
+msgid "Uzbek"
+msgstr ""
+
 msgid "VLC"
 msgstr "VLC"
 
 msgid "VLC Server not reachable"
 msgstr "VLC serveris nepasiekiamas"
+
+msgid "VLC servers"
+msgstr ""
 
 msgid "VLC-Dir"
 msgstr "VLC katalogas"
@@ -2174,8 +2792,17 @@ msgstr "VLC katalogas"
 msgid "VLC-Server"
 msgstr "VLC serveris"
 
+msgid "Venda"
+msgstr ""
+
 msgid "Video-button"
 msgstr "'VIDEO' mygtukas"
+
+msgid "Vietnamese"
+msgstr ""
+
+msgid "Volapük"
+msgstr ""
 
 msgid "Vote:"
 msgstr "Balsuoti:"
@@ -2201,14 +2828,46 @@ msgstr "YYYY/MM/DD HH:MM WD "
 msgid "Wake device when entering dir from emc-noscan.cfg"
 msgstr "Prižadinti, atveriant katalogą iš emc-noscan.cfg"
 
+msgid "Wake up the device when a directory listed in '/etc/enigma2/emc-noscan.cfg' is entered."
+msgstr "Prižadinti prietaisą, kai atveriamas katalogas, esantis /etc/enigma2/emc-noscan.cfg."
+
+msgid "Walloon"
+msgstr ""
+
 msgid "Week"
 msgstr "savaitė"
 
 msgid "Weeks"
 msgstr "savaitės"
 
+msgid "Welsh"
+msgstr ""
+
+msgid "Western Frisian"
+msgstr ""
+
+msgid ""
+"When a recording has been played to the end, the EMC movie list is shown again.\n"
+"(Otherwise you return to live TV.)"
+msgstr ""
+"Kai filmas pasibaigia, bus atveriamas EMC įrašų sąrašas.\n"
+"Jei ne, vėl įjungiamas ankstesnės TV transliacijos režimas."
+
+msgid ""
+"When playback is stopped, the EMC movie list is shown again.\n"
+"(Otherwise you return to live TV.)"
+msgstr ""
+"Kai atkūrimas sustabdytas, bus atvertas EMC įrašų sąrašas.\n"
+"Jei ne, vėl įjungiamas ankstesnės TV transliacijos režimas."
+
 msgid "White"
 msgstr "balta"
+
+msgid "Wolof"
+msgstr ""
+
+msgid "Xhosa"
+msgstr ""
 
 msgid "YYYY/MM/DD"
 msgstr "YYYY/MM/DD"
@@ -2233,6 +2892,12 @@ msgstr "taip, su pranešimu"
 
 msgid "Yes, without Message"
 msgstr "taip, be pranešimo"
+
+msgid "Yiddish"
+msgstr ""
+
+msgid "Yoruba"
+msgstr ""
 
 msgid ""
 "Your Box is about to go into DeepStandby, continue?\n"
@@ -2265,6 +2930,12 @@ msgstr ""
 msgid "Zap to channel after record EOF"
 msgstr "Priėjus įrašo pabaigą, įjungti TV kanalą"
 
+msgid "Zhuang"
+msgstr ""
+
+msgid "Zulu"
+msgstr ""
+
 msgid "after reload list"
 msgstr "įkėlus sąrašą iš naujo"
 
@@ -2288,6 +2959,11 @@ msgstr "autopaleidimo pradžios langas"
 
 msgid "auto-start window end"
 msgstr "autopaleidimo pabaigos langas"
+
+msgid ""
+"by\n"
+"Coolman, betonme, Swiss-MAD & the many other volunteers."
+msgstr ""
 
 msgid "center"
 msgstr "centre"
@@ -2363,6 +3039,9 @@ msgstr "išjungti"
 
 msgid "only initially"
 msgstr "tik iš pradžių"
+
+msgid "or"
+msgstr ""
 
 msgid "overall"
 msgstr "visuotinis"

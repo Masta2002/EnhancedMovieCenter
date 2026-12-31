@@ -896,7 +896,7 @@ class getCover(Screen):
 			except Exception as e:
 				print(f'[EMCCoverSearch] save Cover execute get failed: {str(e)}')
 				try:
-					self.session.openWithCallback(self.saveCoverHomepath, MessageBox, _("Can not save " + self.o_path + " !\n Save Cover now in " + movie_homepath + " ?"), MessageBox.TYPE_YESNO, 10)
+					self.session.openWithCallback(self.saveCoverHomepath, MessageBox, _("Can not save %(file)s !\n Save Cover now in %(path)s ?") % {"file": self.o_path, "path": movie_homepath}, MessageBox.TYPE_YESNO, 10)
 				except Exception as e:
 					print(f'[EMCCoverSearch] save Cover in homepath execute get failed: {str(e)}')
 
@@ -910,7 +910,7 @@ class getCover(Screen):
 			except Exception as e:
 				print(f'[EMCCoverSearch] saveCoverHomepath execute get failed: {str(e)}')
 				try:
-					self.session.openWithCallback(self.chooseCallback, MessageBox, _("Can not save Cover in " + movie_homepath + " !\n\n Now you can select another folder to save the Cover."), MessageBox.TYPE_YESNO, 10)
+					self.session.openWithCallback(self.chooseCallback, MessageBox, _("Can not save Cover in %s !\n\n Now you can select another folder to save the Cover.") % movie_homepath, MessageBox.TYPE_YESNO, 10)
 				except Exception as e:
 					print(f'[EMCCoverSearch] save Cover get failed: {str(e)}')
 		else:

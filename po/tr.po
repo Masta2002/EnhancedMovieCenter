@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: EnhancedMovieCenter\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-03-12 09:04+0100\n"
+"POT-Creation-Date: 2026-12-31 15:31+0100\n"
 "PO-Revision-Date: 2026-03-13 13:43+0300\n"
 "Last-Translator: audi06_19 <audi06_19@hotmail.com>\n"
 "Language-Team: audi06_19 audi06_19@hotmail.com\n"
@@ -13,10 +13,10 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Generator: Poedit 3.9\n"
-"X-Poedit-KeywordsList: _;gettext;gettext_noop;_\n"
 "X-Poedit-Basepath: ..\n"
-"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: _;gettext;gettext_noop;_\n"
 "X-Poedit-SearchPath-0: src\n"
+"X-Poedit-SourceCharset: UTF-8\n"
 
 msgid " Deleting remotely recorded and it will display an rec-error dialog on the other DB."
 msgstr " Uzaktan kaydedilen siliniyor ve diğer DB üzerinde bir kayıt hatası iletişim kutusu görüntülenecek."
@@ -68,6 +68,15 @@ msgstr "(isteğe bağlı DVD ses menüsünü göster)"
 msgid "*** Multiselection active ***"
 msgstr "*** Çoklu seçim etkin ***"
 
+msgid "-- CUT --"
+msgstr ""
+
+msgid "-- REC --"
+msgstr ""
+
+msgid "-- rec --"
+msgstr ""
+
 msgid ".../foldername.jpg"
 msgstr ".../klasöradı.jpg"
 
@@ -76,6 +85,30 @@ msgstr ".../klasöradı/klasör.jpg"
 
 msgid ".../foldername/foldername.jpg"
 msgstr ".../klasöradı/klasöradı.jpg"
+
+msgid "A recording that was already watched to the end is played from the beginning the next time."
+msgstr "Tamamlanmış filmleri oynatmadan önce başa sarar."
+
+msgid "A selection of functions can be assigned to the blue button (long press)."
+msgstr "Mavi tuşa uzun basıldığında yapılacak işlevi belirler."
+
+msgid "A selection of functions can be assigned to the blue button."
+msgstr "Mavi tuşa basıldığında yapılacak işlevi belirler."
+
+msgid "A selection of functions can be assigned to the info button (long press)."
+msgstr "INFO tuşuna uzun basma işlevini belirler."
+
+msgid "A selection of functions can be assigned to the red button (long press)."
+msgstr "Kırmızı tuşa uzun basıldığında yapılacak işlevi belirler."
+
+msgid "A selection of functions can be assigned to the red button."
+msgstr "Kırmızı tuşa basıldığında yapılacak işlevi belirler."
+
+msgid "A selection of functions can be assigned to the yellow button (long press)."
+msgstr "Sarı tuşa uzun basıldığında yapılacak işlevi belirler."
+
+msgid "A selection of functions can be assigned to the yellow button."
+msgstr "Sarı tuşa basıldığında yapılacak işlevi belirler."
 
 msgid ""
 "ATTENTION\n"
@@ -98,6 +131,9 @@ msgstr "SES ÜST VERİSİ"
 msgid "AUTOSTART"
 msgstr "OTOMATİK BAŞLAT"
 
+msgid "Abkhazian"
+msgstr ""
+
 msgid "About"
 msgstr "Hakkında"
 
@@ -113,11 +149,31 @@ msgstr "Oynatma listesine ekle"
 msgid "Add to current Playlist"
 msgstr "Geçerli oynatma listesine ekle"
 
+msgid "Afar"
+msgstr ""
+
+msgid "Afrikaans"
+msgstr ""
+
 msgid "After file OPs only re-scan affected dirs"
 msgstr "Dosya işlemlerinden sonra yalnızca etkilenen dizinleri yeniden tara"
 
+msgid "After file operations only the directories that were affected are scanned again."
+msgstr "Dosya işlemlerinden sonra yalnızca etkilenen klasörleri yeniden tarar."
+
+msgid ""
+"After selecting an entry with the VIDEO/PVR button the cursor moves in the direction specified here.\n"
+"With 'up/down' the cursor follows the last direction used."
+msgstr "Seçimden sonra imlecin otomatik hareket davranışını ayarlar."
+
 msgid "Age of finished movies in movie folder (days)"
 msgstr "Film klasöründeki tamamlanmış filmlerin yaşı (gün)"
+
+msgid "Akan"
+msgstr ""
+
+msgid "Albanian"
+msgstr ""
 
 msgid "Album:"
 msgstr "Albüm:"
@@ -158,20 +214,85 @@ msgstr "Meta alfabetik sıralama"
 msgid "Alpha sort meta date newest"
 msgstr "Meta alfabetik sıralama, en yeni tarih"
 
+msgid ""
+"Also search linked directories (symlinks) for media structures (e.g. DVD).\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr "Bağlı klasörlerin taranmasını ayarlar."
+
 msgid "Always save current Playlist"
 msgstr "Geçerli oynatma listesini her zaman kaydet"
 
 msgid "Always save last played progress as marker"
 msgstr "Son oynatılan ilerlemeyi her zaman işaret olarak kaydet"
 
+msgid "Amharic"
+msgstr ""
+
+msgid "Arabic"
+msgstr ""
+
+msgid "Aragonese"
+msgstr ""
+
+msgid "Armenian"
+msgstr ""
+
 msgid "Artist:"
 msgstr "Sanatçı:"
+
+#, fuzzy
+msgid ""
+"Ask for confirmation before files are moved to the trashcan.\n"
+"Deleting files permanently always requires a confirmation."
+msgstr "Silme işlemlerinde onay sorulup sorulmayacağını belirler."
+
+msgid "Assamese"
+msgstr ""
 
 msgid "Automatic timers list cleaning"
 msgstr "Zamanlayıcı listesini otomatik temizleme"
 
 msgid "Available plugins menu"
 msgstr "Kullanılabilir eklentiler menüsü"
+
+msgid "Avaric"
+msgstr ""
+
+msgid "Avestan"
+msgstr ""
+
+msgid "Avoid file operations in the directories listed in '/etc/enigma2/emc-noscan.cfg' while the device is in standby."
+msgstr "emc-noscan.cfg içindeki klasörlerde dosya işlemlerini sınırlar."
+
+msgid "Aymara"
+msgstr ""
+
+msgid "Azerbaijani"
+msgstr ""
+
+msgid "Bambara"
+msgstr ""
+
+msgid "Bashkir"
+msgstr ""
+
+msgid "Basque"
+msgstr ""
+
+msgid "Begin of the time window for the automatic restart."
+msgstr "Otomatik başlatma zaman aralığının başlangıcını belirler."
+
+msgid "Belarusian"
+msgstr ""
+
+msgid "Bengali"
+msgstr ""
+
+msgid "Bihari"
+msgstr ""
+
+msgid "Bislama"
+msgstr ""
 
 msgid "Black"
 msgstr "Siyah"
@@ -182,11 +303,23 @@ msgstr "Mavi tuş işlevi"
 msgid "Bookmark"
 msgstr "Yer imi"
 
+msgid "Bosnian"
+msgstr ""
+
 msgid "Both"
 msgstr "Her ikisi"
 
 msgid "Bouquet buttons behaviour"
 msgstr "Buket tuşlarının davranışı"
+
+msgid "Breton"
+msgstr ""
+
+msgid "Bulgarian"
+msgstr ""
+
+msgid "Burmese"
+msgstr ""
 
 msgid "Button disabled"
 msgstr "Tuş devre dışı"
@@ -200,11 +333,21 @@ msgstr "CSFD"
 msgid "CSFD Info"
 msgstr "CSFD Bilgisi"
 
-msgid "Can not save "
-msgstr "Kaydedilemiyor "
+msgid "Cache recording information (useful for network shares)"
+msgstr ""
 
-msgid "Can not save Cover in "
-msgstr "Kapak şuraya kaydedilemiyor: "
+#, python-format
+msgid ""
+"Can not save %(file)s !\n"
+" Save Cover now in %(path)s ?"
+msgstr ""
+
+#, python-format
+msgid ""
+"Can not save Cover in %s !\n"
+"\n"
+" Now you can select another folder to save the Cover."
+msgstr ""
 
 msgid "Can not save current Playlist!"
 msgstr "Geçerli oynatma listesi kaydedilemiyor!"
@@ -237,6 +380,12 @@ msgstr "İptal"
 msgid "Cannot delete the parent directory."
 msgstr "Üst dizin silinemez."
 
+msgid "Catalan"
+msgstr ""
+
+msgid "Chamorro"
+msgstr ""
+
 msgid "Change File/Moviename and/or Description"
 msgstr "Dosya/Film adını ve/veya açıklamayı değiştir"
 
@@ -255,8 +404,17 @@ msgstr "Bölüm"
 msgid "Chapter"
 msgstr "Bölüm"
 
+msgid "Chechen"
+msgstr ""
+
 msgid "Check for dead links"
 msgstr "Bozuk bağlantıları denetle"
+
+msgid "Chichewa; Nyanja"
+msgstr ""
+
+msgid "Chinese"
+msgstr ""
 
 msgid "Choose Directory:"
 msgstr "Dizin seç:"
@@ -275,6 +433,12 @@ msgstr "Eklenti seç"
 
 msgid "Choose script"
 msgstr "Betik seç"
+
+msgid "Church Slavic"
+msgstr ""
+
+msgid "Chuvash"
+msgstr ""
 
 msgid "Close EMC"
 msgstr "EMC'yi kapat"
@@ -299,6 +463,12 @@ msgstr "Dosyaları kopyala"
 
 msgid "Copy file(s):"
 msgstr "Dosya(ları) kopyala:"
+
+msgid "Cornish"
+msgstr ""
+
+msgid "Corsican"
+msgstr ""
 
 #, python-format
 msgid ""
@@ -349,6 +519,12 @@ msgstr "Bağlantı oluştur"
 msgid "Creating Search List.."
 msgstr "Arama listesi oluşturuluyor.."
 
+msgid "Cree"
+msgstr ""
+
+msgid "Croatian"
+msgstr ""
+
 msgid "Current Playlist saved successfully!"
 msgstr "Geçerli oynatma listesi başarıyla kaydedildi!"
 
@@ -382,8 +558,14 @@ msgstr "GÖRÜNÜM AYARLARI"
 msgid "DVD / BLU-RAY / FOLDERS"
 msgstr "DVD / BLU-RAY / KLASÖRLER"
 
+msgid "DVD Menu"
+msgstr ""
+
 msgid "Daily cleanup time"
 msgstr "Günlük temizleme zamanı"
+
+msgid "Danish"
+msgstr ""
 
 msgid "Dark green"
 msgstr "Koyu yeşil"
@@ -457,6 +639,21 @@ msgstr "İzlenmiş film için varsayılan renk"
 msgid "Default sort mode"
 msgstr "Varsayılan sıralama modu"
 
+msgid ""
+"Delay before the cover is shown.\n"
+"This way covers are not loaded while you are scrolling through the movie list."
+msgstr "Kapak gösterilmeden önceki gecikmeyi milisaniye olarak belirler."
+
+msgid ""
+"Delay before the description is shown in the movie list.\n"
+"(Speeds up scrolling with the up/down buttons, because the description is only loaded after this delay.)"
+msgstr "Açıklama alanının güncellenme gecikmesini ayarlar."
+
+msgid ""
+"Delay before the movie preview starts.\n"
+"This way the preview does not start while you are scrolling through the movie list, and a cover can be shown first."
+msgstr "Film önizleme gecikmesini milisaniye olarak ayarlar."
+
 msgid "Delete"
 msgstr "Sil"
 
@@ -496,6 +693,14 @@ msgstr "Açıklama alanı güncelleme gecikmesi"
 msgid "Description:"
 msgstr "Açıklama:"
 
+msgid ""
+"Detect recordings another receiver is making on a shared volume.\n"
+"These recordings are shown with their own icon."
+msgstr "Uzak kayıtların görüntülenmesini ve kullanılmasını etkinleştirir."
+
+msgid "Directories are sorted in between the movies instead of being shown at the beginning of the movie list."
+msgstr "Film listesi içinde klasörlerin gösterilmesini sağlar."
+
 msgid "Directory"
 msgstr "Dizin"
 
@@ -521,8 +726,21 @@ msgstr "Dizin-Kapak arama"
 msgid "Disable EMC"
 msgstr "EMC'yi devre dışı bırak"
 
+msgid ""
+"Disable EMC (the movie list) completely.\n"
+"Some functions like timer list cleaning, trashcan cleanup and auto-restart remain active in the background."
+msgstr "EMC eklentisini devre dışı bırakır."
+
 msgid "Display directory reading text"
 msgstr "Dizin okunuyor metnini göster"
+
+msgid "Divehi"
+msgstr ""
+
+msgid ""
+"Do not search the directories listed in '/etc/enigma2/emc-noscan.cfg' for media structures (e.g. DVD).\n"
+"This can avoid an unwanted wake-up of hard disks or network drives. Changing this setting requires a GUI restart!"
+msgstr "Seçili klasörlerde taramayı bastırır."
 
 msgid ""
 "Do you really want to delete the cut file?\n"
@@ -574,12 +792,21 @@ msgstr "Film Bilgisini indir"
 msgid "Download Movie Information"
 msgstr "Film Bilgilerini indir"
 
+msgid "Download a cut list for the recording from Cutlist.at."
+msgstr "Cutlist.at üzerinden kesim listesi indirilmesini sağlar."
+
 msgid "Download cutlist from Cutlist.at"
 msgstr "Cutlist.at üzerinden kesim listesini indir"
 
 #, python-format
 msgid "Download: %s"
 msgstr "İndiriliyor: %s"
+
+msgid "Dutch"
+msgstr ""
+
+msgid "Dzongkha"
+msgstr ""
 
 msgid "E2 Bookmark"
 msgstr "E2 Yer İmi"
@@ -633,6 +860,11 @@ msgstr "EMC Çöp Kutusu temizliği başarısız oldu!"
 msgid "EMC always reload after open"
 msgstr "EMC açıldıktan sonra her zaman yeniden yükle"
 
+msgid ""
+"EMC always starts in the 'Movie home' directory.\n"
+"Otherwise EMC opens the last used directory."
+msgstr "EMC açıldığında film ana klasörüne gitmesini sağlar."
+
 msgid "EMC output directory"
 msgstr "EMC çıktı dizini"
 
@@ -679,14 +911,28 @@ msgstr "Oynatma için otomatik altyazıyı etkinleştir"
 msgid "Enable remote recordings"
 msgstr "Uzak kayıtları etkinleştir"
 
+msgid ""
+"Enable the debug output of EMC. The log file is saved in the 'EMC output directory'.\n"
+"ONLY ENABLE THIS FOR TROUBLESHOOTING!"
+msgstr "EMC hata ayıklama çıktısını etkinleştirir."
+
+msgid "End of the time window for the automatic restart."
+msgstr "Otomatik başlatma zaman aralığının bitişini belirler."
+
 msgid "English"
 msgstr "İngilizce"
 
-msgid "Enter Name for Playlist"
-msgstr "Oynatma listesi için ad girin"
-
 msgid "Enter name for new directory:"
 msgstr "Yeni dizin için ad girin:"
+
+msgid "Esperanto"
+msgstr ""
+
+msgid "Estonian"
+msgstr ""
+
+msgid "Ewe"
+msgstr ""
 
 msgid "Exist"
 msgstr "Mevcut"
@@ -698,11 +944,24 @@ msgstr "Mevcut: %s"
 msgid "F1-button"
 msgstr "F1 tuşu"
 
+msgid "Faroese"
+msgstr ""
+
+msgid "Fijian"
+msgstr ""
+
+#, python-format
+msgid "File %s already exists!"
+msgstr ""
+
 msgid "File added to current Playlist."
 msgstr "Dosya geçerli oynatma listesine eklendi."
 
 msgid "File exists in current Playlist."
 msgstr "Dosya geçerli oynatma listesinde zaten mevcut."
+
+msgid "File name of the debug log file."
+msgstr "Hata ayıklama çıktısının yazılacağı dosya adını belirler."
 
 msgid "File not available."
 msgstr "Dosya mevcut değil."
@@ -735,8 +994,20 @@ msgstr ""
 "Geçerli oynatma listesinde zaten bulunan dosyalar:\n"
 "%s"
 
+msgid "Finished timers are removed from the timer list automatically."
+msgstr "Zamanlayıcı listesini otomatik olarak temizler."
+
 msgid "Finished watching percent"
 msgstr "Tamamlandı sayılacak izleme yüzdesi"
+
+msgid "Finnish"
+msgstr ""
+
+msgid "First audio language to be selected, if available."
+msgstr "Birincil ses dilini belirler."
+
+msgid "First subtitle language to be selected, if available."
+msgstr "Birincil altyazı dilini belirler."
 
 msgid "Foldername:"
 msgstr "Klasör adı:"
@@ -760,11 +1031,23 @@ msgstr "Boş: "
 msgid "French"
 msgstr "Fransızca"
 
+msgid "Fulah"
+msgstr ""
+
 msgid "GENERAL"
 msgstr "GENEL"
 
+msgid "Galician"
+msgstr ""
+
+msgid "Ganda"
+msgstr ""
+
 msgid "Genre:"
 msgstr "Tür:"
+
+msgid "Georgian"
+msgstr ""
 
 msgid "German"
 msgstr "Almanca"
@@ -776,422 +1059,32 @@ msgstr "Verilen %s yolu mevcut değil. Lütfen değiştirin."
 msgid "Go to trashcan"
 msgstr "Çöp kutusuna git"
 
+msgid "Greek, Modern (1453-)"
+msgstr ""
+
 msgid "Green"
 msgstr "Yeşil"
 
 msgid "Grey"
 msgstr "Gri"
 
-msgid "HELP_About"
-msgstr "EMC hakkında bilgileri gösterir."
+msgid "Guarani"
+msgstr ""
 
-msgid "HELP_After file OPs only re-scan affected dirs"
-msgstr "Dosya işlemlerinden sonra yalnızca etkilenen klasörleri yeniden tarar."
+msgid "Gujarati"
+msgstr ""
 
-msgid "HELP_Age of finished movies in movie folder (days)"
-msgstr "Tamamlanmış filmlerin kaç gün sonra eski sayılacağını belirler."
+msgid "Haitian Creole"
+msgstr ""
 
-msgid "HELP_Always save last played progress as marker"
-msgstr "Son izleme konumunu her zaman işaret olarak kaydeder."
+msgid "Hausa"
+msgstr ""
 
-msgid "HELP_Automatic timers list cleaning"
-msgstr "Zamanlayıcı listesini otomatik olarak temizler."
+msgid "Hebrew"
+msgstr ""
 
-msgid "HELP_Blue button function"
-msgstr "Mavi tuşa basıldığında yapılacak işlevi belirler."
-
-msgid "HELP_Bouquet buttons behaviour"
-msgstr "Buket tuşlarının EMC içinde nasıl davranacağını ayarlar."
-
-msgid "HELP_Check for dead links"
-msgstr "Bozuk veya hedefi bulunmayan bağlantıları kontrol eder."
-
-msgid "HELP_Configure in etc/enigma2/emc-topdir.cfg"
-msgstr "Bu seçenek /etc/enigma2/emc-topdir.cfg dosyasında yapılandırılır."
-
-msgid "HELP_Cover background"
-msgstr "Kapak görselinin arka plan görünümünü ayarlar."
-
-msgid "HELP_Cover delay in ms"
-msgstr "Kapak gösterilmeden önceki gecikmeyi milisaniye olarak belirler."
-
-msgid "HELP_Cursor predictive move after selection"
-msgstr "Seçimden sonra imlecin otomatik hareket davranışını ayarlar."
-
-msgid "HELP_Daily auto-start"
-msgstr "EMC'nin günlük otomatik başlatılmasını etkinleştirir."
-
-msgid "HELP_Daily cleanup time"
-msgstr "Günlük temizleme işleminin saatini belirler."
-
-msgid "HELP_Date format"
-msgstr "Tarihlerin hangi biçimde gösterileceğini ayarlar."
-
-msgid "HELP_Debug output file name"
-msgstr "Hata ayıklama çıktısının yazılacağı dosya adını belirler."
-
-msgid "HELP_Default color highlighted"
-msgstr "Vurgulanan film için varsayılan rengi belirler."
-
-msgid "HELP_Default color partially watched"
-msgstr "Kısmen izlenmiş filmler için varsayılan rengi belirler."
-
-msgid "HELP_Default color recording"
-msgstr "Kaydedilmekte olan filmler için varsayılan rengi belirler."
-
-msgid "HELP_Default color unwatched"
-msgstr "İzlenmemiş filmler için varsayılan rengi belirler."
-
-msgid "HELP_Default color watched"
-msgstr "İzlenmiş filmler için varsayılan rengi belirler."
-
-msgid "HELP_Delete validation"
-msgstr "Silme işlemlerinde onay sorulup sorulmayacağını belirler."
-
-msgid "HELP_Description field update delay"
-msgstr "Açıklama alanının güncellenme gecikmesini ayarlar."
-
-msgid "HELP_Disable EMC"
-msgstr "EMC eklentisini devre dışı bırakır."
-
-msgid "HELP_Display directory reading text"
-msgstr "Klasör okunurken bilgilendirme metni gösterir."
-
-msgid "HELP_Don't auto scan size of dirs from emc-noscan.cfg"
-msgstr "emc-noscan.cfg içindeki klasörlerin boyutunu otomatik taramaz."
-
-msgid "HELP_Download cutlist from Cutlist.at"
-msgstr "Cutlist.at üzerinden kesim listesi indirilmesini sağlar."
-
-msgid "HELP_Dynamic trashcan"
-msgstr "Çöp kutusunun dinamik kullanım davranışını ayarlar."
-
-msgid "HELP_EMC always reload after open"
-msgstr "EMC açıldığında listenin her zaman yeniden yüklenmesini sağlar."
-
-msgid "HELP_EMC output directory"
-msgstr "EMC'nin çıktı dizinini belirler."
-
-msgid "HELP_EMC path access limit"
-msgstr "EMC içinde erişilebilecek yol sınırını belirler."
-
-msgid "HELP_EMC re-open list after Movie end"
-msgstr "Film bittiğinde listenin yeniden açılmasını sağlar."
-
-msgid "HELP_EMC re-open list after STOP-press"
-msgstr "DUR tuşundan sonra listenin yeniden açılmasını sağlar."
-
-msgid "HELP_Enable EMC debug output"
-msgstr "EMC hata ayıklama çıktısını etkinleştirir."
-
-msgid "HELP_Enable daily trashcan cleanup"
-msgstr "Çöp kutusunun her gün otomatik temizlenmesini etkinleştirir."
-
-msgid "HELP_Enable playback AC3-track first"
-msgstr "Oynatmada AC3 ses parçasını öncelikli seçer."
-
-msgid "HELP_Enable playback auto-language selection"
-msgstr "Oynatmada dilin otomatik seçilmesini sağlar."
-
-msgid "HELP_Enable playback auto-subtitling"
-msgstr "Oynatmada altyazının otomatik açılmasını sağlar."
-
-msgid "HELP_Enable remote recordings"
-msgstr "Uzak kayıtların görüntülenmesini ve kullanılmasını etkinleştirir."
-
-msgid "HELP_Fallback Cover"
-msgstr "Kapak bulunamazsa yedek kapak gösterir."
-
-msgid "HELP_Finished watching percent"
-msgstr "Bir filmin izlenmiş sayılması için gereken yüzdeyi belirler."
-
-msgid "HELP_Force standby after auto-start"
-msgstr "Otomatik başlatma sonrası bekleme modunu zorlar."
-
-msgid "HELP_Hide movies being deleted"
-msgstr "Silinmekte olan filmleri listede gizler."
-
-msgid "HELP_Hide movies being moved"
-msgstr "Taşınmakta olan filmleri listede gizler."
-
-msgid "HELP_Horizontal alignment for count / size"
-msgstr "Adet ve boyut bilgisinin yatay hizasını belirler."
-
-msgid "HELP_Horizontal alignment for date"
-msgstr "Tarih bilgisinin yatay hizasını belirler."
-
-msgid "HELP_How many days files may remain in trashcan"
-msgstr "Dosyaların çöp kutusunda kaç gün kalacağını belirler."
-
-msgid "HELP_Icon shown for initially unknown count / size"
-msgstr "Başlangıçta bilinmeyen adet ve boyut için gösterilecek simgeyi belirler."
-
-msgid "HELP_Jump to first mark when playing movie"
-msgstr "Film oynatılırken ilk işarete atlanmasını sağlar."
-
-msgid "HELP_Key period value (50-900)"
-msgstr "Tuş tekrar periyot değerini ayarlar."
-
-msgid "HELP_Key repeat value (250-900)"
-msgstr "Tuş tekrar hızını ayarlar."
-
-msgid "HELP_Latest Recordings directory limit"
-msgstr "Son kayıtlar klasörü için gösterim sınırını belirler."
-
-msgid "HELP_Latest Recordings directory use emc-noscan.cfg"
-msgstr "Son kayıtlar klasöründe emc-noscan.cfg kullanımını ayarlar."
-
-msgid "HELP_Leave Movie with Exit"
-msgstr "EXIT tuşunun filmi kapatma davranışını belirler."
-
-msgid "HELP_Limit file operations in dirs from emc-noscan.cfg"
-msgstr "emc-noscan.cfg içindeki klasörlerde dosya işlemlerini sınırlar."
-
-msgid "HELP_List entries to skip"
-msgstr "Listede atlanacak girdileri belirler."
-
-msgid "HELP_Listbox is skin able"
-msgstr "Liste kutusunun skin ile özelleştirilmesini sağlar."
-
-msgid "HELP_Long Blue button function"
-msgstr "Mavi tuşa uzun basıldığında yapılacak işlevi belirler."
-
-msgid "HELP_Long Red button function"
-msgstr "Kırmızı tuşa uzun basıldığında yapılacak işlevi belirler."
-
-msgid "HELP_Long Yellow button function"
-msgstr "Sarı tuşa uzun basıldığında yapılacak işlevi belirler."
-
-msgid "HELP_LongInfo Button"
-msgstr "INFO tuşuna uzun basma işlevini belirler."
-
-msgid "HELP_Mark new recordings with a star"
-msgstr "Yeni kayıtları yıldız ile işaretler."
-
-msgid "HELP_Minimum file cache limit"
-msgstr "En düşük dosya önbellek sınırını belirler."
-
-msgid "HELP_Move finished movies in trashcan"
-msgstr "Tamamlanmış filmleri çöp kutusuna taşır."
-
-msgid "HELP_Movie home at start"
-msgstr "EMC açıldığında film ana klasörüne gitmesini sağlar."
-
-msgid "HELP_Movie home home path"
-msgstr "Film ana klasör yolunu belirler."
-
-msgid "HELP_Movie preview delay in ms"
-msgstr "Film önizleme gecikmesini milisaniye olarak ayarlar."
-
-msgid "HELP_Movie preview offset in seconds"
-msgstr "Film önizlemesinin kaçıncı saniyeden başlayacağını belirler."
-
-msgid "HELP_No resume below 10 seconds"
-msgstr "10 saniyenin altındaki izleme konumlarından devam etmeyi engeller."
-
-msgid "HELP_Own Path to movie picons"
-msgstr "Film piconları için özel klasör yolunu belirler."
-
-msgid "HELP_Path to movie picons"
-msgstr "Film piconlarının bulunduğu yolu belirler."
-
-msgid "HELP_Position movie picons"
-msgstr "Film piconlarının ekrandaki konumunu belirler."
-
-msgid "HELP_Preferred EPG language"
-msgstr "Tercih edilen EPG dilini belirler."
-
-msgid "HELP_Primary playback audio language"
-msgstr "Birincil ses dilini belirler."
-
-msgid "HELP_Primary playback subtitle language"
-msgstr "Birincil altyazı dilini belirler."
-
-msgid "HELP_Red button function"
-msgstr "Kırmızı tuşa basıldığında yapılacak işlevi belirler."
-
-msgid "HELP_Replace special chars in title"
-msgstr "Başlıktaki özel karakterlerin dönüştürülmesini sağlar."
-
-msgid "HELP_Resolve links and show real path"
-msgstr "Bağlantıları çözüp gerçek yolu gösterir."
-
-msgid "HELP_Rewind finished movies before playing"
-msgstr "Tamamlanmış filmleri oynatmadan önce başa sarar."
-
-msgid "HELP_Scan for DVD structures"
-msgstr "DVD klasör yapılarının taranmasını sağlar."
-
-msgid "HELP_Scan for bluray structures"
-msgstr "Bluray klasör yapılarının taranmasını sağlar."
-
-msgid "HELP_Scan for bluray structures in .iso"
-msgstr ".iso içindeki Bluray yapılarının taranmasını sağlar."
-
-msgid "HELP_Scan for movie structures"
-msgstr "Film klasör yapılarının taranmasını sağlar."
-
-msgid "HELP_Secondary playback audio language"
-msgstr "İkincil ses dilini belirler."
-
-msgid "HELP_Secondary playback subtitle language"
-msgstr "İkincil altyazı dilini belirler."
-
-msgid "HELP_Short watching percent"
-msgstr "Kısa izleme yüzdesi sınırını belirler."
-
-msgid "HELP_Show Bookmarks in movielist"
-msgstr "Yer imlerinin film listesinde gösterilmesini sağlar."
-
-msgid "HELP_Show Cover"
-msgstr "Kapak görsellerinin gösterilmesini sağlar."
-
-msgid "HELP_Show Cut-Nr if exist"
-msgstr "Varsa kesim numarasını gösterir."
-
-msgid "HELP_Show EMC in extensions menu"
-msgstr "EMC'nin uzantılar menüsünde görünmesini sağlar."
-
-msgid "HELP_Show EMC in main menu"
-msgstr "EMC'nin ana menüde görünmesini sağlar."
-
-msgid "HELP_Show Latest Recordings directory"
-msgstr "Son kayıtlar klasörünü gösterir."
-
-msgid "HELP_Show Movie Format"
-msgstr "Film biçimini gösterir."
-
-msgid "HELP_Show Path if no extended description available"
-msgstr "Geniş açıklama yoksa yolu gösterir."
-
-msgid "HELP_Show VLC directory"
-msgstr "VLC klasörünün gösterilmesini sağlar."
-
-msgid "HELP_Show audio metadata"
-msgstr "Ses üst verisinin gösterilmesini sağlar."
-
-msgid "HELP_Show directories"
-msgstr "Klasörlerin gösterilmesini sağlar."
-
-msgid "HELP_Show directories information"
-msgstr "Klasör bilgilerinin gösterilmesini sağlar."
-
-msgid "HELP_Show directories within movielist"
-msgstr "Film listesi içinde klasörlerin gösterilmesini sağlar."
-
-msgid "HELP_Show directory size in skin"
-msgstr "Skin içinde klasör boyutunu gösterir."
-
-msgid "HELP_Show experimental options"
-msgstr "Deneysel seçenekleri görünür yapar."
-
-msgid "HELP_Show link arrow"
-msgstr "Bağlantı okunun gösterilmesini sağlar."
-
-msgid "HELP_Show message if file added to playlist"
-msgstr "Dosya oynatma listesine eklenince mesaj gösterir."
-
-msgid "HELP_Show movie icons"
-msgstr "Film simgelerinin gösterilmesini sağlar."
-
-msgid "HELP_Show movie picons"
-msgstr "Film piconlarının gösterilmesini sağlar."
-
-msgid "HELP_Show movie preview"
-msgstr "Film önizlemesini gösterir."
-
-msgid "HELP_Show movie progress"
-msgstr "Film izleme ilerlemesini gösterir."
-
-msgid "HELP_Show plugin config in extensions menu"
-msgstr "Eklenti ayarlarını uzantılar menüsünde gösterir."
-
-msgid "HELP_Show real length of running records"
-msgstr "Devam eden kayıtların gerçek süresini gösterir."
-
-msgid "HELP_Show symlinks"
-msgstr "Sembolik bağlantıların gösterilmesini sağlar."
-
-msgid "HELP_Show trashcan directory"
-msgstr "Çöp kutusu klasörünü gösterir."
-
-msgid "HELP_Sort mode at startup"
-msgstr "Başlangıçtaki sıralama modunu belirler."
-
-msgid "HELP_Start EMC with"
-msgstr "EMC'nin hangi görünümle başlayacağını belirler."
-
-msgid "HELP_Style for original EMC-skin (needs reopen)"
-msgstr "Orijinal EMC skin stilini ayarlar; yeniden açma gerekir."
-
-msgid "HELP_Tertiary playback audio language"
-msgstr "Üçüncül ses dilini belirler."
-
-msgid "HELP_Tertiary playback subtitle language"
-msgstr "Üçüncül altyazı dilini belirler."
-
-msgid "HELP_Text shown for initially unknown count and size"
-msgstr "Başlangıçta bilinmeyen adet ve boyut için gösterilecek metni belirler."
-
-msgid "HELP_Text shown for initially unknown directory size"
-msgstr "Başlangıçta bilinmeyen klasör boyutu için gösterilecek metni belirler."
-
-msgid "HELP_Text shown for initially unknown file count"
-msgstr "Başlangıçta bilinmeyen dosya sayısı için gösterilecek metni belirler."
-
-msgid "HELP_Trashcan enable"
-msgstr "Çöp kutusu özelliğini etkinleştirir."
-
-msgid "HELP_Trashcan path"
-msgstr "Çöp kutusunun yolunu belirler."
-
-msgid "HELP_Try to load extra title and more from .meta files"
-msgstr ".meta dosyalarından ek başlık ve diğer bilgileri yüklemeyi dener."
-
-msgid "HELP_Try to load titles from .eit files"
-msgstr ".eit dosyalarından başlıkları yüklemeyi dener."
-
-msgid "HELP_Try to load titles from .meta files"
-msgstr ".meta dosyalarından başlıkları yüklemeyi dener."
-
-msgid "HELP_Use cache for files and directories"
-msgstr "Dosya ve klasörler için önbellek kullanımını etkinleştirir."
-
-msgid "HELP_Use original EMC-skin (needs reopen)"
-msgstr "Orijinal EMC skinini kullanır; yeniden açma gerekir."
-
-msgid "HELP_Wake device when entering dir from emc-noscan.cfg"
-msgstr "emc-noscan.cfg içindeki klasöre girildiğinde cihazı uyandırır."
-
-msgid "HELP_Yellow button function"
-msgstr "Sarı tuşa basıldığında yapılacak işlevi belirler."
-
-msgid "HELP_Zap to channel after record EOF"
-msgstr "Kayıt bitince ilgili kanala geçer."
-
-msgid "HELP_auto-start window begin"
-msgstr "Otomatik başlatma zaman aralığının başlangıcını belirler."
-
-msgid "HELP_auto-start window end"
-msgstr "Otomatik başlatma zaman aralığının bitişini belirler."
-
-msgid "HELP_cfghide_enable"
-msgstr "Yapılandırılmış gizleme seçeneğini etkinleştirir."
-
-msgid "HELP_cfgscan_suppress"
-msgstr "Seçili klasörlerde taramayı bastırır."
-
-msgid "HELP_hide_MiniTV"
-msgstr "MiniTV'nin gizlenme davranışını ayarlar."
-
-msgid "HELP_hide_MiniTV cover"
-msgstr "Kapak gösterildiğinde MiniTV'nin gizlenmesini ayarlar."
-
-msgid "HELP_hide_MiniTV_method"
-msgstr "MiniTV gizleme yöntemini belirler."
-
-msgid "HELP_scan_linked"
-msgstr "Bağlı klasörlerin taranmasını ayarlar."
+msgid "Herero"
+msgstr ""
 
 msgid "Hide Cover"
 msgstr "Kapağı gizle"
@@ -1210,6 +1103,20 @@ msgstr "Silinen filmleri gizle"
 
 msgid "Hide movies being moved"
 msgstr "Taşınan filmleri gizle"
+
+msgid "Hide the MiniTV in the background while a cover is shown."
+msgstr "Kapak gösterildiğinde MiniTV'nin gizlenmesini ayarlar."
+
+msgid ""
+"Hide the files and directories listed in '/etc/enigma2/emc-hide.cfg'.\n"
+"Changing this setting requires a GUI restart!"
+msgstr "Yapılandırılmış gizleme seçeneğini etkinleştirir."
+
+msgid "Hindi"
+msgstr ""
+
+msgid "Hiri Motu"
+msgstr ""
 
 msgid "HomeEnd"
 msgstr "Başa/Sona"
@@ -1237,6 +1144,9 @@ msgstr ""
 "Dosyalar nasıl taşınır:\n"
 "VIDEO tuşuyla bazı filmleri seçin, imleci hedef dizinin üzerine getirin ve sarı tuşa basın."
 
+msgid "Hungarian"
+msgstr ""
+
 msgid "IMDBSearch / EMC-TMDBInfo / TMDBInfo / TMBDInfo / CSFDInfo"
 msgstr "IMDBSearch / EMC-TMDBInfo / TMDBInfo / TMBDInfo / CSFDInfo"
 
@@ -1246,14 +1156,68 @@ msgstr "IMDb"
 msgid "IMDb Search"
 msgstr "IMDb Arama"
 
+msgid "Icelandic"
+msgstr ""
+
 msgid "Icon shown for initially unknown count / size"
 msgstr "Başlangıçta bilinmeyen adet / boyut için gösterilen simge"
+
+msgid "Ido"
+msgstr ""
+
+msgid "If movies are played with a distorted aspect ratio, it can help not to stop live TV but to reduce the MiniTV to a single pixel."
+msgstr "MiniTV gizleme yöntemini belirler."
+
+msgid "If the end of a running recording is reached during playback, e.g. by fast forward or by skipping, EMC is closed and the live channel of the recording is shown."
+msgstr "Kayıt bitince ilgili kanala geçer."
+
+msgid ""
+"If the receiver restarts during a recording, the recording is continued in a new file with a number at the end of the file name.\n"
+"With this option the number is appended to the title."
+msgstr "Varsa kesim numarasını gösterir."
+
+msgid "Igbo"
+msgstr ""
+
+msgid ""
+"Ignore a resume position within the first 10 seconds.\n"
+"If playback is stopped during the first 10 seconds, no resume is offered the next time."
+msgstr "10 saniyenin altındaki izleme konumlarından devam etmeyi engeller."
+
+msgid "Indonesian"
+msgstr ""
 
 msgid "Information"
 msgstr "Bilgiler"
 
+msgid "Interlingua (International Auxiliary Language Association)"
+msgstr ""
+
+msgid "Interlingue"
+msgstr ""
+
+msgid "Inuktitut"
+msgstr ""
+
+msgid "Inupiaq"
+msgstr ""
+
+msgid "Irish"
+msgstr ""
+
 msgid "Italian"
 msgstr "İtalyanca"
+
+msgid "Japanese"
+msgstr ""
+
+msgid "Javanese"
+msgstr ""
+
+msgid ""
+"Jump automatically to the first marker if it is located at the beginning of the recording.\n"
+"(This can help to skip the lead time automatically.)"
+msgstr "Film oynatılırken ilk işarete atlanmasını sağlar."
 
 msgid "Jump to first mark when playing movie"
 msgstr "Filmi oynatırken ilk işarete atla"
@@ -1261,17 +1225,67 @@ msgstr "Filmi oynatırken ilk işarete atla"
 msgid "KEYMAPPING"
 msgstr "TUŞ EŞLEME"
 
+msgid "Kalaallisut"
+msgstr ""
+
+msgid "Kannada"
+msgstr ""
+
+msgid "Kanuri"
+msgstr ""
+
+msgid "Kashmiri"
+msgstr ""
+
+msgid "Kazakh"
+msgstr ""
+
+msgid ""
+"Keep the content of directories that were already read in memory.\n"
+"The movie list opens faster and sleeping disks are not woken up."
+msgstr "Dosya ve klasörler için önbellek kullanımını etkinleştirir."
+
 msgid "Key period value (50-900)"
 msgstr "Tuş periyot değeri (50-900)"
 
 msgid "Key repeat value (250-900)"
 msgstr "Tuş tekrar değeri (250-900)"
 
+msgid "Khmer"
+msgstr ""
+
+msgid "Kikuyu"
+msgstr ""
+
+msgid "Kinyarwanda"
+msgstr ""
+
+msgid "Kirghiz"
+msgstr ""
+
+msgid "Komi"
+msgstr ""
+
+msgid "Kongo"
+msgstr ""
+
+msgid "Korean"
+msgstr ""
+
+msgid "Kuanyama"
+msgstr ""
+
+msgid "Kurdish"
+msgstr ""
+
 msgid "LANGUAGE"
 msgstr "DİL"
 
 msgid "Language:"
 msgstr "Dil:"
+
+msgid "Lao"
+msgstr ""
 
 msgid "Last played movie/playlist not available..."
 msgstr "Son oynatılan film/oynatma listesi mevcut değil..."
@@ -1288,8 +1302,17 @@ msgstr "Son Kayıtlar dizin sınırı"
 msgid "Latest Recordings directory use emc-noscan.cfg"
 msgstr "Son Kayıtlar dizini emc-noscan.cfg kullansın"
 
+msgid "Latin"
+msgstr ""
+
+msgid "Latvian"
+msgstr ""
+
 msgid "Leave Movie with Exit"
 msgstr "Çıkış ile filmden çık"
+
+msgid "Leave out the directories listed in '/etc/enigma2/emc-noscan.cfg' when the 'Latest Recordings' directory is created."
+msgstr "Son kayıtlar klasöründe emc-noscan.cfg kullanımını ayarlar."
 
 msgid "Light green"
 msgstr "Açık yeşil"
@@ -1303,17 +1326,36 @@ msgstr "Açık turuncu"
 msgid "Light red"
 msgstr "Açık kırmızı"
 
+msgid "Limburgish"
+msgstr ""
+
 msgid "Limit file operations in dirs from emc-noscan.cfg"
 msgstr "emc-noscan.cfg içindeki dizinlerde dosya işlemlerini sınırla"
 
+msgid ""
+"Limits how far you can navigate up from 'Movie home' in the directory tree.\n"
+"With 'Directory up' in the EMC menu it is still possible to go beyond this limit."
+msgstr "EMC içinde erişilebilecek yol sınırını belirler."
+
+msgid "Lingala"
+msgstr ""
+
 msgid "Link"
 msgstr "Bağlantı"
+
+msgid ""
+"Links are resolved and the real path is shown as extended description.\n"
+"Disable this option if you have problems with the spinner or with a NAS being woken up."
+msgstr "Bağlantıları çözüp gerçek yolu gösterir."
 
 msgid "List entries to skip"
 msgstr "Atlanacak liste girdileri"
 
 msgid "Listbox is skin able"
 msgstr "Liste kutusu skin ile özelleştirilebilir"
+
+msgid "Lithuanian"
+msgstr ""
 
 msgid "Load Genre:"
 msgstr "Türü yükle:"
@@ -1329,6 +1371,9 @@ msgstr "Süreyi yükle:"
 
 msgid "Load Vote:"
 msgstr "Oyu yükle:"
+
+msgid "Load additional information for the title, e.g. the episode title, from the .meta file."
+msgstr ".meta dosyalarından ek başlık ve diğer bilgileri yüklemeyi dener."
 
 msgid "Load default settings will overwrite all settings, really load them?"
 msgstr "Varsayılan ayarları yüklemek tüm ayarların üzerine yazacak, gerçekten yüklensin mi?"
@@ -1351,17 +1396,65 @@ msgstr "Sarı tuş uzun basma işlevi"
 msgid "LongInfo Button"
 msgstr "Uzun Bilgi tuşu"
 
+msgid "Luba-Katanga"
+msgstr ""
+
+msgid "Luxembourgish"
+msgstr ""
+
 msgid "MM/DD HH:MM"
 msgstr "MM/DD SS:DD"
 
+msgid "MOVIE HOME"
+msgstr ""
+
+msgid "MOVIE LIST"
+msgstr ""
+
+msgid "Macedonian"
+msgstr ""
+
+msgid "Malagasy"
+msgstr ""
+
+msgid "Malay"
+msgstr ""
+
+msgid "Malayalam"
+msgstr ""
+
+msgid "Maltese"
+msgstr ""
+
 msgid "Manage Cover"
 msgstr "Kapağı yönet"
+
+msgid "Manx"
+msgstr ""
+
+msgid "Maori"
+msgstr ""
+
+msgid "Marathi"
+msgstr ""
 
 msgid "Mark all movies"
 msgstr "Tüm filmleri işaretle"
 
 msgid "Mark new recordings with a star"
 msgstr "Yeni kayıtları yıldızla işaretle"
+
+msgid "Mark recordings that are less than one day old and have not been watched yet with a star."
+msgstr "Yeni kayıtları yıldız ile işaretler."
+
+msgid "Marshallese"
+msgstr ""
+
+msgid "Maximum age of the recordings shown in the 'Latest Recordings' directory."
+msgstr "Son kayıtlar klasörü için gösterim sınırını belirler."
+
+msgid "Menu"
+msgstr ""
 
 msgid "Method of hiding MiniTV"
 msgstr "MiniTV gizleme yöntemi"
@@ -1371,6 +1464,12 @@ msgstr "En düşük dosya önbellek sınırı (0=her şeyi önbelleğe al)"
 
 msgid "Minutes"
 msgstr "Dakika"
+
+msgid "Miscellaneous languages"
+msgstr ""
+
+msgid "Mongolian"
+msgstr ""
 
 msgid "Month"
 msgstr "Ay"
@@ -1389,6 +1488,9 @@ msgstr "Dosyayı taşı"
 
 msgid "Move Files"
 msgstr "Dosyaları taşı"
+
+msgid "Move all watched recordings in 'Movie home' and its subdirectories to the trashcan when they have reached the age specified below."
+msgstr "Tamamlanmış filmleri çöp kutusuna taşır."
 
 msgid "Move cursor down"
 msgstr "İmleci aşağı taşı"
@@ -1484,11 +1586,27 @@ msgstr "Filmler"
 msgid "Movietitle:"
 msgstr "Film adı:"
 
+msgid "Multiple languages"
+msgstr ""
+
 msgid "N/A"
 msgstr "Yok"
 
-msgid "Next auto-start in "
-msgstr "Bir sonraki otomatik başlatma: "
+msgid "Nauru"
+msgstr ""
+
+msgid "Navajo"
+msgstr ""
+
+msgid "Ndonga"
+msgstr ""
+
+msgid "Nepali"
+msgstr ""
+
+#, python-format
+msgid "Next auto-start in %(hours)d h %(minutes)d min"
+msgstr "Bir sonraki otomatik başlatma: %(hours)d h %(minutes)d min"
 
 msgid "No"
 msgstr "Hayır"
@@ -1496,9 +1614,6 @@ msgstr "Hayır"
 #, python-format
 msgid "No Cover: %s"
 msgstr "Kapak yok: %s"
-
-msgid "No DVD-Player found!"
-msgstr "DVD oynatıcı bulunamadı!"
 
 msgid "No Movies found!"
 msgstr "Film bulunamadı!"
@@ -1508,6 +1623,9 @@ msgstr "Hiç işlev ayarlanmadı..."
 
 msgid "No limit"
 msgstr "Sınırsız"
+
+msgid "No linguistic content"
+msgstr ""
 
 msgid "No override"
 msgstr "Geçersiz kılma yok"
@@ -1521,20 +1639,55 @@ msgstr "Sahipsiz dosya bulunamadı."
 msgid "No script operation for VLC streams."
 msgstr "VLC akışları için betik işlemi yok."
 
+msgid "North Ndebele"
+msgstr ""
+
+msgid "Northern Sami"
+msgstr ""
+
+msgid "Norwegian"
+msgstr ""
+
+msgid "Norwegian Bokmål"
+msgstr ""
+
+msgid "Norwegian Nynorsk"
+msgstr ""
+
 msgid "Not all timers have been stopped. Modify them with the timer editor."
 msgstr "Tüm zamanlayıcılar durdurulmadı. Zamanlayıcı düzenleyici ile değiştirin."
 
 msgid "Nothing was found !"
 msgstr "Hiçbir şey bulunamadı !"
 
-msgid "OSError - please reload list (EMC menu)"
-msgstr "OSError - lütfen listeyi yeniden yükleyin (EMC menüsü)"
+msgid "Number of days files remain in the trashcan before they are deleted permanently."
+msgstr "Dosyaların çöp kutusunda kaç gün kalacağını belirler."
+
+msgid "Number of days watched recordings remain in 'Movie home' before they are moved to the trashcan."
+msgstr "Tamamlanmış filmlerin kaç gün sonra eski sayılacağını belirler."
+
+msgid ""
+"Number of list entries the bouquet buttons jump over at once.\n"
+"Only used when 'Bouquet buttons behaviour' is set to 'Skip'."
+msgstr "Listede atlanacak girdileri belirler."
 
 msgid "OTHER"
 msgstr "DİĞER"
 
+msgid "Occitan (post 1500); Provençal"
+msgstr ""
+
 msgid "Off"
 msgstr "Kapalı"
+
+msgid "Ojibwa"
+msgstr ""
+
+msgid "Once a day EMC deletes the files that have been in the trashcan longer than specified below."
+msgstr "Çöp kutusunun her gün otomatik temizlenmesini etkinleştirir."
+
+msgid "Only directories with more entries than specified here are kept in the cache."
+msgstr "En düşük dosya önbellek sınırını belirler."
 
 msgid "Open"
 msgstr "Aç"
@@ -1554,11 +1707,32 @@ msgstr "Zamanlayıcı listesini aç"
 msgid "Open menu"
 msgstr "Menüyü aç"
 
+msgid "Opens the About dialog box."
+msgstr "EMC hakkında bilgileri gösterir."
+
 msgid "Orange"
 msgstr "Turuncu"
 
+msgid "Oriya"
+msgstr ""
+
+msgid "Oromo"
+msgstr ""
+
+msgid "Ossetian; Ossetic"
+msgstr ""
+
 msgid "Own Path to movie picons"
 msgstr "Film piconları için özel yol"
+
+msgid "PLAYBACK"
+msgstr ""
+
+msgid "Pali"
+msgstr ""
+
+msgid "Panjabi"
+msgstr ""
 
 msgid "Path to movie picons"
 msgstr "Film piconları yolu"
@@ -1566,11 +1740,24 @@ msgstr "Film piconları yolu"
 msgid "Percent (%)"
 msgstr "Yüzde (%)"
 
+msgid ""
+"Percentage from which a movie counts as partially watched.\n"
+"The color of the progress display changes then."
+msgstr "Kısa izleme yüzdesi sınırını belirler."
+
+msgid ""
+"Percentage from which a movie counts as watched.\n"
+"The color of the progress display changes then."
+msgstr "Bir filmin izlenmiş sayılması için gereken yüzdeyi belirler."
+
 msgid "Performance"
 msgstr "Performans"
 
 msgid "Permanently delete all files in trashcan?"
 msgstr "Çöp kutusundaki tüm dosyalar kalıcı olarak silinsin mi?"
+
+msgid "Persian"
+msgstr ""
 
 msgid "Play All"
 msgstr "Tümünü Oynat"
@@ -1593,6 +1780,12 @@ msgstr "Geçerli oynatma listesini rastgele oynat"
 msgid "Play selected movie(s)"
 msgstr "Seçili film(leri) oynat"
 
+msgid "Play the selected recording in the MiniTV after the delay set below."
+msgstr "Film önizlemesini gösterir."
+
+msgid "Playback can be stopped with the EXIT button in addition to the STOP button."
+msgstr "EXIT tuşunun filmi kapatma davranışını belirler."
+
 msgid "Playlist Options"
 msgstr "Oynatma listesi seçenekleri"
 
@@ -1611,14 +1804,20 @@ msgstr ""
 "\n"
 "Oynatma listesi başka bir adla kaydedilsin mi?"
 
+msgid "Plugin not found!"
+msgstr ""
+
+msgid "Polish"
+msgstr ""
+
 msgid "Portuguese"
 msgstr "Portekizce"
 
 msgid "Position movie picons"
 msgstr "Film picon konumu"
 
-msgid "Preferred EPG language"
-msgstr "Tercih edilen EPG dili"
+msgid "Prefer AC3 tracks when an audio track is selected automatically."
+msgstr "Oynatmada AC3 ses parçasını öncelikli seçer."
 
 msgid "Preferred cover resolution (if possible):"
 msgstr "Tercih edilen kapak çözünürlüğü (mümkünse):"
@@ -1646,6 +1845,12 @@ msgstr "İlerlemeye göre azalan sıralama (P-)"
 
 msgid "ProgressBar"
 msgstr "İlerleme çubuğu"
+
+msgid "Pushto"
+msgstr ""
+
+msgid "Quechua"
+msgstr ""
 
 msgid "REC"
 msgstr "KAYIT"
@@ -1716,6 +1921,9 @@ msgstr "Seçili film(leri) yeniden adlandır"
 msgid "Replace special chars in title"
 msgstr "Başlıktaki özel karakterleri değiştir"
 
+msgid "Replace underscores and dots in titles with spaces."
+msgstr "Başlıktaki özel karakterlerin dönüştürülmesini sağlar."
+
 msgid "Reset marker from selected movie(s)"
 msgstr "Seçili film(lerde)ki işaretleri sıfırla"
 
@@ -1732,14 +1940,38 @@ msgstr "Oynatma sürdürülüyor"
 msgid "Rewind finished movies before playing"
 msgstr "Oynatmadan önce tamamlanmış filmleri geri sar"
 
+msgid "Romanian"
+msgstr ""
+
+msgid "Romansh"
+msgstr ""
+
+msgid "Rundi"
+msgstr ""
+
 msgid "Runtime:"
 msgstr "Süre:"
+
+msgid "Russian"
+msgstr ""
 
 msgid "SINGLE COVER-SEARCH"
 msgstr "TEKLİ KAPAK ARAMA"
 
 msgid "SKIN-SETTINGS"
 msgstr "SKIN AYARLARI"
+
+msgid "Samoan"
+msgstr ""
+
+msgid "Sango"
+msgstr ""
+
+msgid "Sanskrit"
+msgstr ""
+
+msgid "Sardinian"
+msgstr ""
 
 msgid "Save"
 msgstr "Kaydet"
@@ -1752,6 +1984,11 @@ msgstr "Geçerli oynatma listesini kaydet"
 
 msgid "Save description to movie.txt file:"
 msgstr "Açıklamayı movie.txt dosyasına kaydet:"
+
+msgid ""
+"Save title, description and length of the recordings in a file on the receiver.\n"
+"This way large directories, especially on network shares, open quickly even after a restart."
+msgstr ""
 
 msgid "Scan for DVD structures"
 msgstr "DVD yapıları için tara"
@@ -1768,14 +2005,37 @@ msgstr "Film yapıları için tara"
 msgid "Scan linked folders"
 msgstr "Bağlı klasörleri tara"
 
+msgid "Scottish Gaelic"
+msgstr ""
+
 msgid "Search"
 msgstr "Arama"
+
+msgid ""
+"Search .iso files for Blu-ray structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr ".iso içindeki Bluray yapılarının taranmasını sağlar."
 
 msgid "Search Results per Search Site (without counting cover range):"
 msgstr "Arama sitesi başına sonuç sayısı (kapak aralığı hariç):"
 
 msgid "Search Results per Search Site:"
 msgstr "Arama sitesi başına sonuç sayısı:"
+
+msgid ""
+"Search directories for Blu-ray structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr "Bluray klasör yapılarının taranmasını sağlar."
+
+msgid ""
+"Search directories for DVD structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr "DVD klasör yapılarının taranmasını sağlar."
+
+msgid ""
+"Search directories for movie structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr "Film klasör yapılarının taranmasını sağlar."
 
 msgid "Search filter for matching existing terms in the title:"
 msgstr "Başlıktaki mevcut terimlerle eşleşme için arama filtresi:"
@@ -1789,6 +2049,12 @@ msgstr "%s aranıyor"
 
 msgid "Searching..."
 msgstr "Aranıyor..."
+
+msgid "Second audio language to be selected, if available."
+msgstr "İkincil ses dilini belirler."
+
+msgid "Second subtitle language to be selected, if available."
+msgstr "İkincil altyazı dilini belirler."
 
 msgid "Secondary playback audio language"
 msgstr "İkincil oynatma ses dili"
@@ -1805,11 +2071,92 @@ msgstr "İleri sar"
 msgid "Select Location"
 msgstr "Konum seç"
 
+msgid "Select in which situations the MiniTV is hidden."
+msgstr "MiniTV'nin gizlenme davranışını ayarlar."
+
+msgid "Select the audio track automatically by the languages set below."
+msgstr "Oynatmada dilin otomatik seçilmesini sağlar."
+
+msgid "Select the background of the cover."
+msgstr "Kapak görselinin arka plan görünümünü ayarlar."
+
+msgid "Select the button that opens EMC."
+msgstr "EMC'nin hangi görünümle başlayacağını belirler."
+
+msgid "Select the directory for the debug log file."
+msgstr "EMC'nin çıktı dizinini belirler."
+
+msgid "Select the format of the date shown for each recording in the movie list, or hide the date."
+msgstr "Tarihlerin hangi biçimde gösterileceğini ayarlar."
+
+msgid ""
+"Select the layout of the original EMC skin.\n"
+"EMC has to be reopened afterwards."
+msgstr "Orijinal EMC skin stilini ayarlar; yeniden açma gerekir."
+
+msgid "Select the sort order of the movie list when EMC is started."
+msgstr "Başlangıçtaki sıralama modunu belirler."
+
+msgid "Select the subtitles automatically by the languages set below."
+msgstr "Oynatmada altyazının otomatik açılmasını sağlar."
+
+msgid "Select what the bouquet buttons do in the movie list: jump to the beginning or end of the list, skip a number of entries or change the folder."
+msgstr "Buket tuşlarının EMC içinde nasıl davranacağını ayarlar."
+
+msgid "Select what the receiver does automatically once a day."
+msgstr "EMC'nin günlük otomatik başlatılmasını etkinleştirir."
+
+msgid ""
+"Select when EMC checks for dead links.\n"
+"Fewer checks help to keep external disks in standby, but files that no longer exist may still be shown."
+msgstr "Bozuk veya hedefi bulunmayan bağlantıları kontrol eder."
+
+msgid "Select where the picons are shown."
+msgstr "Film piconlarının ekrandaki konumunu belirler."
+
+msgid "Select whether number, size or description of the directories and the trashcan are aligned left, centered or right."
+msgstr "Adet ve boyut bilgisinin yatay hizasını belirler."
+
+msgid "Select whether the date is aligned left, centered or right."
+msgstr "Tarih bilgisinin yatay hizasını belirler."
+
+msgid "Select which bookmarks are shown in the movie list."
+msgstr "Yer imlerinin film listesinde gösterilmesini sağlar."
+
+msgid "Serbian"
+msgstr ""
+
 msgid "Set path to save the folder Cover:"
 msgstr "Klasör kapağını kaydetmek için yolu ayarla:"
 
 msgid "Set permanent sort"
 msgstr "Kalıcı sıralamayı ayarla"
+
+msgid ""
+"Set the path of the trashcan.\n"
+"If the trashcan is enabled, deleted files are moved to this directory."
+msgstr "Çöp kutusunun yolunu belirler."
+
+msgid "Set the path of your 'Movie home' directory."
+msgstr "Film ana klasör yolunu belirler."
+
+msgid "Set the path where the picons are stored."
+msgstr "Film piconlarının bulunduğu yolu belirler."
+
+msgid "Sets the default color for partially watched movies."
+msgstr "Kısmen izlenmiş filmler için varsayılan rengi belirler."
+
+msgid "Sets the default color for running recordings."
+msgstr "Kaydedilmekte olan filmler için varsayılan rengi belirler."
+
+msgid "Sets the default color for the highlighted movie."
+msgstr "Vurgulanan film için varsayılan rengi belirler."
+
+msgid "Sets the default color for unwatched movies."
+msgstr "İzlenmemiş filmler için varsayılan rengi belirler."
+
+msgid "Sets the default color for watched movies."
+msgstr "İzlenmiş filmler için varsayılan rengi belirler."
 
 msgid "Settings have been Saved."
 msgstr "Ayarlar kaydedildi."
@@ -1819,6 +2166,9 @@ msgstr "Ayarlar"
 
 msgid "Setup open"
 msgstr "Ayarlar açık"
+
+msgid "Shona"
+msgstr ""
 
 msgid "Short watching percent"
 msgstr "Kısa izleme yüzdesi"
@@ -1850,8 +2200,34 @@ msgstr "Genişletilmiş açıklama yoksa yolu göster"
 msgid "Show VLC directory"
 msgstr "VLC dizinini göster"
 
+msgid "Show a VLC directory if the VLC player plugin is installed."
+msgstr "VLC klasörünün gösterilmesini sağlar."
+
+msgid "Show a default cover if no cover is available."
+msgstr "Kapak bulunamazsa yedek kapak gösterir."
+
+msgid "Show a matching icon in front of each recording in the movie list."
+msgstr "Film simgelerinin gösterilmesini sağlar."
+
+msgid "Show a message whether a file could be added to the playlist or not."
+msgstr "Dosya oynatma listesine eklenince mesaj gösterir."
+
+msgid ""
+"Show a virtual directory with the latest recordings in 'Movie home'.\n"
+"It also contains the recordings from the subdirectories of 'Movie home'."
+msgstr "Son kayıtlar klasörünü gösterir."
+
+msgid "Show an arrow for symlinks."
+msgstr "Bağlantı okunun gösterilmesini sağlar."
+
+msgid "Show an icon instead of the text as long as the number of files and/or the used disk space of a directory are not known yet."
+msgstr "Başlangıçta bilinmeyen adet ve boyut için gösterilecek simgeyi belirler."
+
 msgid "Show audio metadata"
 msgstr "Ses üst verisini göster"
+
+msgid "Show covers if available."
+msgstr "Kapak görsellerinin gösterilmesini sağlar."
 
 msgid "Show current Playlist"
 msgstr "Geçerli oynatma listesini göster"
@@ -1874,8 +2250,16 @@ msgstr "Etkinlik bilgisini göster"
 msgid "Show experimental options"
 msgstr "Deneysel seçenekleri göster"
 
+msgid "Show experimental options that prevent devices (hard disks, NAS) from being woken up."
+msgstr "Deneysel seçenekleri görünür yapar."
+
 msgid "Show fallback cover"
 msgstr "Yedek kapağı göster"
+
+msgid ""
+"Show how much of a recording was watched, as a progress bar or in percent.\n"
+"With 'Movie Color' the progress is only shown by the color of the icon and the text."
+msgstr "Film izleme ilerlemesini gösterir."
 
 msgid "Show info at the bottom"
 msgstr "Bilgiyi altta göster"
@@ -1907,6 +2291,25 @@ msgstr "Film önizlemesini göster"
 msgid "Show movie progress"
 msgstr "Film ilerlemesini göster"
 
+msgid ""
+"Show or hide EMC in the extensions menu.\n"
+"The extensions menu is normally opened with the blue button."
+msgstr "EMC'nin uzantılar menüsünde görünmesini sağlar."
+
+msgid "Show or hide EMC in the main menu."
+msgstr "EMC'nin ana menüde görünmesini sağlar."
+
+msgid "Show or hide directories in the movie list."
+msgstr "Klasörlerin gösterilmesini sağlar."
+
+msgid "Show or hide symlinks in the movie list."
+msgstr "Sembolik bağlantıların gösterilmesini sağlar."
+
+msgid ""
+"Show or hide the EMC setup in the extensions menu.\n"
+"The extensions menu is normally opened with the blue button."
+msgstr "Eklenti ayarlarını uzantılar menüsünde gösterir."
+
 msgid "Show plugin config in extensions menu"
 msgstr "Eklenti yapılandırmasını uzantılar menüsünde göster"
 
@@ -1915,6 +2318,35 @@ msgstr "Devam eden kayıtların gerçek uzunluğunu göster"
 
 msgid "Show symlinks"
 msgstr "Sembolik bağlantıları göster"
+
+msgid "Show the actual length of recordings that are still running."
+msgstr "Devam eden kayıtların gerçek süresini gösterir."
+
+msgid "Show the message 'Reading directory...' while a directory is being read."
+msgstr "Klasör okunurken bilgilendirme metni gösterir."
+
+msgid "Show the metadata (tags) of audio files in the movie list."
+msgstr "Ses üst verisinin gösterilmesini sağlar."
+
+msgid "Show the number of recordings and/or the used disk space of the directories."
+msgstr "Klasör bilgilerinin gösterilmesini sağlar."
+
+msgid "Show the number of recordings and/or the used disk space of the trashcan."
+msgstr "Çöp kutusunun dinamik kullanım davranışını ayarlar."
+
+msgid "Show the path if no extended description is available."
+msgstr "Geniş açıklama yoksa yolu gösterir."
+
+msgid "Show the picon of the channel next to the movie title."
+msgstr "Film piconlarının gösterilmesini sağlar."
+
+msgid "Show the size of the selected directory in the info area of the skin."
+msgstr "Skin içinde klasör boyutunu gösterir."
+
+msgid ""
+"Show the trashcan directory in the movie list.\n"
+"(The trashcan can always be opened with the EMC menu, even if it is hidden.)"
+msgstr "Çöp kutusu klasörünü gösterir."
 
 msgid "Show trashcan directory"
 msgstr "Çöp kutusu dizinini göster"
@@ -1928,11 +2360,20 @@ msgstr "Tümünü karıştır"
 msgid "Shuffle All starting"
 msgstr "Tümünü karıştırarak başlat"
 
+msgid "Sichuan Yi"
+msgstr ""
+
+msgid "Sindhi"
+msgstr ""
+
 msgid "Single Search:"
 msgstr "Tekli Arama:"
 
 msgid "Single search"
 msgstr "Tekli arama"
+
+msgid "Sinhalese"
+msgstr ""
 
 msgid "Skip"
 msgstr "Atla"
@@ -1943,6 +2384,15 @@ msgid ""
 msgstr ""
 "Film atlanıyor, dosya mevcut değil.\n"
 "\n"
+
+msgid "Slovak"
+msgstr ""
+
+msgid "Slovenian"
+msgstr ""
+
+msgid "Somali"
+msgstr ""
 
 msgid "Some settings changes require GUI restart to take effect."
 msgstr "Bazı ayar değişikliklerinin etkili olması için GUI yeniden başlatılmalıdır."
@@ -1955,6 +2405,12 @@ msgstr "Sıralama seçenekleri"
 
 msgid "Sort Order"
 msgstr "Sıralama düzeni"
+
+msgid "Sotho, Southern"
+msgstr ""
+
+msgid "South Ndebele"
+msgstr ""
 
 msgid "Spanish"
 msgstr "İspanyolca"
@@ -1980,8 +2436,20 @@ msgstr "Oynatmayı durdur"
 msgid "Style for original EMC-skin (needs reopen)"
 msgstr "Orijinal EMC skin stili (yeniden açma gerekir)"
 
+msgid "Sundanese"
+msgstr ""
+
 msgid "Suppress scan in selected folders"
 msgstr "Seçili klasörlerde taramayı engelle"
+
+msgid "Swahili"
+msgstr ""
+
+msgid "Swati"
+msgstr ""
+
+msgid "Swedish"
+msgstr ""
 
 msgid "TMBD Info"
 msgstr "TMBD Bilgisi"
@@ -2001,11 +2469,38 @@ msgstr "TV Dizileri"
 msgid "TV-button"
 msgstr "TV tuşu"
 
+msgid "Tagalog"
+msgstr ""
+
+msgid "Tahitian"
+msgstr ""
+
+msgid "Tajik"
+msgstr ""
+
+msgid "Tamil"
+msgstr ""
+
+msgid "Tatar"
+msgstr ""
+
+msgid "Telugu"
+msgstr ""
+
 msgid "Tertiary playback audio language"
 msgstr "Üçüncül oynatma ses dili"
 
 msgid "Tertiary playback subtitle language"
 msgstr "Üçüncül oynatma altyazı dili"
+
+msgid "Text shown for a directory as long as the number of files and the used disk space are not known yet."
+msgstr "Başlangıçta bilinmeyen adet ve boyut için gösterilecek metni belirler."
+
+msgid "Text shown for a directory as long as the number of files is not known yet."
+msgstr "Başlangıçta bilinmeyen dosya sayısı için gösterilecek metni belirler."
+
+msgid "Text shown for a directory as long as the used disk space is not known yet."
+msgstr "Başlangıçta bilinmeyen klasör boyutu için gösterilecek metni belirler."
 
 msgid "Text shown for initially unknown count and size"
 msgstr "Başlangıçta bilinmeyen adet ve boyut için gösterilen metin"
@@ -2016,9 +2511,28 @@ msgstr "Başlangıçta bilinmeyen dizin boyutu için gösterilen metin"
 msgid "Text shown for initially unknown file count"
 msgstr "Başlangıçta bilinmeyen dosya sayısı için gösterilen metin"
 
+msgid "Thai"
+msgstr ""
+
+msgid ""
+"The current position is saved as a marker every time playback is stopped.\n"
+"Later you can jump to these markers with the < and > buttons, independent of the resume function."
+msgstr "Son izleme konumunu her zaman işaret olarak kaydeder."
+
+msgid "The directories listed in '/etc/enigma2/emc-topdir.cfg' are shown at the beginning of the movie list."
+msgstr "Bu seçenek /etc/enigma2/emc-topdir.cfg dosyasında yapılandırılır."
+
 #, python-format
 msgid "The directory %s is already locked. Do you want to unlock it and all its subfolders?"
 msgstr "%s dizini zaten kilitli. Kilidi ve tüm alt klasörlerinin kilidini açmak istiyor musunuz?"
+
+msgid ""
+"The directory is read again every time EMC is opened.\n"
+"(Otherwise the list from the last time is shown.)"
+msgstr "EMC açıldığında listenin her zaman yeniden yüklenmesini sağlar."
+
+msgid "The file extension (file format) is appended to the title."
+msgstr "Film biçimini gösterir."
 
 #, python-format
 msgid ""
@@ -2034,11 +2548,63 @@ msgstr ""
 "\n"
 "%s"
 
+msgid "The movie preview starts this number of seconds before the last playback position."
+msgstr "Film önizlemesinin kaçıncı saniyeden başlayacağını belirler."
+
+msgid "The receiver is put into standby after an automatic restart."
+msgstr "Otomatik başlatma sonrası bekleme modunu zorlar."
+
+msgid ""
+"The recording is hidden from the movie list while it is being deleted.\n"
+"(It is deleted in the background in any case.)"
+msgstr "Silinmekte olan filmleri listede gizler."
+
+msgid ""
+"The recording is hidden from the movie list while it is being moved.\n"
+"(It is moved in the background in any case.)"
+msgstr "Taşınmakta olan filmleri listede gizler."
+
+msgid "The size of the directories listed in '/etc/enigma2/emc-noscan.cfg' is not determined automatically."
+msgstr "emc-noscan.cfg içindeki klasörlerin boyutunu otomatik taramaz."
+
+msgid ""
+"The title is loaded from the .eit file if available, otherwise it is taken from the file name.\n"
+"(If .meta and .eit are enabled, the .meta file is read first.)"
+msgstr ".eit dosyalarından başlıkları yüklemeyi dener."
+
+msgid ""
+"The title is loaded from the .meta file if available, otherwise it is taken from the file name.\n"
+"(If .meta and .eit are enabled, the .meta file is read first.)"
+msgstr ".meta dosyalarından başlıkları yüklemeyi dener."
+
+msgid "Third audio language to be selected, if available."
+msgstr "Üçüncül ses dilini belirler."
+
+msgid "Third subtitle language to be selected, if available."
+msgstr "Üçüncül altyazı dilini belirler."
+
 msgid "This element belongs to a locked folder and cannot be deleted!"
 msgstr "Bu öğe kilitli bir klasöre ait ve silinemez!"
 
 msgid "This folder is locked or contains a locked subfolder, unlock it first!"
 msgstr "Bu klasör kilitli veya kilitli bir alt klasör içeriyor, önce kilidi açın!"
+
+msgid "Tibetan"
+msgstr ""
+
+msgid "Tigrinya"
+msgstr ""
+
+#, fuzzy
+msgid "Time between two repetitions while a button is held down."
+msgstr "Tuş tekrar periyot değerini ayarlar."
+
+msgid "Time of day when the old files in the trashcan are deleted."
+msgstr "Günlük temizleme işleminin saatini belirler."
+
+#, fuzzy
+msgid "Time until the repetition starts when a button is held down."
+msgstr "Tuş tekrar hızını ayarlar."
 
 msgid "Title"
 msgstr "Başlık"
@@ -2051,6 +2617,9 @@ msgstr "Servis seçimini aç/kapat"
 
 msgid "Toggle viewed / not viewed"
 msgstr "İzlendi / izlenmedi durumunu değiştir"
+
+msgid "Tonga (Tonga Islands)"
+msgstr ""
 
 msgid "Total"
 msgstr "Toplam"
@@ -2076,11 +2645,46 @@ msgstr ".eit dosyalarından başlıkları yüklemeyi dene"
 msgid "Try to load titles from .meta files"
 msgstr ".meta dosyalarından başlıkları yüklemeyi dene"
 
+msgid "Tsonga"
+msgstr ""
+
+msgid "Tswana"
+msgstr ""
+
+msgid "Turkish"
+msgstr ""
+
+msgid "Turkmen"
+msgstr ""
+
+msgid "Twi"
+msgstr ""
+
 msgid "UNKNOWN"
 msgstr "BİLİNMİYOR"
 
+msgid "Uighur"
+msgstr ""
+
+msgid "Ukrainian"
+msgstr ""
+
+msgid "Unable to load movie information. Please try again later."
+msgstr ""
+
+msgid "Undetermined"
+msgstr ""
+
 msgid "Up"
 msgstr "Yukarı"
+
+msgid "Urdu"
+msgstr ""
+
+msgid ""
+"Use a trashcan. Deleted files are moved to the trashcan directory first.\n"
+"Without the trashcan files are deleted immediately after a confirmation."
+msgstr "Çöp kutusu özelliğini etkinleştirir."
 
 msgid "Use cache for files and directories"
 msgstr "Dosya ve dizinler için önbellek kullan"
@@ -2088,11 +2692,30 @@ msgstr "Dosya ve dizinler için önbellek kullan"
 msgid "Use original EMC-skin (needs reopen)"
 msgstr "Orijinal EMC skinini kullan (yeniden açma gerekir)"
 
+msgid ""
+"Use the look of the movie list from the active skin if available (only <widget name=\"list\">).\n"
+"Otherwise the settings of the EMC setup are used."
+msgstr "Liste kutusunun skin ile özelleştirilmesini sağlar."
+
+msgid ""
+"Use the original EMC skin instead of the active skin.\n"
+"EMC has to be reopened afterwards."
+msgstr "Orijinal EMC skinini kullanır; yeniden açma gerekir."
+
+msgid "Use your own path for the picons."
+msgstr "Film piconları için özel klasör yolunu belirler."
+
+msgid "Uzbek"
+msgstr ""
+
 msgid "VLC"
 msgstr "VLC"
 
 msgid "VLC Server not reachable"
 msgstr "VLC sunucusuna ulaşılamıyor"
+
+msgid "VLC servers"
+msgstr ""
 
 msgid "VLC-Dir"
 msgstr "VLC-Dizin"
@@ -2100,8 +2723,17 @@ msgstr "VLC-Dizin"
 msgid "VLC-Server"
 msgstr "VLC-Sunucu"
 
+msgid "Venda"
+msgstr ""
+
 msgid "Video-button"
 msgstr "Video tuşu"
+
+msgid "Vietnamese"
+msgstr ""
+
+msgid "Volapük"
+msgstr ""
 
 msgid "Vote:"
 msgstr "Oy:"
@@ -2127,14 +2759,42 @@ msgstr "GH YYYY/MM/DD SS:DD"
 msgid "Wake device when entering dir from emc-noscan.cfg"
 msgstr "emc-noscan.cfg içindeki dizine girildiğinde cihazı uyandır"
 
+msgid "Wake up the device when a directory listed in '/etc/enigma2/emc-noscan.cfg' is entered."
+msgstr "emc-noscan.cfg içindeki klasöre girildiğinde cihazı uyandırır."
+
+msgid "Walloon"
+msgstr ""
+
 msgid "Week"
 msgstr "Hafta"
 
 msgid "Weeks"
 msgstr "Hafta"
 
+msgid "Welsh"
+msgstr ""
+
+msgid "Western Frisian"
+msgstr ""
+
+msgid ""
+"When a recording has been played to the end, the EMC movie list is shown again.\n"
+"(Otherwise you return to live TV.)"
+msgstr "Film bittiğinde listenin yeniden açılmasını sağlar."
+
+msgid ""
+"When playback is stopped, the EMC movie list is shown again.\n"
+"(Otherwise you return to live TV.)"
+msgstr "DUR tuşundan sonra listenin yeniden açılmasını sağlar."
+
 msgid "White"
 msgstr "Beyaz"
+
+msgid "Wolof"
+msgstr ""
+
+msgid "Xhosa"
+msgstr ""
 
 msgid "YYYY/MM/DD"
 msgstr "YYYY/MM/DD"
@@ -2159,6 +2819,12 @@ msgstr "Evet, mesaj ile"
 
 msgid "Yes, without Message"
 msgstr "Evet, mesaj olmadan"
+
+msgid "Yiddish"
+msgstr ""
+
+msgid "Yoruba"
+msgstr ""
 
 msgid ""
 "Your Box is about to go into DeepStandby, continue?\n"
@@ -2191,6 +2857,12 @@ msgstr ""
 msgid "Zap to channel after record EOF"
 msgstr "Kayıt EOF sonrası kanala geç"
 
+msgid "Zhuang"
+msgstr ""
+
+msgid "Zulu"
+msgstr ""
+
 msgid "after reload list"
 msgstr "liste yeniden yüklendikten sonra"
 
@@ -2214,6 +2886,11 @@ msgstr "otomatik başlatma pencere başlangıcı"
 
 msgid "auto-start window end"
 msgstr "otomatik başlatma pencere sonu"
+
+msgid ""
+"by\n"
+"Coolman, betonme, Swiss-MAD & the many other volunteers."
+msgstr ""
 
 msgid "center"
 msgstr "orta"
@@ -2291,6 +2968,9 @@ msgstr "kapalı"
 
 msgid "only initially"
 msgstr "yalnızca başlangıçta"
+
+msgid "or"
+msgstr ""
 
 msgid "overall"
 msgstr "genel"

@@ -32,6 +32,8 @@ from Components.config import config
 from Screens.MessageBox import MessageBox
 from Screens.Standby import Standby, TryQuitMainloop
 
+from . import _
+
 
 def emcDebugOut(outtxt, outfile=None, fmode="a", forced=False):
 	try:  # fails if called too early during Enigma startup
@@ -191,11 +193,8 @@ class EMCTasker:
 		else:
 			self.RestartTimerStop()
 
-		from . import _
 		if self.timerActive:
-			mints = self.minutes % 60
-			hours = self.minutes / 60
-			self.session.open(MessageBox, _("Next auto-start in ") + str(hours) + " h " + str(mints) + " min", MessageBox.TYPE_INFO, 4)
+			self.session.open(MessageBox, _("Next auto-start in %(hours)d h %(minutes)d min") % {"hours": self.minutes // 60, "minutes": self.minutes % 60}, MessageBox.TYPE_INFO, 4)
 		else:
 			self.session.open(MessageBox, _("auto-start is currently not active."), MessageBox.TYPE_INFO, 4)
 

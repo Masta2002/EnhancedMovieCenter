@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: EMC v1.2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-03-12 09:04+0100\n"
+"POT-Creation-Date: 2026-12-31 15:31+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Alec <alex1vagyok@gmail.com>\n"
 "Language-Team: alec <alex1vagyok@gmail.com>\n"
@@ -11,8 +11,8 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 2.0.7\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 2.0.7\n"
 
 msgid " Deleting remotely recorded and it will display an rec-error dialog on the other DB."
 msgstr " Távoli rögzítés törlése és egy másik hibaüzenet jelenik meg a másik DB-ben."
@@ -64,6 +64,15 @@ msgstr "(DVD audió menü megjelenítése, ha van)"
 msgid "*** Multiselection active ***"
 msgstr "*** Többszörös kiválasztás aktív ***"
 
+msgid "-- CUT --"
+msgstr ""
+
+msgid "-- REC --"
+msgstr ""
+
+msgid "-- rec --"
+msgstr ""
+
 msgid ".../foldername.jpg"
 msgstr ".../foldername.jpg"
 
@@ -72,6 +81,30 @@ msgstr ".../foldername/folder.jpg"
 
 msgid ".../foldername/foldername.jpg"
 msgstr ".../foldername/foldername.jpg"
+
+msgid "A recording that was already watched to the end is played from the beginning the next time."
+msgstr "Ha egy 'látott' állapotú felvétel újra van indítva, akkor a felvétel a kezdetétől fog újra indulni"
+
+msgid "A selection of functions can be assigned to the blue button (long press)."
+msgstr "A Kék gomb hosszan funkcióját lehet beállítani"
+
+msgid "A selection of functions can be assigned to the blue button."
+msgstr "A Kék gomb funkcióját lehet beállítani"
+
+msgid "A selection of functions can be assigned to the info button (long press)."
+msgstr "Az INFO gomb funkcióját lehet beállítani"
+
+msgid "A selection of functions can be assigned to the red button (long press)."
+msgstr "A Piros gomb hosszan funkcióját lehet beállítani"
+
+msgid "A selection of functions can be assigned to the red button."
+msgstr "A Piros gomb funkcióját lehet beállítani"
+
+msgid "A selection of functions can be assigned to the yellow button (long press)."
+msgstr "A Sárga gomb hosszan funkcióját lehet beállítani"
+
+msgid "A selection of functions can be assigned to the yellow button."
+msgstr "A Sárga gomb funkcióját lehet beállítani"
 
 msgid ""
 "ATTENTION\n"
@@ -94,6 +127,9 @@ msgstr ""
 msgid "AUTOSTART"
 msgstr ""
 
+msgid "Abkhazian"
+msgstr ""
+
 msgid "About"
 msgstr "Névjegy"
 
@@ -109,11 +145,33 @@ msgstr "Hozzáadás lejátszási listához"
 msgid "Add to current Playlist"
 msgstr "Hozzáadás az aktuális lejátszási listához"
 
+msgid "Afar"
+msgstr ""
+
+msgid "Afrikaans"
+msgstr ""
+
 msgid "After file OPs only re-scan affected dirs"
 msgstr "Az operációs rendszerfájlok az érintett könyvtárak újra olvasása után"
 
+msgid "After file operations only the directories that were affected are scanned again."
+msgstr "Az operációs rendszerfájlok az érintett könyvtárak újra olvasása után"
+
+msgid ""
+"After selecting an entry with the VIDEO/PVR button the cursor moves in the direction specified here.\n"
+"With 'up/down' the cursor follows the last direction used."
+msgstr ""
+"A [VIDEO/PVR] gombbal történt kiválasztás után a kurzor a megadott irányba mozog.\n"
+"A 'fel/le' gombbal a kurzor követi az utoljára alkalmazott irányt"
+
 msgid "Age of finished movies in movie folder (days)"
 msgstr "A megnézett felvételek kora a felvételek mappában (napok)"
+
+msgid "Akan"
+msgstr ""
+
+msgid "Albanian"
+msgstr ""
 
 msgid "Album:"
 msgstr "Album:"
@@ -154,20 +212,87 @@ msgstr "ABC + meta"
 msgid "Alpha sort meta date newest"
 msgstr "ABC + meta, Dátum legújabb"
 
+msgid ""
+"Also search linked directories (symlinks) for media structures (e.g. DVD).\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr ""
+"Tiltsa le a DVD struktúrák elemzését az Alkönyvtárakban.\n"
+"Ezzel elkerülhető a (hálózati) diszkek nemkívánatos ébresztése"
+
 msgid "Always save current Playlist"
 msgstr "Mindig mentse az aktuális lejátszási listát"
 
 msgid "Always save last played progress as marker"
 msgstr "A legutóbb lejátszott folyamat állapotát mindig mentse jelölőként"
 
+msgid "Amharic"
+msgstr ""
+
+msgid "Arabic"
+msgstr ""
+
+msgid "Aragonese"
+msgstr ""
+
+msgid "Armenian"
+msgstr ""
+
 msgid "Artist:"
 msgstr "Elõadó:"
+
+#, fuzzy
+msgid ""
+"Ask for confirmation before files are moved to the trashcan.\n"
+"Deleting files permanently always requires a confirmation."
+msgstr "Ha az 'igen' van választva, akkor a törlés elött mindig rákérdez"
+
+msgid "Assamese"
+msgstr ""
 
 msgid "Automatic timers list cleaning"
 msgstr "Automatikus időzítő lista tisztítása"
 
 msgid "Available plugins menu"
 msgstr "Rendelkezésre álló bővítmények menü"
+
+msgid "Avaric"
+msgstr ""
+
+msgid "Avestan"
+msgstr ""
+
+msgid "Avoid file operations in the directories listed in '/etc/enigma2/emc-noscan.cfg' while the device is in standby."
+msgstr "Határozza meg a fájlok műveleteit a könyvtárakban az emc-noscan.cfg fájlból"
+
+msgid "Aymara"
+msgstr ""
+
+msgid "Azerbaijani"
+msgstr ""
+
+msgid "Bambara"
+msgstr ""
+
+msgid "Bashkir"
+msgstr ""
+
+msgid "Basque"
+msgstr ""
+
+msgid "Begin of the time window for the automatic restart."
+msgstr "Mikor kezdődjön az automatikus indítási ablak"
+
+msgid "Belarusian"
+msgstr ""
+
+msgid "Bengali"
+msgstr ""
+
+msgid "Bihari"
+msgstr ""
+
+msgid "Bislama"
+msgstr ""
 
 msgid "Black"
 msgstr ""
@@ -178,11 +303,23 @@ msgstr "Kék gomb funkciója"
 msgid "Bookmark"
 msgstr "Könyvjelző"
 
+msgid "Bosnian"
+msgstr ""
+
 msgid "Both"
 msgstr "Mindkettő"
 
 msgid "Bouquet buttons behaviour"
 msgstr "Csatornacsomag gombok viselkedése"
+
+msgid "Breton"
+msgstr ""
+
+msgid "Bulgarian"
+msgstr ""
+
+msgid "Burmese"
+msgstr ""
 
 msgid "Button disabled"
 msgstr "A gomb letiltva"
@@ -196,11 +333,21 @@ msgstr "CSFD"
 msgid "CSFD Info"
 msgstr "CSFD Info"
 
-msgid "Can not save "
-msgstr "Nem lehet menteni "
+msgid "Cache recording information (useful for network shares)"
+msgstr ""
 
-msgid "Can not save Cover in "
-msgstr "A belső borító nem menthető "
+#, python-format
+msgid ""
+"Can not save %(file)s !\n"
+" Save Cover now in %(path)s ?"
+msgstr ""
+
+#, python-format
+msgid ""
+"Can not save Cover in %s !\n"
+"\n"
+" Now you can select another folder to save the Cover."
+msgstr ""
 
 msgid "Can not save current Playlist!"
 msgstr "Nem menthető az aktuális lejátszási lista!"
@@ -233,6 +380,12 @@ msgstr "Mégse"
 msgid "Cannot delete the parent directory."
 msgstr "A szülőkönyvtár nem törölhető."
 
+msgid "Catalan"
+msgstr ""
+
+msgid "Chamorro"
+msgstr ""
+
 msgid "Change File/Moviename and/or Description"
 msgstr "Fájl/Felvétel neve és/vagy Leírás módosítása"
 
@@ -251,8 +404,17 @@ msgstr "Fej."
 msgid "Chapter"
 msgstr "Fejezet"
 
+msgid "Chechen"
+msgstr ""
+
 msgid "Check for dead links"
 msgstr "Halott linkek ellenőrzése"
+
+msgid "Chichewa; Nyanja"
+msgstr ""
+
+msgid "Chinese"
+msgstr ""
 
 msgid "Choose Directory:"
 msgstr "Válasszon könyvtárat:"
@@ -271,6 +433,12 @@ msgstr "Válasszon bővítményt"
 
 msgid "Choose script"
 msgstr "Válasszon szkriptet"
+
+msgid "Church Slavic"
+msgstr ""
+
+msgid "Chuvash"
+msgstr ""
 
 msgid "Close EMC"
 msgstr "EMC bezárása"
@@ -295,6 +463,12 @@ msgstr "Fájlok másolása"
 
 msgid "Copy file(s):"
 msgstr "Fájl(ok) másolása:"
+
+msgid "Cornish"
+msgstr ""
+
+msgid "Corsican"
+msgstr ""
 
 #, python-format
 msgid ""
@@ -345,6 +519,12 @@ msgstr "Link létrehozása"
 msgid "Creating Search List.."
 msgstr "Keresési lista létrehozása..."
 
+msgid "Cree"
+msgstr ""
+
+msgid "Croatian"
+msgstr ""
+
 msgid "Current Playlist saved successfully!"
 msgstr "Az aktuális lejátszási lista sikeresen mentve!"
 
@@ -378,8 +558,14 @@ msgstr ""
 msgid "DVD / BLU-RAY / FOLDERS"
 msgstr ""
 
+msgid "DVD Menu"
+msgstr ""
+
 msgid "Daily cleanup time"
 msgstr "Napi takarítási idő"
+
+msgid "Danish"
+msgstr ""
 
 msgid "Dark green"
 msgstr ""
@@ -455,6 +641,23 @@ msgstr "Alapértelmezett rendezési mód"
 msgid "Default sort mode"
 msgstr "Alapértelmezett rendezési mód"
 
+msgid ""
+"Delay before the cover is shown.\n"
+"This way covers are not loaded while you are scrolling through the movie list."
+msgstr "A borító késleltetése mikro másodpercben"
+
+msgid ""
+"Delay before the description is shown in the movie list.\n"
+"(Speeds up scrolling with the up/down buttons, because the description is only loaded after this delay.)"
+msgstr ""
+"A felvételi listában a leírás megjelenítésének a késleltetése a léptetésekor.\n"
+"(A fel/le gomb többszörös megnyomásával javítja a navigációs sebességet, mivel a leírás csak a kiválasztott késleltetés után töltődik be.)"
+
+msgid ""
+"Delay before the movie preview starts.\n"
+"This way the preview does not start while you are scrolling through the movie list, and a cover can be shown first."
+msgstr "A felvétel előnézetének késleltetése mikro másodpercekben"
+
 msgid "Delete"
 msgstr "Törlés"
 
@@ -494,6 +697,16 @@ msgstr "A leírás mező frissítési késleltetése"
 msgid "Description:"
 msgstr "Leírás:"
 
+msgid ""
+"Detect recordings another receiver is making on a shared volume.\n"
+"These recordings are shown with their own icon."
+msgstr ""
+"Egy másik készülékről lehet felvételeket indítani.\n"
+"Ez a felvétel egy speciális ikont kap"
+
+msgid "Directories are sorted in between the movies instead of being shown at the beginning of the movie list."
+msgstr "Mutasson könyvtárakat a felvételi listában"
+
 msgid "Directory"
 msgstr "Mappa"
 
@@ -519,8 +732,23 @@ msgstr "Könyvtár borító keresés"
 msgid "Disable EMC"
 msgstr "EMC letiltása"
 
+msgid ""
+"Disable EMC (the movie list) completely.\n"
+"Some functions like timer list cleaning, trashcan cleanup and auto-restart remain active in the background."
+msgstr "Az EMC (felvétel lista) letiltását lehet beállítani. Néhány speciális funkció, mint például az [Időzített lista törlése], [Kuka tisztítás] és [Automatikus újraindítás] továbbra is aktív marad a háttérben"
+
 msgid "Display directory reading text"
 msgstr "A felvételi lista olvasási szövegének megjelenítése"
+
+msgid "Divehi"
+msgstr ""
+
+msgid ""
+"Do not search the directories listed in '/etc/enigma2/emc-noscan.cfg' for media structures (e.g. DVD).\n"
+"This can avoid an unwanted wake-up of hard disks or network drives. Changing this setting requires a GUI restart!"
+msgstr ""
+"Ha 'igen', akkor az '/etc/enigma2/emc-noscan.cfg' listában felsorolt ​​elérési utakból a DVD-struktúrákat nem ellenőrzi. Ezzel elkerülhető a (hálózati) diszkek nemkívánatos ébresztése.\n"
+"E beállítás megváltoztatásához az Enigma2 újraindítása szükséges"
 
 msgid ""
 "Do you really want to delete the cut file?\n"
@@ -570,12 +798,21 @@ msgstr "Felvételi információk letöltése"
 msgid "Download Movie Information"
 msgstr "Felvételi információk letöltése"
 
+msgid "Download a cut list for the recording from Cutlist.at."
+msgstr "Cutlist letöltése a cutlist.at weboldalról"
+
 msgid "Download cutlist from Cutlist.at"
 msgstr "Cutlist letöltése a cutlist.at weboldalról"
 
 #, python-format
 msgid "Download: %s"
 msgstr "Letöltés: %s"
+
+msgid "Dutch"
+msgstr ""
+
+msgid "Dzongkha"
+msgstr ""
 
 msgid "E2 Bookmark"
 msgstr "E2 könyvjelző"
@@ -630,6 +867,13 @@ msgstr "EMC Kuka tisztítása sikertelen!"
 msgid "EMC always reload after open"
 msgstr "Felvételi lista mindig frissül a megnyitása után"
 
+msgid ""
+"EMC always starts in the 'Movie home' directory.\n"
+"Otherwise EMC opens the last used directory."
+msgstr ""
+"Az EMC mindig a 'Felvétel helye' könyvtárból induljon.\n"
+"A 'Felvétel helye' könyvtárat alább be tudja állítani"
+
 msgid "EMC output directory"
 msgstr "EMC hibakeresési könyvtár"
 
@@ -676,14 +920,30 @@ msgstr "Engedélyezze a lejátszás automatikus feliratozását"
 msgid "Enable remote recordings"
 msgstr "Távoli felvételek engedélyezése"
 
+msgid ""
+"Enable the debug output of EMC. The log file is saved in the 'EMC output directory'.\n"
+"ONLY ENABLE THIS FOR TROUBLESHOOTING!"
+msgstr ""
+"Aktiválja az EMC-hibakeresést. A naplófájl az \"EMC hibakeresési könyvtár\" könyvtárba kerül.\n"
+"CSAK PROBLÉMÁK ESETÉN ENGEDÉLYEZZE !!!"
+
+msgid "End of the time window for the automatic restart."
+msgstr "Mikor fejeződjön be az automatikus indítási ablak"
+
 msgid "English"
 msgstr "Angol"
 
-msgid "Enter Name for Playlist"
-msgstr "Adja meg a lejátszási lista nevét"
-
 msgid "Enter name for new directory:"
 msgstr "Kérem, adja meg az új könyvtár nevét:"
+
+msgid "Esperanto"
+msgstr ""
+
+msgid "Estonian"
+msgstr ""
+
+msgid "Ewe"
+msgstr ""
 
 msgid "Exist"
 msgstr "Létezik"
@@ -696,11 +956,24 @@ msgstr "Létezik: %s"
 msgid "F1-button"
 msgstr "TV gomb"
 
+msgid "Faroese"
+msgstr ""
+
+msgid "Fijian"
+msgstr ""
+
+#, python-format
+msgid "File %s already exists!"
+msgstr ""
+
 msgid "File added to current Playlist."
 msgstr "Fájl hozzáadása az aktuális Lejátszási listához."
 
 msgid "File exists in current Playlist."
 msgstr "A fájl létezik az aktuális lejátszási listában."
+
+msgid "File name of the debug log file."
+msgstr "A hibakeresési naplófájl neve"
 
 msgid "File not available."
 msgstr "A fájl nem elérhető."
@@ -733,8 +1006,20 @@ msgstr ""
 "Fájlok léteznek az aktuális lejátszási listában:\n"
 "%s"
 
+msgid "Finished timers are removed from the timer list automatically."
+msgstr "A befejezett időzítők automatikusan eltávolításra kerülnek az időzítő listáról"
+
 msgid "Finished watching percent"
 msgstr "Megnézettként tekinthető (%)"
+
+msgid "Finnish"
+msgstr ""
+
+msgid "First audio language to be selected, if available."
+msgstr "Az első audió csatorna, amelyet ki kell választani, ha elérhető"
+
+msgid "First subtitle language to be selected, if available."
+msgstr "Az első nyelv, amelyet ki lehet választani, ha rendelkezésre áll a feliratokhoz"
 
 msgid "Foldername:"
 msgstr "Mappa neve:"
@@ -758,11 +1043,23 @@ msgstr ""
 msgid "French"
 msgstr ""
 
+msgid "Fulah"
+msgstr ""
+
 msgid "GENERAL"
+msgstr ""
+
+msgid "Galician"
+msgstr ""
+
+msgid "Ganda"
 msgstr ""
 
 msgid "Genre:"
 msgstr "Mûfaj:"
+
+msgid "Georgian"
+msgstr ""
 
 msgid "German"
 msgstr "Német"
@@ -774,502 +1071,32 @@ msgstr "A(z) %s elérési út nem létezik. Kérem változtasson."
 msgid "Go to trashcan"
 msgstr "Ugrás a Kukához"
 
+msgid "Greek, Modern (1453-)"
+msgstr ""
+
 msgid "Green"
 msgstr ""
 
 msgid "Grey"
 msgstr ""
 
-msgid "HELP_About"
-msgstr "Megnyitja a Névjegy párbeszédpanelt"
-
-msgid "HELP_After file OPs only re-scan affected dirs"
-msgstr "Az operációs rendszerfájlok az érintett könyvtárak újra olvasása után"
-
-msgid "HELP_Age of finished movies in movie folder (days)"
-msgstr "Set how many days finished (watched) recordings may remain in your \"Movie home\"."
-
-msgid "HELP_Always save last played progress as marker"
-msgstr ""
-"Ezzel az opcióval a lejátszás leállításakor minden egyes pozícióban egy jelölő kerül rögzítésre.\n"
-"A lejátszás újraindításakor a <> gombok segítségével oda ugorhat erre a pozícióra (a folytatás funkciótól függetlenül)"
-
-msgid "HELP_Automatic timers list cleaning"
-msgstr "A befejezett időzítők automatikusan eltávolításra kerülnek az időzítő listáról"
-
-msgid "HELP_Blue button function"
-msgstr "A Kék gomb funkcióját lehet beállítani"
-
-msgid "HELP_Bouquet buttons behaviour"
-msgstr "A csatornacsomag gombok viselkedésének beállítása"
-
-msgid "HELP_Check for dead links"
-msgstr "Halott linkek ellenőrzése"
-
-msgid "HELP_Configure in etc/enigma2/emc-topdir.cfg"
-msgstr "Konfigurált könyvtárak a felvételi lista tetején"
-
-msgid "HELP_Cover background"
-msgstr "A borító hátterét lehet itt beállítani"
-
-msgid "HELP_Cover delay in ms"
-msgstr "A borító késleltetése mikro másodpercben"
-
-msgid "HELP_Cursor predictive move after selection"
-msgstr ""
-"A [VIDEO/PVR] gombbal történt kiválasztás után a kurzor a megadott irányba mozog.\n"
-"A 'fel/le' gombbal a kurzor követi az utoljára alkalmazott irányt"
-
-msgid "HELP_Daily auto-start"
-msgstr "A napi automatikus indítás beállításai"
-
-msgid "HELP_Daily cleanup time"
-msgstr "A beállított időben  törlésre kerülnek a Kukában elhelyezett fájlok"
-
-msgid "HELP_Date format"
-msgstr "Válassza ki a dátum és az idő formátumát, amely a fájloknál fog megjelenni"
-
-msgid "HELP_Debug output file name"
-msgstr "A hibakeresési naplófájl neve"
-
-msgid "HELP_Default color highlighted"
+msgid "Guarani"
 msgstr ""
 
-msgid "HELP_Default color partially watched"
+msgid "Gujarati"
 msgstr ""
 
-#, fuzzy
-msgid "HELP_Default color recording"
-msgstr ""
-"Egy másik készülékről lehet felvételeket indítani.\n"
-"Ez a felvétel egy speciális ikont kap"
-
-msgid "HELP_Default color unwatched"
+msgid "Haitian Creole"
 msgstr ""
 
-#, fuzzy
-msgid "HELP_Default color watched"
-msgstr "Válassza ki a dátum és az idő formátumát, amely a fájloknál fog megjelenni"
-
-msgid "HELP_Delete validation"
-msgstr "Ha az 'igen' van választva, akkor a törlés elött mindig rákérdez"
-
-msgid "HELP_Description field update delay"
+msgid "Hausa"
 msgstr ""
-"A felvételi listában a leírás megjelenítésének a késleltetése a léptetésekor.\n"
-"(A fel/le gomb többszörös megnyomásával javítja a navigációs sebességet, mivel a leírás csak a kiválasztott késleltetés után töltődik be.)"
 
-msgid "HELP_Disable EMC"
-msgstr "Az EMC (felvétel lista) letiltását lehet beállítani. Néhány speciális funkció, mint például az [Időzített lista törlése], [Kuka tisztítás] és [Automatikus újraindítás] továbbra is aktív marad a háttérben"
-
-msgid "HELP_Display directory reading text"
-msgstr "A \"Könyvtár olvasása...\" üzenet megjelenítése a felvételi lista olvasása közben"
-
-msgid "HELP_Don't auto scan size of dirs from emc-noscan.cfg"
-msgstr "Ne vegye figyelembe a könyvtárak méretét az emc-noscan.cfg fájlból"
-
-msgid "HELP_Download cutlist from Cutlist.at"
-msgstr "Cutlist letöltése a cutlist.at weboldalról"
-
-msgid "HELP_Dynamic trashcan"
-msgstr "Megjeleníti a mennyiséget és/vagy hogy mennyi tárhelyet használ a kukában. Darabszám, GB"
-
-msgid "HELP_EMC always reload after open"
+msgid "Hebrew"
 msgstr ""
-"A felvételi lista az EMC minden indításával újra töltődik, frissül.\n"
-"(Ellenkező esetben a felvételi lista az átmeneti tárból (cache) a második indításra frissül)"
 
-msgid "HELP_EMC output directory"
-msgstr "Válassza ki a hibakeresési könyvtárat a naplófájlhoz"
-
-msgid "HELP_EMC path access limit"
+msgid "Herero"
 msgstr ""
-"Határozza meg, hogy az EMC melyik könyvtárig érheti el a fájlokat.\n"
-"A [<] és a [>] gombokkal (a 0 gomb mellettiek) felülbírálhatja ezt a határt"
-
-msgid "HELP_EMC re-open list after Movie end"
-msgstr ""
-"Ha a lejátszás véget ér, a felvételi lista frissül és ismét megjelenik.\n"
-"(Ellenkező esetben a TV adás ismét aktív lesz)"
-
-msgid "HELP_EMC re-open list after STOP-press"
-msgstr ""
-"Ha a lejátszás leáll, frissül és ismét megjelenik a felvételi lista .\n"
-"(Ellenkező esetben a TV adás ismét aktív lesz)"
-
-msgid "HELP_Enable EMC debug output"
-msgstr ""
-"Aktiválja az EMC-hibakeresést. A naplófájl az \"EMC hibakeresési könyvtár\" könyvtárba kerül.\n"
-"CSAK PROBLÉMÁK ESETÉN ENGEDÉLYEZZE !!!"
-
-msgid "HELP_Enable daily trashcan cleanup"
-msgstr "Az EMC a beállított időpontban törli a régi fájlokat a kukából"
-
-msgid "HELP_Enable playback AC3-track first"
-msgstr "Először engedélyezze a lejátszás AC3 sávját"
-
-msgid "HELP_Enable playback auto-language selection"
-msgstr "Aktiválja az audió csatorna automatikus kiválasztását"
-
-msgid "HELP_Enable playback auto-subtitling"
-msgstr "Aktiválhatja a feliratnyelvek automatikus kiválasztását"
-
-msgid "HELP_Enable remote recordings"
-msgstr ""
-"Egy másik készülékről lehet felvételeket indítani.\n"
-"Ez a felvétel egy speciális ikont kap"
-
-msgid "HELP_Fallback Cover"
-msgstr "A hátsó borító megjelenítése"
-
-msgid "HELP_Finished watching percent"
-msgstr ""
-"Megadja, hogy a felvétel hány % után tekinthető megnézettnek.\n"
-"A folyamatjelző sáv zöldre változik"
-
-msgid "HELP_Force standby after auto-start"
-msgstr "A készenléti állapot kényszerítése az újraindítást követőn legyen-e"
-
-msgid "HELP_Hide movies being deleted"
-msgstr ""
-"A felvétel törlése közben a felvételi lista el lesz rejtve.\n"
-"(A törlési művelet végrehajtása a háttérben történik)"
-
-msgid "HELP_Hide movies being moved"
-msgstr ""
-"A felvétel áthelyezése közben a felvételi lista el lesz rejtve.\n"
-"(A törlési művelet végrehajtása a háttérben történik)"
-
-msgid "HELP_Horizontal alignment for count / size"
-msgstr "Vízszintes igazítás a számlálóhoz/mérethez"
-
-msgid "HELP_Horizontal alignment for date"
-msgstr "A dátum vízszintes igazítása"
-
-msgid "HELP_How many days files may remain in trashcan"
-msgstr ""
-"Állítsa be, hogy hány napos fájl maradhat a Kukában, mielőtt az EMC véglegesen törölné azokat.\n"
-"(Ha [0]-ra van állítva, a fájlok azonnal törlődnek)"
-
-msgid "HELP_Icon shown for initially unknown count / size"
-msgstr "Az ikon mutatja az eredetileg ismeretlen számot / méretet"
-
-msgid "HELP_Jump to first mark when playing movie"
-msgstr "Automatikusan ugrik az első jelölőhöz, ha elérhető mikor egy felvétel elkezdődik"
-
-msgid "HELP_Key period value (50-900)"
-msgstr "A gomb megnyomásakor a gomb újbóli megnyomásáig eltelt idő."
-
-msgid "HELP_Key repeat value (250-900)"
-msgstr "A gomb újra lenyomási sebessége a gomb megnyomásakor."
-
-msgid "HELP_Latest Recordings directory limit"
-msgstr "Legfrissebb felvételek könyvtárjának korlátja"
-
-msgid "HELP_Latest Recordings directory use emc-noscan.cfg"
-msgstr "A legfrissebb felvételek mappában használja az emc-noscan.cfg fájlt"
-
-msgid "HELP_Leave Movie with Exit"
-msgstr "A felvétel lejátszása az EXIT gombbal leállítható, a STOP gomb mellett"
-
-msgid "HELP_Limit file operations in dirs from emc-noscan.cfg"
-msgstr "Határozza meg a fájlok műveleteit a könyvtárakban az emc-noscan.cfg fájlból"
-
-msgid "HELP_List entries to skip"
-msgstr "Mennyi listaelemet ugorjon át"
-
-msgid "HELP_Listbox is skin able"
-msgstr ""
-"A Felvétel listázó vizuális megjelenítése kinézete változtatható (csak <widget name = \"list\">).\n"
-"Ellenkező esetben az EMC beállítása kerül alkalmazásra"
-
-msgid "HELP_Long Blue button function"
-msgstr "A Kék gomb hosszan funkcióját lehet beállítani"
-
-msgid "HELP_Long Red button function"
-msgstr "A Piros gomb hosszan funkcióját lehet beállítani"
-
-msgid "HELP_Long Yellow button function"
-msgstr "A Sárga gomb hosszan funkcióját lehet beállítani"
-
-msgid "HELP_LongInfo Button"
-msgstr "Az INFO gomb funkcióját lehet beállítani"
-
-msgid "HELP_Mark new recordings with a star"
-msgstr "Az új felvételeket csillaggal jelölheti meg"
-
-msgid "HELP_Minimum file cache limit"
-msgstr "Minimális fájl gyorsítótár (cache) korlát (0 = minden gyorsítótárazása)"
-
-msgid "HELP_Move finished movies in trashcan"
-msgstr "Mozgassa az összes megnézett felvételt a Kukába"
-
-msgid "HELP_Movie home at start"
-msgstr ""
-"Az EMC mindig a 'Felvétel helye' könyvtárból induljon.\n"
-"A 'Felvétel helye' könyvtárat alább be tudja állítani"
-
-msgid "HELP_Movie home home path"
-msgstr "Állítsa be a 'Felvételek helyének' elérési útját"
-
-msgid "HELP_Movie preview delay in ms"
-msgstr "A felvétel előnézetének késleltetése mikro másodpercekben"
-
-msgid "HELP_Movie preview offset in seconds"
-msgstr "A felvétel előnézetének elcsúsztatása másodpercekben. Az utolsó nézési pozíció előtt ennyivel mutassa az előnézetet"
-
-msgid "HELP_No resume below 10 seconds"
-msgstr ""
-"10 másodperc alatt figyelmen kívül hagyja az indulási jelzőt.\n"
-"Ha a lejátszás az első 10 másodperc alatt le van állítva, akkor a következő lejátszásnál nem lesz javasolva az, hogy honnan induljon a lejátszás"
-
-msgid "HELP_Own Path to movie picons"
-msgstr "Saját elérési út a felvételi piconokhoz"
-
-msgid "HELP_Path to movie picons"
-msgstr "A felvételi piconok elérhetőségi útja"
-
-msgid "HELP_Position movie picons"
-msgstr "A felvételi piconok pozíciója"
-
-msgid "HELP_Preferred EPG language"
-msgstr "Itt adhatja meg az EPG műsorújság preferált nyelvét"
-
-msgid "HELP_Primary playback audio language"
-msgstr "Az első audió csatorna, amelyet ki kell választani, ha elérhető"
-
-msgid "HELP_Primary playback subtitle language"
-msgstr "Az első nyelv, amelyet ki lehet választani, ha rendelkezésre áll a feliratokhoz"
-
-msgid "HELP_Red button function"
-msgstr "A Piros gomb funkcióját lehet beállítani"
-
-msgid "HELP_Replace special chars in title"
-msgstr "Cserélje ki az aláhúzásokat és a pontokat a címekben szóközökkel"
-
-msgid "HELP_Resolve links and show real path"
-msgstr ""
-"Path of links will be resolved.\n"
-"On problems with spinner or NAS wakeup, disable this option. (Path will be displayed as \"Extended Description\".)"
-
-msgid "HELP_Rewind finished movies before playing"
-msgstr "Ha egy 'látott' állapotú felvétel újra van indítva, akkor a felvétel a kezdetétől fog újra indulni"
-
-msgid "HELP_Scan for DVD structures"
-msgstr ""
-"Tiltsa le a DVD struktúrák elemzését minden könyvtárban.\n"
-"Ezzel elkerülhető a (hálózati) diszkek nemkívánatos ébresztése"
-
-msgid "HELP_Scan for bluray structures"
-msgstr "Vizsgálja meg a bluray struktúrákat"
-
-msgid "HELP_Scan for bluray structures in .iso"
-msgstr "Vizsgálja meg a bluray struktúrákat a .iso fájlban"
-
-msgid "HELP_Scan for movie structures"
-msgstr "A felvétel felépítésének beolvasása"
-
-msgid "HELP_Secondary playback audio language"
-msgstr "A második audió csatorna, amelyet ki kell választani, ha elérhető"
-
-msgid "HELP_Secondary playback subtitle language"
-msgstr "A második nyelv, amelyet ki lehet választani, ha rendelkezésre áll a feliratokhoz"
-
-msgid "HELP_Short watching percent"
-msgstr ""
-"Megadja, hogy a hány %-ék után jelezze, hogy a felvétel meg volt tekintve.\n"
-"A folyamatjelző sáv kékre változik"
-
-msgid "HELP_Show Bookmarks in movielist"
-msgstr "Könyvjelzők megjelenítése a felvételek listájában"
-
-msgid "HELP_Show Cover"
-msgstr "Szeretné megjeleníteni a Borítót"
-
-msgid "HELP_Show Cut-Nr if exist"
-msgstr ""
-"Ha az Enigma2 újraindul egy felvétel közben, a felvétel automatikusan folytatódik a fájlnév végén található sorszámmal.\n"
-"Ezzel az opcióval a sorszám hozzáadódik a címhez"
-
-msgid "HELP_Show EMC in extensions menu"
-msgstr ""
-"Az EMC megjelenítése vagy elrejtése a bővítmények menüben.\n"
-"A bővítmények menüje normális esetben a [KÉK] gomb megnyomásával érhető el"
-
-#, fuzzy
-msgid "HELP_Show EMC in main menu"
-msgstr ""
-"Az EMC megjelenítése vagy elrejtése a bővítmények menüben.\n"
-"A bővítmények menüje normális esetben a [KÉK] gomb megnyomásával érhető el"
-
-msgid "HELP_Show Latest Recordings directory"
-msgstr ""
-"Megjelenítsen egy virtuális mappát a 'Felvételek helye' könyvtárában a legfrissebb felvételek listájával. A 'Felvételek helye' alkönyvtárából is.\n"
-"(Csak egy oldal)"
-
-msgid "HELP_Show Movie Format"
-msgstr "A fájl kiterjesztése (fájlformátum) hozzá lesz adva a címhez"
-
-msgid "HELP_Show Path if no extended description available"
-msgstr "Mutassa az útvonalat, ha a kiterjesztett leírás elérhető"
-
-msgid "HELP_Show VLC directory"
-msgstr "A VLC könyvtár megjelenítése vagy elrejtése, ha a VlcPlayerExtended Plugin telepítve van"
-
-#, fuzzy
-msgid "HELP_Show audio metadata"
-msgstr "Mutassa az audió metaadatait (kinézet változás szükséges)"
-
-msgid "HELP_Show directories"
-msgstr "Könyvtárak megjelenítése vagy elrejtése a felvételi listában"
-
-msgid "HELP_Show directories information"
-msgstr "Megjeleníti a felvételek mennyiségét és/vagy azt, hogy mennyi lemezterületet használnak"
-
-msgid "HELP_Show directories within movielist"
-msgstr "Mutasson könyvtárakat a felvételi listában"
-
-msgid "HELP_Show directory size in skin"
-msgstr "A könyvtár méretének megjelenítése a kinézetben (Skin)"
-
-msgid "HELP_Show experimental options"
-msgstr "A kísérleti beállítások megjelenítése"
-
-msgid "HELP_Show link arrow"
-msgstr "Mutassa a Link jelölőt"
-
-msgid "HELP_Show message if file added to playlist"
-msgstr "Üzenet megjelenítése, ha a fájl hozzáadódik a lejátszási listához"
-
-msgid "HELP_Show movie icons"
-msgstr "A megfelelő ikon megjelenik a felvételi listában"
-
-msgid "HELP_Show movie picons"
-msgstr "A felvételi piconok megjelenítése"
-
-msgid "HELP_Show movie preview"
-msgstr "A film előnézetének megjelenítését lehet itt beállítani"
-
-msgid "HELP_Show movie progress"
-msgstr "A felvételi listában a felvétel lejátszási folyamatjelzését lehet beállítani, kiválasztani"
-
-msgid "HELP_Show plugin config in extensions menu"
-msgstr ""
-"Az EMC konfiguráció megjelenítése vagy elrejtése a bővítmények menüben.\n"
-"A bővítmények menüje normális esetben a [KÉK] gomb megnyomásával érhető el"
-
-msgid "HELP_Show real length of running records"
-msgstr "Mutassa a felvétel valós hosszát a felvétel közben"
-
-msgid "HELP_Show symlinks"
-msgstr "Szimbolikus linkek megjelenítése"
-
-msgid "HELP_Show trashcan directory"
-msgstr ""
-"A Kuka könyvtárának a megjelenítése.\n"
-"Mikor rejtve van, akkor a Kukához az EMC-n kívül tudsz hozzáférni (Menü beállítások között)"
-
-msgid "HELP_Sort mode at startup"
-msgstr "Az EMC indulásakor a következő rendezési móddal induljon"
-
-msgid "HELP_Start EMC with"
-msgstr "Állítsa be, hogy az EMC milyen gombbal induljon el"
-
-#, fuzzy
-msgid "HELP_Style for original EMC-skin (needs reopen)"
-msgstr "Az eredeti EMC kinézet van használva (újraindítás szükséges)"
-
-msgid "HELP_Tertiary playback audio language"
-msgstr "A harmadik audió csatorna, amelyet ki kell választani, ha elérhető"
-
-msgid "HELP_Tertiary playback subtitle language"
-msgstr "A harmadik nyelv, amelyet ki lehet választani, ha rendelkezésre áll a feliratokhoz"
-
-msgid "HELP_Text shown for initially unknown count and size"
-msgstr "A szöveg mutatja az eredetileg ismeretlen számlálót és méretet"
-
-msgid "HELP_Text shown for initially unknown directory size"
-msgstr "A szöveg mutatja az eredetileg ismeretlen könyvtár méretét"
-
-msgid "HELP_Text shown for initially unknown file count"
-msgstr "A szöveg mutatja az eredetileg ismeretlen fájlszámot"
-
-msgid "HELP_Trashcan enable"
-msgstr "Engedélyezze a kuka funkciót. Ha engedélyezve van, akkor a törléskor az összes fájl először a kuka könyvtárába kerül"
-
-msgid "HELP_Trashcan path"
-msgstr ""
-"Állítsa be a kuka elérési útvonalát.\n"
-"A [törlés] gomb megnyomásával a felvételeket az aktivált kukába helyezi ahelyett, hogy azonnal törölné a fájlokat"
-
-#, fuzzy
-msgid "HELP_Try to load extra title and more from .meta files"
-msgstr ""
-"Titles will be loaded from the .meta if availiable.\n"
-"Otherwise the title will be extracted from the filename.\n"
-"(Is .meta and .eit activatetd, the .meta will be read first.)"
-
-msgid "HELP_Try to load titles from .eit files"
-msgstr ""
-"A címek betöltésre kerülnek a .eit-ből, ha rendelkezésre állnak.\n"
-"Ellenkező esetben a cím a fájlnévből lesz kinyerve.\n"
-"(Ha a .meta és .eit aktiválva, a .meta lesz először olvasva)"
-
-msgid "HELP_Try to load titles from .meta files"
-msgstr ""
-"Titles will be loaded from the .meta if availiable.\n"
-"Otherwise the title will be extracted from the filename.\n"
-"(Is .meta and .eit activatetd, the .meta will be read first.)"
-
-msgid "HELP_Use cache for files and directories"
-msgstr "Gyorsítótár (cache) fájlok és könyvtárak használata"
-
-msgid "HELP_Use original EMC-skin (needs reopen)"
-msgstr "Az eredeti EMC kinézet van használva (újraindítás szükséges)"
-
-msgid "HELP_Wake device when entering dir from emc-noscan.cfg"
-msgstr "A készülék felébresztése az emc-noscan.cfg fájl olvasásakor"
-
-msgid "HELP_Yellow button function"
-msgstr "A Sárga gomb funkcióját lehet beállítani"
-
-msgid "HELP_Zap to channel after record EOF"
-msgstr "Ha a lejátszás eléri a felvétel végét, vagy a gyors előre tekerést, vagy az előre ugrást, akkor azután zárja be az EMC-t és ugorjon közvetlenül az aktuális TV csatorna élő adásához"
-
-msgid "HELP_auto-start window begin"
-msgstr "Mikor kezdődjön az automatikus indítási ablak"
-
-msgid "HELP_auto-start window end"
-msgstr "Mikor fejeződjön be az automatikus indítási ablak"
-
-msgid "HELP_cfghide_enable"
-msgstr ""
-"Az '/etc/enigma2/emc-hide.cfg' listájában szereplő fájlok és könyvtárak elrejtése.\n"
-"E beállítás megváltoztatásához az Enigma2 újra indítása szükséges"
-
-msgid "HELP_cfgscan_suppress"
-msgstr ""
-"Ha 'igen', akkor az '/etc/enigma2/emc-noscan.cfg' listában felsorolt ​​elérési utakból a DVD-struktúrákat nem ellenőrzi. Ezzel elkerülhető a (hálózati) diszkek nemkívánatos ébresztése.\n"
-"E beállítás megváltoztatásához az Enigma2 újraindítása szükséges"
-
-msgid "HELP_hide_MiniTV"
-msgstr ""
-"A /etc/enigma2/emc-hide.cfg \"listában szereplő fájlok és könyvtárak elrejtése.\n"
-"E beállítás megváltoztatásához az Enigma2 újraindítása szükséges"
-
-#, fuzzy
-msgid "HELP_hide_MiniTV cover"
-msgstr ""
-"A /etc/enigma2/emc-hide.cfg \"listában szereplő fájlok és könyvtárak elrejtése.\n"
-"E beállítás megváltoztatásához az Enigma2 újraindítása szükséges"
-
-msgid "HELP_hide_MiniTV_method"
-msgstr "A MiniTV elrejtésének módját tudja itt beállítani"
-
-msgid "HELP_scan_linked"
-msgstr ""
-"Tiltsa le a DVD struktúrák elemzését az Alkönyvtárakban.\n"
-"Ezzel elkerülhető a (hálózati) diszkek nemkívánatos ébresztése"
 
 msgid "Hide Cover"
 msgstr "Borítókép elrejtése"
@@ -1288,6 +1115,25 @@ msgstr "Felvételek elrejtése mialatt törölve lesz"
 
 msgid "Hide movies being moved"
 msgstr "Felvételek elrejtése mialatt át lesz helyezve"
+
+#, fuzzy
+msgid "Hide the MiniTV in the background while a cover is shown."
+msgstr ""
+"A /etc/enigma2/emc-hide.cfg \"listában szereplő fájlok és könyvtárak elrejtése.\n"
+"E beállítás megváltoztatásához az Enigma2 újraindítása szükséges"
+
+msgid ""
+"Hide the files and directories listed in '/etc/enigma2/emc-hide.cfg'.\n"
+"Changing this setting requires a GUI restart!"
+msgstr ""
+"Az '/etc/enigma2/emc-hide.cfg' listájában szereplő fájlok és könyvtárak elrejtése.\n"
+"E beállítás megváltoztatásához az Enigma2 újra indítása szükséges"
+
+msgid "Hindi"
+msgstr ""
+
+msgid "Hiri Motu"
+msgstr ""
 
 msgid "HomeEnd"
 msgstr "HomeEnd"
@@ -1315,6 +1161,9 @@ msgstr ""
 "Fájlok áthelyezése:\n"
 "Válasszon ki néhány felvételt a VIDEO gombbal, mozgassa a kurzort a célkönyvtár tetejére, és nyomja meg a sárga gombot."
 
+msgid "Hungarian"
+msgstr ""
+
 msgid "IMDBSearch / EMC-TMDBInfo / TMDBInfo / TMBDInfo / CSFDInfo"
 msgstr "IMDBSearch / EMC-TMDBInfo / TMDBInfo / TMBDInfo / CSFDInfo"
 
@@ -1324,14 +1173,72 @@ msgstr "IMDb"
 msgid "IMDb Search"
 msgstr "IMDb keresés"
 
+msgid "Icelandic"
+msgstr ""
+
 msgid "Icon shown for initially unknown count / size"
 msgstr "Az ikon mutatja az eredetileg ismeretlen számot / méretet"
+
+msgid "Ido"
+msgstr ""
+
+msgid "If movies are played with a distorted aspect ratio, it can help not to stop live TV but to reduce the MiniTV to a single pixel."
+msgstr "A MiniTV elrejtésének módját tudja itt beállítani"
+
+msgid "If the end of a running recording is reached during playback, e.g. by fast forward or by skipping, EMC is closed and the live channel of the recording is shown."
+msgstr "Ha a lejátszás eléri a felvétel végét, vagy a gyors előre tekerést, vagy az előre ugrást, akkor azután zárja be az EMC-t és ugorjon közvetlenül az aktuális TV csatorna élő adásához"
+
+msgid ""
+"If the receiver restarts during a recording, the recording is continued in a new file with a number at the end of the file name.\n"
+"With this option the number is appended to the title."
+msgstr ""
+"Ha az Enigma2 újraindul egy felvétel közben, a felvétel automatikusan folytatódik a fájlnév végén található sorszámmal.\n"
+"Ezzel az opcióval a sorszám hozzáadódik a címhez"
+
+msgid "Igbo"
+msgstr ""
+
+msgid ""
+"Ignore a resume position within the first 10 seconds.\n"
+"If playback is stopped during the first 10 seconds, no resume is offered the next time."
+msgstr ""
+"10 másodperc alatt figyelmen kívül hagyja az indulási jelzőt.\n"
+"Ha a lejátszás az első 10 másodperc alatt le van állítva, akkor a következő lejátszásnál nem lesz javasolva az, hogy honnan induljon a lejátszás"
+
+msgid "Indonesian"
+msgstr ""
 
 msgid "Information"
 msgstr "Információk"
 
+msgid "Interlingua (International Auxiliary Language Association)"
+msgstr ""
+
+msgid "Interlingue"
+msgstr ""
+
+msgid "Inuktitut"
+msgstr ""
+
+msgid "Inupiaq"
+msgstr ""
+
+msgid "Irish"
+msgstr ""
+
 msgid "Italian"
 msgstr ""
+
+msgid "Japanese"
+msgstr ""
+
+msgid "Javanese"
+msgstr ""
+
+msgid ""
+"Jump automatically to the first marker if it is located at the beginning of the recording.\n"
+"(This can help to skip the lead time automatically.)"
+msgstr "Automatikusan ugrik az első jelölőhöz, ha elérhető mikor egy felvétel elkezdődik"
 
 msgid "Jump to first mark when playing movie"
 msgstr "A felvétel lejátszásakor ugorjon az első jelzőre"
@@ -1339,17 +1246,67 @@ msgstr "A felvétel lejátszásakor ugorjon az első jelzőre"
 msgid "KEYMAPPING"
 msgstr ""
 
+msgid "Kalaallisut"
+msgstr ""
+
+msgid "Kannada"
+msgstr ""
+
+msgid "Kanuri"
+msgstr ""
+
+msgid "Kashmiri"
+msgstr ""
+
+msgid "Kazakh"
+msgstr ""
+
+msgid ""
+"Keep the content of directories that were already read in memory.\n"
+"The movie list opens faster and sleeping disks are not woken up."
+msgstr "Gyorsítótár (cache) fájlok és könyvtárak használata"
+
 msgid "Key period value (50-900)"
 msgstr "Billentyű gomb újra lenyomási értéke"
 
 msgid "Key repeat value (250-900)"
 msgstr "Billentyű gomb ismétlési értéke (250-900)"
 
+msgid "Khmer"
+msgstr ""
+
+msgid "Kikuyu"
+msgstr ""
+
+msgid "Kinyarwanda"
+msgstr ""
+
+msgid "Kirghiz"
+msgstr ""
+
+msgid "Komi"
+msgstr ""
+
+msgid "Kongo"
+msgstr ""
+
+msgid "Korean"
+msgstr ""
+
+msgid "Kuanyama"
+msgstr ""
+
+msgid "Kurdish"
+msgstr ""
+
 msgid "LANGUAGE"
 msgstr ""
 
 msgid "Language:"
 msgstr "Nyelv:"
+
+msgid "Lao"
+msgstr ""
 
 msgid "Last played movie/playlist not available..."
 msgstr "Utoljára lejátszott felvétel/lejátszási lista nem érhető el..."
@@ -1366,8 +1323,17 @@ msgstr "Legfrissebb felvételek könyvtárjának korlátja"
 msgid "Latest Recordings directory use emc-noscan.cfg"
 msgstr "A legfrissebb felvételek mappában használja az emc-noscan.cfg fájlt"
 
+msgid "Latin"
+msgstr ""
+
+msgid "Latvian"
+msgstr ""
+
 msgid "Leave Movie with Exit"
 msgstr "A felvétel nézése leállítható az EXIT gombbal"
+
+msgid "Leave out the directories listed in '/etc/enigma2/emc-noscan.cfg' when the 'Latest Recordings' directory is created."
+msgstr "A legfrissebb felvételek mappában használja az emc-noscan.cfg fájlt"
 
 msgid "Light green"
 msgstr ""
@@ -1381,17 +1347,40 @@ msgstr ""
 msgid "Light red"
 msgstr ""
 
+msgid "Limburgish"
+msgstr ""
+
 msgid "Limit file operations in dirs from emc-noscan.cfg"
 msgstr "Határozza meg a fájlok műveleteit a könyvtárakban az emc-noscan.cfg fájlból"
 
+msgid ""
+"Limits how far you can navigate up from 'Movie home' in the directory tree.\n"
+"With 'Directory up' in the EMC menu it is still possible to go beyond this limit."
+msgstr ""
+"Határozza meg, hogy az EMC melyik könyvtárig érheti el a fájlokat.\n"
+"A [<] és a [>] gombokkal (a 0 gomb mellettiek) felülbírálhatja ezt a határt"
+
+msgid "Lingala"
+msgstr ""
+
 msgid "Link"
 msgstr "Hivatkozás"
+
+msgid ""
+"Links are resolved and the real path is shown as extended description.\n"
+"Disable this option if you have problems with the spinner or with a NAS being woken up."
+msgstr ""
+"Path of links will be resolved.\n"
+"On problems with spinner or NAS wakeup, disable this option. (Path will be displayed as \"Extended Description\".)"
 
 msgid "List entries to skip"
 msgstr "Listaelemek átugrása"
 
 msgid "Listbox is skin able"
 msgstr "A megjelenítés kinézete változtatható"
+
+msgid "Lithuanian"
+msgstr ""
 
 msgid "Load Genre:"
 msgstr "Műfaj:"
@@ -1407,6 +1396,13 @@ msgstr "Futásidő:"
 
 msgid "Load Vote:"
 msgstr "Szavazás:"
+
+#, fuzzy
+msgid "Load additional information for the title, e.g. the episode title, from the .meta file."
+msgstr ""
+"Titles will be loaded from the .meta if availiable.\n"
+"Otherwise the title will be extracted from the filename.\n"
+"(Is .meta and .eit activatetd, the .meta will be read first.)"
 
 msgid "Load default settings will overwrite all settings, really load them?"
 msgstr "Az alapértelmezett beállítások betöltése felülírja az összes beállítást, tényleg betölti őket?"
@@ -1429,17 +1425,65 @@ msgstr "Sárga gomb hosszan funkciója"
 msgid "LongInfo Button"
 msgstr "INFO gomb"
 
+msgid "Luba-Katanga"
+msgstr ""
+
+msgid "Luxembourgish"
+msgstr ""
+
 msgid "MM/DD HH:MM"
 msgstr "MM/DD HH:MM"
 
+msgid "MOVIE HOME"
+msgstr ""
+
+msgid "MOVIE LIST"
+msgstr ""
+
+msgid "Macedonian"
+msgstr ""
+
+msgid "Malagasy"
+msgstr ""
+
+msgid "Malay"
+msgstr ""
+
+msgid "Malayalam"
+msgstr ""
+
+msgid "Maltese"
+msgstr ""
+
 msgid "Manage Cover"
 msgstr "A borító kezelése"
+
+msgid "Manx"
+msgstr ""
+
+msgid "Maori"
+msgstr ""
+
+msgid "Marathi"
+msgstr ""
 
 msgid "Mark all movies"
 msgstr "Az összes felvétel megjelölése"
 
 msgid "Mark new recordings with a star"
 msgstr "Csillaggal jelöli az új felvételeket"
+
+msgid "Mark recordings that are less than one day old and have not been watched yet with a star."
+msgstr "Az új felvételeket csillaggal jelölheti meg"
+
+msgid "Marshallese"
+msgstr ""
+
+msgid "Maximum age of the recordings shown in the 'Latest Recordings' directory."
+msgstr "Legfrissebb felvételek könyvtárjának korlátja"
+
+msgid "Menu"
+msgstr ""
 
 msgid "Method of hiding MiniTV"
 msgstr "A MiniTV elrejtésének módja"
@@ -1449,6 +1493,12 @@ msgstr "Minimális fájl gyorsítótár (cache) korlát (0 = minden gyorsítót�
 
 msgid "Minutes"
 msgstr "Perc"
+
+msgid "Miscellaneous languages"
+msgstr ""
+
+msgid "Mongolian"
+msgstr ""
 
 msgid "Month"
 msgstr "Hónap"
@@ -1467,6 +1517,9 @@ msgstr "Fájl áthelyezése"
 
 msgid "Move Files"
 msgstr "Fájlok áthelyezése"
+
+msgid "Move all watched recordings in 'Movie home' and its subdirectories to the trashcan when they have reached the age specified below."
+msgstr "Mozgassa az összes megnézett felvételt a Kukába"
 
 msgid "Move cursor down"
 msgstr "Kurzor mozgatása lefelé"
@@ -1562,11 +1615,27 @@ msgstr "Felvételek"
 msgid "Movietitle:"
 msgstr "Felvétel címe:"
 
+msgid "Multiple languages"
+msgstr ""
+
 msgid "N/A"
 msgstr "N/A"
 
-msgid "Next auto-start in "
-msgstr "Következő automatikus indítás "
+msgid "Nauru"
+msgstr ""
+
+msgid "Navajo"
+msgstr ""
+
+msgid "Ndonga"
+msgstr ""
+
+msgid "Nepali"
+msgstr ""
+
+#, python-format
+msgid "Next auto-start in %(hours)d h %(minutes)d min"
+msgstr "Következő automatikus indítás %(hours)d h %(minutes)d min"
 
 msgid "No"
 msgstr "Nem"
@@ -1574,9 +1643,6 @@ msgstr "Nem"
 #, python-format
 msgid "No Cover: %s"
 msgstr "Nincs borító: %s"
-
-msgid "No DVD-Player found!"
-msgstr "DVD lejátszó nem található!"
 
 msgid "No Movies found!"
 msgstr "Nincsenek felvételek!"
@@ -1586,6 +1652,9 @@ msgstr "Nincs funkció beállítva..."
 
 msgid "No limit"
 msgstr "Nincs határ"
+
+msgid "No linguistic content"
+msgstr ""
 
 msgid "No override"
 msgstr "Nincs felülírás"
@@ -1599,6 +1668,21 @@ msgstr "Nincs becsapós fájl."
 msgid "No script operation for VLC streams."
 msgstr "Nincs szkript művelet a VLC adatfolyamokhoz."
 
+msgid "North Ndebele"
+msgstr ""
+
+msgid "Northern Sami"
+msgstr ""
+
+msgid "Norwegian"
+msgstr ""
+
+msgid "Norwegian Bokmål"
+msgstr ""
+
+msgid "Norwegian Nynorsk"
+msgstr ""
+
 #, fuzzy
 msgid "Not all timers have been stopped. Modify them with the timer editor."
 msgstr "Nem állít meg semmilyen ismétlődő időzítőt. Módosítsa őket az időzítő szerkesztővel."
@@ -1606,14 +1690,36 @@ msgstr "Nem állít meg semmilyen ismétlődő időzítőt. Módosítsa őket az
 msgid "Nothing was found !"
 msgstr "Nincs találat!"
 
-msgid "OSError - please reload list (EMC menu)"
-msgstr "OSError - kérjük, töltse újra a listát (EMC menü)"
+msgid "Number of days files remain in the trashcan before they are deleted permanently."
+msgstr ""
+"Állítsa be, hogy hány napos fájl maradhat a Kukában, mielőtt az EMC véglegesen törölné azokat.\n"
+"(Ha [0]-ra van állítva, a fájlok azonnal törlődnek)"
+
+msgid "Number of days watched recordings remain in 'Movie home' before they are moved to the trashcan."
+msgstr "Set how many days finished (watched) recordings may remain in your \"Movie home\"."
+
+msgid ""
+"Number of list entries the bouquet buttons jump over at once.\n"
+"Only used when 'Bouquet buttons behaviour' is set to 'Skip'."
+msgstr "Mennyi listaelemet ugorjon át"
 
 msgid "OTHER"
 msgstr ""
 
+msgid "Occitan (post 1500); Provençal"
+msgstr ""
+
 msgid "Off"
 msgstr "Ki"
+
+msgid "Ojibwa"
+msgstr ""
+
+msgid "Once a day EMC deletes the files that have been in the trashcan longer than specified below."
+msgstr "Az EMC a beállított időpontban törli a régi fájlokat a kukából"
+
+msgid "Only directories with more entries than specified here are kept in the cache."
+msgstr "Minimális fájl gyorsítótár (cache) korlát (0 = minden gyorsítótárazása)"
 
 msgid "Open"
 msgstr "Nyitás"
@@ -1633,11 +1739,32 @@ msgstr "Időzítő lista megnyitása"
 msgid "Open menu"
 msgstr "Menü megnyitása"
 
+msgid "Opens the About dialog box."
+msgstr "Megnyitja a Névjegy párbeszédpanelt"
+
 msgid "Orange"
+msgstr ""
+
+msgid "Oriya"
+msgstr ""
+
+msgid "Oromo"
+msgstr ""
+
+msgid "Ossetian; Ossetic"
 msgstr ""
 
 msgid "Own Path to movie picons"
 msgstr "Saját elérési út a felvételi piconokhoz"
+
+msgid "PLAYBACK"
+msgstr ""
+
+msgid "Pali"
+msgstr ""
+
+msgid "Panjabi"
+msgstr ""
 
 msgid "Path to movie picons"
 msgstr "A felvételi piconok elérhetőségi útja"
@@ -1645,11 +1772,28 @@ msgstr "A felvételi piconok elérhetőségi útja"
 msgid "Percent (%)"
 msgstr "Százalék (%)"
 
+msgid ""
+"Percentage from which a movie counts as partially watched.\n"
+"The color of the progress display changes then."
+msgstr ""
+"Megadja, hogy a hány %-ék után jelezze, hogy a felvétel meg volt tekintve.\n"
+"A folyamatjelző sáv kékre változik"
+
+msgid ""
+"Percentage from which a movie counts as watched.\n"
+"The color of the progress display changes then."
+msgstr ""
+"Megadja, hogy a felvétel hány % után tekinthető megnézettnek.\n"
+"A folyamatjelző sáv zöldre változik"
+
 msgid "Performance"
 msgstr "Teljesítmény"
 
 msgid "Permanently delete all files in trashcan?"
 msgstr "Véglegesen törli az összes fájlt a kukákban?"
+
+msgid "Persian"
+msgstr ""
 
 msgid "Play All"
 msgstr "Az összes lejátszása"
@@ -1672,6 +1816,12 @@ msgstr "Véletlenszerű lejátszás az aktuális Lejátszási listáról"
 msgid "Play selected movie(s)"
 msgstr "A kiválasztott felvétel(ek) lejátszása"
 
+msgid "Play the selected recording in the MiniTV after the delay set below."
+msgstr "A film előnézetének megjelenítését lehet itt beállítani"
+
+msgid "Playback can be stopped with the EXIT button in addition to the STOP button."
+msgstr "A felvétel lejátszása az EXIT gombbal leállítható, a STOP gomb mellett"
+
 msgid "Playlist Options"
 msgstr "Lejátszási lista beállításai"
 
@@ -1690,14 +1840,20 @@ msgstr ""
 "\n"
 "Próbálja menteni a lejátszási listát egy másik névvel?"
 
+msgid "Plugin not found!"
+msgstr ""
+
+msgid "Polish"
+msgstr ""
+
 msgid "Portuguese"
 msgstr ""
 
 msgid "Position movie picons"
 msgstr "A felvételi piconok pozíciója"
 
-msgid "Preferred EPG language"
-msgstr "Az EPG műsorújság preferált nyelve"
+msgid "Prefer AC3 tracks when an audio track is selected automatically."
+msgstr "Először engedélyezze a lejátszás AC3 sávját"
 
 msgid "Preferred cover resolution (if possible):"
 msgstr "Preferált borító felbontás (ha lehetséges):"
@@ -1725,6 +1881,12 @@ msgstr "Nézési idő csökkenő (P-)"
 
 msgid "ProgressBar"
 msgstr "Folyamatjelző"
+
+msgid "Pushto"
+msgstr ""
+
+msgid "Quechua"
+msgstr ""
 
 msgid "REC"
 msgstr ""
@@ -1795,6 +1957,9 @@ msgstr "A kiválasztott felvétel(ek) átnevezése"
 msgid "Replace special chars in title"
 msgstr "Cserélje ki a speciális karaktereket a címben"
 
+msgid "Replace underscores and dots in titles with spaces."
+msgstr "Cserélje ki az aláhúzásokat és a pontokat a címekben szóközökkel"
+
 msgid "Reset marker from selected movie(s)"
 msgstr "A kiválasztott felvételen a jelölők alaphelyzetbe állítása"
 
@@ -1811,13 +1976,37 @@ msgstr "Lejátszás folytatása"
 msgid "Rewind finished movies before playing"
 msgstr "Felvétel készítés után tekerjen az elejére a lejátszás előtt"
 
+msgid "Romanian"
+msgstr ""
+
+msgid "Romansh"
+msgstr ""
+
+msgid "Rundi"
+msgstr ""
+
 msgid "Runtime:"
 msgstr "Futásidő:"
+
+msgid "Russian"
+msgstr ""
 
 msgid "SINGLE COVER-SEARCH"
 msgstr ""
 
 msgid "SKIN-SETTINGS"
+msgstr ""
+
+msgid "Samoan"
+msgstr ""
+
+msgid "Sango"
+msgstr ""
+
+msgid "Sanskrit"
+msgstr ""
+
+msgid "Sardinian"
 msgstr ""
 
 msgid "Save"
@@ -1831,6 +2020,11 @@ msgstr "Az aktuális lejátszási lista mentése"
 
 msgid "Save description to movie.txt file:"
 msgstr "A movie.txt fájl leírásának mentése:"
+
+msgid ""
+"Save title, description and length of the recordings in a file on the receiver.\n"
+"This way large directories, especially on network shares, open quickly even after a restart."
+msgstr ""
 
 msgid "Scan for DVD structures"
 msgstr "A DVD felépítésének beolvasása"
@@ -1847,8 +2041,16 @@ msgstr "A felvétel felépítésének beolvasása"
 msgid "Scan linked folders"
 msgstr "A linkelt mappák beolvasása"
 
+msgid "Scottish Gaelic"
+msgstr ""
+
 msgid "Search"
 msgstr "Keresés"
+
+msgid ""
+"Search .iso files for Blu-ray structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr "Vizsgálja meg a bluray struktúrákat a .iso fájlban"
 
 #, fuzzy
 msgid "Search Results per Search Site (without counting cover range):"
@@ -1856,6 +2058,23 @@ msgstr " (a borító számlálása nélkül)"
 
 msgid "Search Results per Search Site:"
 msgstr "Keresési találatok a(z) Keresés helyén:"
+
+msgid ""
+"Search directories for Blu-ray structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr "Vizsgálja meg a bluray struktúrákat"
+
+msgid ""
+"Search directories for DVD structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr ""
+"Tiltsa le a DVD struktúrák elemzését minden könyvtárban.\n"
+"Ezzel elkerülhető a (hálózati) diszkek nemkívánatos ébresztése"
+
+msgid ""
+"Search directories for movie structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr "A felvétel felépítésének beolvasása"
 
 msgid "Search filter for matching existing terms in the title:"
 msgstr "Keresési szűrő a meglévő kifejezésekhez a címben:"
@@ -1869,6 +2088,12 @@ msgstr "%s keresése"
 
 msgid "Searching..."
 msgstr "Keresés..."
+
+msgid "Second audio language to be selected, if available."
+msgstr "A második audió csatorna, amelyet ki kell választani, ha elérhető"
+
+msgid "Second subtitle language to be selected, if available."
+msgstr "A második nyelv, amelyet ki lehet választani, ha rendelkezésre áll a feliratokhoz"
 
 msgid "Secondary playback audio language"
 msgstr "Másodlagos audió lejátszási nyelv"
@@ -1885,11 +2110,101 @@ msgstr "Előre kihagyása"
 msgid "Select Location"
 msgstr "Válasszon helyet"
 
+msgid "Select in which situations the MiniTV is hidden."
+msgstr ""
+"A /etc/enigma2/emc-hide.cfg \"listában szereplő fájlok és könyvtárak elrejtése.\n"
+"E beállítás megváltoztatásához az Enigma2 újraindítása szükséges"
+
+msgid "Select the audio track automatically by the languages set below."
+msgstr "Aktiválja az audió csatorna automatikus kiválasztását"
+
+msgid "Select the background of the cover."
+msgstr "A borító hátterét lehet itt beállítani"
+
+msgid "Select the button that opens EMC."
+msgstr "Állítsa be, hogy az EMC milyen gombbal induljon el"
+
+msgid "Select the directory for the debug log file."
+msgstr "Válassza ki a hibakeresési könyvtárat a naplófájlhoz"
+
+msgid "Select the format of the date shown for each recording in the movie list, or hide the date."
+msgstr "Válassza ki a dátum és az idő formátumát, amely a fájloknál fog megjelenni"
+
+#, fuzzy
+msgid ""
+"Select the layout of the original EMC skin.\n"
+"EMC has to be reopened afterwards."
+msgstr "Az eredeti EMC kinézet van használva (újraindítás szükséges)"
+
+msgid "Select the sort order of the movie list when EMC is started."
+msgstr "Az EMC indulásakor a következő rendezési móddal induljon"
+
+msgid "Select the subtitles automatically by the languages set below."
+msgstr "Aktiválhatja a feliratnyelvek automatikus kiválasztását"
+
+msgid "Select what the bouquet buttons do in the movie list: jump to the beginning or end of the list, skip a number of entries or change the folder."
+msgstr "A csatornacsomag gombok viselkedésének beállítása"
+
+msgid "Select what the receiver does automatically once a day."
+msgstr "A napi automatikus indítás beállításai"
+
+msgid ""
+"Select when EMC checks for dead links.\n"
+"Fewer checks help to keep external disks in standby, but files that no longer exist may still be shown."
+msgstr "Halott linkek ellenőrzése"
+
+msgid "Select where the picons are shown."
+msgstr "A felvételi piconok pozíciója"
+
+msgid "Select whether number, size or description of the directories and the trashcan are aligned left, centered or right."
+msgstr "Vízszintes igazítás a számlálóhoz/mérethez"
+
+msgid "Select whether the date is aligned left, centered or right."
+msgstr "A dátum vízszintes igazítása"
+
+msgid "Select which bookmarks are shown in the movie list."
+msgstr "Könyvjelzők megjelenítése a felvételek listájában"
+
+msgid "Serbian"
+msgstr ""
+
 msgid "Set path to save the folder Cover:"
 msgstr "A borító mappa elmentési útvonalának beállítása:"
 
 msgid "Set permanent sort"
 msgstr "Állítsa be az állandó rendezést"
+
+msgid ""
+"Set the path of the trashcan.\n"
+"If the trashcan is enabled, deleted files are moved to this directory."
+msgstr ""
+"Állítsa be a kuka elérési útvonalát.\n"
+"A [törlés] gomb megnyomásával a felvételeket az aktivált kukába helyezi ahelyett, hogy azonnal törölné a fájlokat"
+
+msgid "Set the path of your 'Movie home' directory."
+msgstr "Állítsa be a 'Felvételek helyének' elérési útját"
+
+msgid "Set the path where the picons are stored."
+msgstr "A felvételi piconok elérhetőségi útja"
+
+msgid "Sets the default color for partially watched movies."
+msgstr ""
+
+#, fuzzy
+msgid "Sets the default color for running recordings."
+msgstr ""
+"Egy másik készülékről lehet felvételeket indítani.\n"
+"Ez a felvétel egy speciális ikont kap"
+
+msgid "Sets the default color for the highlighted movie."
+msgstr ""
+
+msgid "Sets the default color for unwatched movies."
+msgstr ""
+
+#, fuzzy
+msgid "Sets the default color for watched movies."
+msgstr "Válassza ki a dátum és az idő formátumát, amely a fájloknál fog megjelenni"
 
 msgid "Settings have been Saved."
 msgstr "A beállítások elmentve."
@@ -1899,6 +2214,9 @@ msgstr "Beállítások"
 
 msgid "Setup open"
 msgstr "A beállítás megnyílik"
+
+msgid "Shona"
+msgstr ""
 
 msgid "Short watching percent"
 msgstr "Meg volt tekintve (%)"
@@ -1931,9 +2249,37 @@ msgstr "Mutassa az útvonalat, ha a kiterjesztett leírás elérhető"
 msgid "Show VLC directory"
 msgstr "A VLC könyvtár megjelenítése"
 
+msgid "Show a VLC directory if the VLC player plugin is installed."
+msgstr "A VLC könyvtár megjelenítése vagy elrejtése, ha a VlcPlayerExtended Plugin telepítve van"
+
+msgid "Show a default cover if no cover is available."
+msgstr "A hátsó borító megjelenítése"
+
+msgid "Show a matching icon in front of each recording in the movie list."
+msgstr "A megfelelő ikon megjelenik a felvételi listában"
+
+msgid "Show a message whether a file could be added to the playlist or not."
+msgstr "Üzenet megjelenítése, ha a fájl hozzáadódik a lejátszási listához"
+
+msgid ""
+"Show a virtual directory with the latest recordings in 'Movie home'.\n"
+"It also contains the recordings from the subdirectories of 'Movie home'."
+msgstr ""
+"Megjelenítsen egy virtuális mappát a 'Felvételek helye' könyvtárában a legfrissebb felvételek listájával. A 'Felvételek helye' alkönyvtárából is.\n"
+"(Csak egy oldal)"
+
+msgid "Show an arrow for symlinks."
+msgstr "Mutassa a Link jelölőt"
+
+msgid "Show an icon instead of the text as long as the number of files and/or the used disk space of a directory are not known yet."
+msgstr "Az ikon mutatja az eredetileg ismeretlen számot / méretet"
+
 #, fuzzy
 msgid "Show audio metadata"
 msgstr "Audió metaadatok megjelenítése"
+
+msgid "Show covers if available."
+msgstr "Szeretné megjeleníteni a Borítót"
 
 msgid "Show current Playlist"
 msgstr "Az aktuális lejátszási lista megjelenítése"
@@ -1956,8 +2302,16 @@ msgstr "Esemény információ megjelenítése"
 msgid "Show experimental options"
 msgstr "A kísérleti beállítások megjelenítése"
 
+msgid "Show experimental options that prevent devices (hard disks, NAS) from being woken up."
+msgstr "A kísérleti beállítások megjelenítése"
+
 msgid "Show fallback cover"
 msgstr "A hátsó borító megjelenítése"
+
+msgid ""
+"Show how much of a recording was watched, as a progress bar or in percent.\n"
+"With 'Movie Color' the progress is only shown by the color of the icon and the text."
+msgstr "A felvételi listában a felvétel lejátszási folyamatjelzését lehet beállítani, kiválasztani"
 
 msgid "Show info at the bottom"
 msgstr ""
@@ -1989,6 +2343,32 @@ msgstr "A film előnézetének megjelenítése"
 msgid "Show movie progress"
 msgstr "A felvétel lejátszási folyamatjelzőjének mutatása"
 
+msgid ""
+"Show or hide EMC in the extensions menu.\n"
+"The extensions menu is normally opened with the blue button."
+msgstr ""
+"Az EMC megjelenítése vagy elrejtése a bővítmények menüben.\n"
+"A bővítmények menüje normális esetben a [KÉK] gomb megnyomásával érhető el"
+
+#, fuzzy
+msgid "Show or hide EMC in the main menu."
+msgstr ""
+"Az EMC megjelenítése vagy elrejtése a bővítmények menüben.\n"
+"A bővítmények menüje normális esetben a [KÉK] gomb megnyomásával érhető el"
+
+msgid "Show or hide directories in the movie list."
+msgstr "Könyvtárak megjelenítése vagy elrejtése a felvételi listában"
+
+msgid "Show or hide symlinks in the movie list."
+msgstr "Szimbolikus linkek megjelenítése"
+
+msgid ""
+"Show or hide the EMC setup in the extensions menu.\n"
+"The extensions menu is normally opened with the blue button."
+msgstr ""
+"Az EMC konfiguráció megjelenítése vagy elrejtése a bővítmények menüben.\n"
+"A bővítmények menüje normális esetben a [KÉK] gomb megnyomásával érhető el"
+
 msgid "Show plugin config in extensions menu"
 msgstr "Az EMC beállításainak megjelenítése a Bővítmények menüben"
 
@@ -1997,6 +2377,38 @@ msgstr "Mutassa a felvétel valós hosszát"
 
 msgid "Show symlinks"
 msgstr "Szimbolikus linkek megjelenítése"
+
+msgid "Show the actual length of recordings that are still running."
+msgstr "Mutassa a felvétel valós hosszát a felvétel közben"
+
+msgid "Show the message 'Reading directory...' while a directory is being read."
+msgstr "A \"Könyvtár olvasása...\" üzenet megjelenítése a felvételi lista olvasása közben"
+
+#, fuzzy
+msgid "Show the metadata (tags) of audio files in the movie list."
+msgstr "Mutassa az audió metaadatait (kinézet változás szükséges)"
+
+msgid "Show the number of recordings and/or the used disk space of the directories."
+msgstr "Megjeleníti a felvételek mennyiségét és/vagy azt, hogy mennyi lemezterületet használnak"
+
+msgid "Show the number of recordings and/or the used disk space of the trashcan."
+msgstr "Megjeleníti a mennyiséget és/vagy hogy mennyi tárhelyet használ a kukában. Darabszám, GB"
+
+msgid "Show the path if no extended description is available."
+msgstr "Mutassa az útvonalat, ha a kiterjesztett leírás elérhető"
+
+msgid "Show the picon of the channel next to the movie title."
+msgstr "A felvételi piconok megjelenítése"
+
+msgid "Show the size of the selected directory in the info area of the skin."
+msgstr "A könyvtár méretének megjelenítése a kinézetben (Skin)"
+
+msgid ""
+"Show the trashcan directory in the movie list.\n"
+"(The trashcan can always be opened with the EMC menu, even if it is hidden.)"
+msgstr ""
+"A Kuka könyvtárának a megjelenítése.\n"
+"Mikor rejtve van, akkor a Kukához az EMC-n kívül tudsz hozzáférni (Menü beállítások között)"
 
 msgid "Show trashcan directory"
 msgstr "A Kuka könyvtárának a megjelenítése"
@@ -2010,11 +2422,20 @@ msgstr "Összes keverése"
 msgid "Shuffle All starting"
 msgstr "Véletlenszerű lejátszás kezdődik"
 
+msgid "Sichuan Yi"
+msgstr ""
+
+msgid "Sindhi"
+msgstr ""
+
 msgid "Single Search:"
 msgstr "Egyetlen keresés:"
 
 msgid "Single search"
 msgstr "Egyetlen keresés"
+
+msgid "Sinhalese"
+msgstr ""
 
 msgid "Skip"
 msgstr "Kihagy"
@@ -2025,6 +2446,15 @@ msgid ""
 msgstr ""
 "A felvétel elhagyása, a fájl nem létezik.\n"
 "\n"
+
+msgid "Slovak"
+msgstr ""
+
+msgid "Slovenian"
+msgstr ""
+
+msgid "Somali"
+msgstr ""
 
 msgid "Some settings changes require GUI restart to take effect."
 msgstr "Bizonyos beállítások módosításához szükség van a GUI újra indítására."
@@ -2037,6 +2467,12 @@ msgstr "Rendezés beállítása"
 
 msgid "Sort Order"
 msgstr "Sorrend"
+
+msgid "Sotho, Southern"
+msgstr ""
+
+msgid "South Ndebele"
+msgstr ""
 
 msgid "Spanish"
 msgstr ""
@@ -2063,8 +2499,20 @@ msgstr "Lejátszás leállítása"
 msgid "Style for original EMC-skin (needs reopen)"
 msgstr "Az eredeti EMC kinézet van használva (újraindítás szükséges)"
 
+msgid "Sundanese"
+msgstr ""
+
 msgid "Suppress scan in selected folders"
 msgstr "Szüntesse meg a szkennelést a kiválasztott mappákban"
+
+msgid "Swahili"
+msgstr ""
+
+msgid "Swati"
+msgstr ""
+
+msgid "Swedish"
+msgstr ""
 
 msgid "TMBD Info"
 msgstr "TMBD Info"
@@ -2084,11 +2532,38 @@ msgstr "TV műsorok"
 msgid "TV-button"
 msgstr "TV gomb"
 
+msgid "Tagalog"
+msgstr ""
+
+msgid "Tahitian"
+msgstr ""
+
+msgid "Tajik"
+msgstr ""
+
+msgid "Tamil"
+msgstr ""
+
+msgid "Tatar"
+msgstr ""
+
+msgid "Telugu"
+msgstr ""
+
 msgid "Tertiary playback audio language"
 msgstr "Harmadlagos audió lejátszási nyelv"
 
 msgid "Tertiary playback subtitle language"
 msgstr "Harmadlagos feliratnyelv a lejátszáshoz"
+
+msgid "Text shown for a directory as long as the number of files and the used disk space are not known yet."
+msgstr "A szöveg mutatja az eredetileg ismeretlen számlálót és méretet"
+
+msgid "Text shown for a directory as long as the number of files is not known yet."
+msgstr "A szöveg mutatja az eredetileg ismeretlen fájlszámot"
+
+msgid "Text shown for a directory as long as the used disk space is not known yet."
+msgstr "A szöveg mutatja az eredetileg ismeretlen könyvtár méretét"
 
 msgid "Text shown for initially unknown count and size"
 msgstr "A szöveg mutatja az eredetileg ismeretlen számlálót és méretet"
@@ -2099,9 +2574,32 @@ msgstr "A szöveg mutatja az eredetileg ismeretlen könyvtár méretét"
 msgid "Text shown for initially unknown file count"
 msgstr "A szöveg mutatja az eredetileg ismeretlen fájlszámot"
 
+msgid "Thai"
+msgstr ""
+
+msgid ""
+"The current position is saved as a marker every time playback is stopped.\n"
+"Later you can jump to these markers with the < and > buttons, independent of the resume function."
+msgstr ""
+"Ezzel az opcióval a lejátszás leállításakor minden egyes pozícióban egy jelölő kerül rögzítésre.\n"
+"A lejátszás újraindításakor a <> gombok segítségével oda ugorhat erre a pozícióra (a folytatás funkciótól függetlenül)"
+
+msgid "The directories listed in '/etc/enigma2/emc-topdir.cfg' are shown at the beginning of the movie list."
+msgstr "Konfigurált könyvtárak a felvételi lista tetején"
+
 #, python-format
 msgid "The directory %s is already locked. Do you want to unlock it and all its subfolders?"
 msgstr "A(z) %s könyvtár már lezárva van. Szeretné kinyitni azt és az összes almappáját?"
+
+msgid ""
+"The directory is read again every time EMC is opened.\n"
+"(Otherwise the list from the last time is shown.)"
+msgstr ""
+"A felvételi lista az EMC minden indításával újra töltődik, frissül.\n"
+"(Ellenkező esetben a felvételi lista az átmeneti tárból (cache) a második indításra frissül)"
+
+msgid "The file extension (file format) is appended to the title."
+msgstr "A fájl kiterjesztése (fájlformátum) hozzá lesz adva a címhez"
 
 #, python-format
 msgid ""
@@ -2117,11 +2615,71 @@ msgstr ""
 "\n"
 "%s"
 
+msgid "The movie preview starts this number of seconds before the last playback position."
+msgstr "A felvétel előnézetének elcsúsztatása másodpercekben. Az utolsó nézési pozíció előtt ennyivel mutassa az előnézetet"
+
+msgid "The receiver is put into standby after an automatic restart."
+msgstr "A készenléti állapot kényszerítése az újraindítást követőn legyen-e"
+
+msgid ""
+"The recording is hidden from the movie list while it is being deleted.\n"
+"(It is deleted in the background in any case.)"
+msgstr ""
+"A felvétel törlése közben a felvételi lista el lesz rejtve.\n"
+"(A törlési művelet végrehajtása a háttérben történik)"
+
+msgid ""
+"The recording is hidden from the movie list while it is being moved.\n"
+"(It is moved in the background in any case.)"
+msgstr ""
+"A felvétel áthelyezése közben a felvételi lista el lesz rejtve.\n"
+"(A törlési művelet végrehajtása a háttérben történik)"
+
+msgid "The size of the directories listed in '/etc/enigma2/emc-noscan.cfg' is not determined automatically."
+msgstr "Ne vegye figyelembe a könyvtárak méretét az emc-noscan.cfg fájlból"
+
+msgid ""
+"The title is loaded from the .eit file if available, otherwise it is taken from the file name.\n"
+"(If .meta and .eit are enabled, the .meta file is read first.)"
+msgstr ""
+"A címek betöltésre kerülnek a .eit-ből, ha rendelkezésre állnak.\n"
+"Ellenkező esetben a cím a fájlnévből lesz kinyerve.\n"
+"(Ha a .meta és .eit aktiválva, a .meta lesz először olvasva)"
+
+msgid ""
+"The title is loaded from the .meta file if available, otherwise it is taken from the file name.\n"
+"(If .meta and .eit are enabled, the .meta file is read first.)"
+msgstr ""
+"Titles will be loaded from the .meta if availiable.\n"
+"Otherwise the title will be extracted from the filename.\n"
+"(Is .meta and .eit activatetd, the .meta will be read first.)"
+
+msgid "Third audio language to be selected, if available."
+msgstr "A harmadik audió csatorna, amelyet ki kell választani, ha elérhető"
+
+msgid "Third subtitle language to be selected, if available."
+msgstr "A harmadik nyelv, amelyet ki lehet választani, ha rendelkezésre áll a feliratokhoz"
+
 msgid "This element belongs to a locked folder and cannot be deleted!"
 msgstr "Ez az elem zárolt mappához tartozik, és nem törölhető!"
 
 msgid "This folder is locked or contains a locked subfolder, unlock it first!"
 msgstr "Ez a mappa zárolva van, vagy zárolt almappát tartalmaz, először szüntesse meg a zárolást!"
+
+msgid "Tibetan"
+msgstr ""
+
+msgid "Tigrinya"
+msgstr ""
+
+msgid "Time between two repetitions while a button is held down."
+msgstr "A gomb újra lenyomási sebessége a gomb megnyomásakor."
+
+msgid "Time of day when the old files in the trashcan are deleted."
+msgstr "A beállított időben  törlésre kerülnek a Kukában elhelyezett fájlok"
+
+msgid "Time until the repetition starts when a button is held down."
+msgstr "A gomb megnyomásakor a gomb újbóli megnyomásáig eltelt idő."
 
 msgid "Title"
 msgstr "Cím"
@@ -2134,6 +2692,9 @@ msgstr "Csatorna kiválasztás váltása"
 
 msgid "Toggle viewed / not viewed"
 msgstr "A megtekintett/nem látott nézet váltása"
+
+msgid "Tonga (Tonga Islands)"
+msgstr ""
 
 msgid "Total"
 msgstr "Összesen"
@@ -2160,11 +2721,46 @@ msgstr "Megpróbálja betölteni a címeket a .eit fájlokból"
 msgid "Try to load titles from .meta files"
 msgstr "Megpróbálja betölteni a címeket a .meta fájlokból"
 
+msgid "Tsonga"
+msgstr ""
+
+msgid "Tswana"
+msgstr ""
+
+msgid "Turkish"
+msgstr ""
+
+msgid "Turkmen"
+msgstr ""
+
+msgid "Twi"
+msgstr ""
+
 msgid "UNKNOWN"
 msgstr "ISMERETLEN"
 
+msgid "Uighur"
+msgstr ""
+
+msgid "Ukrainian"
+msgstr ""
+
+msgid "Unable to load movie information. Please try again later."
+msgstr ""
+
+msgid "Undetermined"
+msgstr ""
+
 msgid "Up"
 msgstr "Fel"
+
+msgid "Urdu"
+msgstr ""
+
+msgid ""
+"Use a trashcan. Deleted files are moved to the trashcan directory first.\n"
+"Without the trashcan files are deleted immediately after a confirmation."
+msgstr "Engedélyezze a kuka funkciót. Ha engedélyezve van, akkor a törléskor az összes fájl először a kuka könyvtárába kerül"
 
 msgid "Use cache for files and directories"
 msgstr "Gyorsítótár (cache) fájlok és könyvtárak használata"
@@ -2172,11 +2768,32 @@ msgstr "Gyorsítótár (cache) fájlok és könyvtárak használata"
 msgid "Use original EMC-skin (needs reopen)"
 msgstr "Az eredeti EMC kinézet van használva (újraindítás szükséges)"
 
+msgid ""
+"Use the look of the movie list from the active skin if available (only <widget name=\"list\">).\n"
+"Otherwise the settings of the EMC setup are used."
+msgstr ""
+"A Felvétel listázó vizuális megjelenítése kinézete változtatható (csak <widget name = \"list\">).\n"
+"Ellenkező esetben az EMC beállítása kerül alkalmazásra"
+
+msgid ""
+"Use the original EMC skin instead of the active skin.\n"
+"EMC has to be reopened afterwards."
+msgstr "Az eredeti EMC kinézet van használva (újraindítás szükséges)"
+
+msgid "Use your own path for the picons."
+msgstr "Saját elérési út a felvételi piconokhoz"
+
+msgid "Uzbek"
+msgstr ""
+
 msgid "VLC"
 msgstr "VLC"
 
 msgid "VLC Server not reachable"
 msgstr "A VLC szerver nem érhető el"
+
+msgid "VLC servers"
+msgstr ""
 
 msgid "VLC-Dir"
 msgstr "VLC-Dir"
@@ -2184,8 +2801,17 @@ msgstr "VLC-Dir"
 msgid "VLC-Server"
 msgstr "VLC-Server"
 
+msgid "Venda"
+msgstr ""
+
 msgid "Video-button"
 msgstr "Videó gomb"
+
+msgid "Vietnamese"
+msgstr ""
+
+msgid "Volapük"
+msgstr ""
 
 msgid "Vote:"
 msgstr "Szavazás:"
@@ -2217,13 +2843,45 @@ msgstr "YYYY/MM/DD HH:MM"
 msgid "Wake device when entering dir from emc-noscan.cfg"
 msgstr "A készülék felébresztése az emc-noscan.cfg fájl olvasásakor"
 
+msgid "Wake up the device when a directory listed in '/etc/enigma2/emc-noscan.cfg' is entered."
+msgstr "A készülék felébresztése az emc-noscan.cfg fájl olvasásakor"
+
+msgid "Walloon"
+msgstr ""
+
 msgid "Week"
 msgstr "Hét"
 
 msgid "Weeks"
 msgstr "Hetek"
 
+msgid "Welsh"
+msgstr ""
+
+msgid "Western Frisian"
+msgstr ""
+
+msgid ""
+"When a recording has been played to the end, the EMC movie list is shown again.\n"
+"(Otherwise you return to live TV.)"
+msgstr ""
+"Ha a lejátszás véget ér, a felvételi lista frissül és ismét megjelenik.\n"
+"(Ellenkező esetben a TV adás ismét aktív lesz)"
+
+msgid ""
+"When playback is stopped, the EMC movie list is shown again.\n"
+"(Otherwise you return to live TV.)"
+msgstr ""
+"Ha a lejátszás leáll, frissül és ismét megjelenik a felvételi lista .\n"
+"(Ellenkező esetben a TV adás ismét aktív lesz)"
+
 msgid "White"
+msgstr ""
+
+msgid "Wolof"
+msgstr ""
+
+msgid "Xhosa"
 msgstr ""
 
 msgid "YYYY/MM/DD"
@@ -2249,6 +2907,12 @@ msgstr "Igen, üzenettel"
 
 msgid "Yes, without Message"
 msgstr "Igen, üzenet nélkül"
+
+msgid "Yiddish"
+msgstr ""
+
+msgid "Yoruba"
+msgstr ""
 
 msgid ""
 "Your Box is about to go into DeepStandby, continue?\n"
@@ -2281,6 +2945,12 @@ msgstr ""
 msgid "Zap to channel after record EOF"
 msgstr "Felvételt követően a TV csatornára váltás"
 
+msgid "Zhuang"
+msgstr ""
+
+msgid "Zulu"
+msgstr ""
+
 msgid "after reload list"
 msgstr "a lista újra töltésé után"
 
@@ -2304,6 +2974,11 @@ msgstr "az automatikus indítás ablak kezdése"
 
 msgid "auto-start window end"
 msgstr "az automatikus indítás ablak befejezése"
+
+msgid ""
+"by\n"
+"Coolman, betonme, Swiss-MAD & the many other volunteers."
+msgstr ""
 
 msgid "center"
 msgstr "középre"
@@ -2379,6 +3054,9 @@ msgstr "ki"
 
 msgid "only initially"
 msgstr "csak eredetileg"
+
+msgid "or"
+msgstr ""
 
 msgid "overall"
 msgstr "összefoglaló"

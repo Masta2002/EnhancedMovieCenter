@@ -1,8 +1,9 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: EMC\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-03-12 09:04+0100\n"
+"POT-Creation-Date: 2026-12-31 15:31+0100\n"
 "PO-Revision-Date: 2016-05-08 15:10+0200\n"
 "Last-Translator: neoatomic <neoatomic@users.noreply.github.com>\n"
 "Language-Team: \n"
@@ -10,10 +11,10 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 1.8.7\n"
-"X-Poedit-KeywordsList: _;gettext;gettext_noop;_()\n"
-"X-Poedit-Basepath: ..\n"
 "Plural-Forms: nplurals=3; plural=(n==1?0:(((n%100>19)||((n%100==0)&&(n!=0)))?2:1));\n"
+"X-Generator: Poedit 1.8.7\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: _;gettext;gettext_noop;_()\n"
 "X-Poedit-SearchPath-0: src\n"
 
 msgid " Deleting remotely recorded and it will display an rec-error dialog on the other DB."
@@ -67,6 +68,15 @@ msgstr "(Arată meniul DVD audio)"
 msgid "*** Multiselection active ***"
 msgstr "*** Multiselection activ ***"
 
+msgid "-- CUT --"
+msgstr ""
+
+msgid "-- REC --"
+msgstr ""
+
+msgid "-- rec --"
+msgstr ""
+
 #, fuzzy
 msgid ".../foldername.jpg"
 msgstr "NumeFolder:"
@@ -76,6 +86,37 @@ msgstr ""
 
 msgid ".../foldername/foldername.jpg"
 msgstr ""
+
+#, fuzzy
+msgid "A recording that was already watched to the end is played from the beginning the next time."
+msgstr "Rewind terminat filme înainte de a juca"
+
+#, fuzzy
+msgid "A selection of functions can be assigned to the blue button (long press)."
+msgstr "Functia  Long Blue"
+
+#, fuzzy
+msgid "A selection of functions can be assigned to the blue button."
+msgstr "Functia buton Blue"
+
+msgid "A selection of functions can be assigned to the info button (long press)."
+msgstr "Help LongInfo"
+
+#, fuzzy
+msgid "A selection of functions can be assigned to the red button (long press)."
+msgstr "Functia buton Long Red"
+
+#, fuzzy
+msgid "A selection of functions can be assigned to the red button."
+msgstr "Functia buton Red"
+
+#, fuzzy
+msgid "A selection of functions can be assigned to the yellow button (long press)."
+msgstr "Long galben lung"
+
+#, fuzzy
+msgid "A selection of functions can be assigned to the yellow button."
+msgstr "Functia buton Yellow"
 
 msgid ""
 "ATTENTION\n"
@@ -95,6 +136,9 @@ msgstr ""
 msgid "AUTOSTART"
 msgstr ""
 
+msgid "Abkhazian"
+msgstr ""
+
 msgid "About"
 msgstr "Despre"
 
@@ -110,11 +154,31 @@ msgstr ""
 msgid "Add to current Playlist"
 msgstr ""
 
+msgid "Afar"
+msgstr ""
+
+msgid "Afrikaans"
+msgstr ""
+
 msgid "After file OPs only re-scan affected dirs"
 msgstr ""
 
+msgid "After file operations only the directories that were affected are scanned again."
+msgstr ""
+
+msgid ""
+"After selecting an entry with the VIDEO/PVR button the cursor moves in the direction specified here.\n"
+"With 'up/down' the cursor follows the last direction used."
+msgstr "Help predictie miscare"
+
 msgid "Age of finished movies in movie folder (days)"
 msgstr "Varsta filmelor din director"
+
+msgid "Akan"
+msgstr ""
+
+msgid "Albanian"
+msgstr ""
 
 msgid "Album:"
 msgstr ""
@@ -155,13 +219,40 @@ msgstr ""
 msgid "Alpha sort meta date newest"
 msgstr ""
 
+#, fuzzy
+msgid ""
+"Also search linked directories (symlinks) for media structures (e.g. DVD).\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr "scan_linked"
+
 msgid "Always save current Playlist"
 msgstr ""
 
 msgid "Always save last played progress as marker"
 msgstr "Salveaza ultima pozitie drept marker"
 
+msgid "Amharic"
+msgstr ""
+
+msgid "Arabic"
+msgstr ""
+
+msgid "Aragonese"
+msgstr ""
+
+msgid "Armenian"
+msgstr ""
+
 msgid "Artist:"
+msgstr ""
+
+#, fuzzy
+msgid ""
+"Ask for confirmation before files are moved to the trashcan.\n"
+"Deleting files permanently always requires a confirmation."
+msgstr "Validare Delete"
+
+msgid "Assamese"
 msgstr ""
 
 msgid "Automatic timers list cleaning"
@@ -169,6 +260,46 @@ msgstr "Curatare automata timere"
 
 msgid "Available plugins menu"
 msgstr "Meniul plugin-uri disponibile"
+
+msgid "Avaric"
+msgstr ""
+
+msgid "Avestan"
+msgstr ""
+
+msgid "Avoid file operations in the directories listed in '/etc/enigma2/emc-noscan.cfg' while the device is in standby."
+msgstr ""
+
+msgid "Aymara"
+msgstr ""
+
+msgid "Azerbaijani"
+msgstr ""
+
+msgid "Bambara"
+msgstr ""
+
+msgid "Bashkir"
+msgstr ""
+
+msgid "Basque"
+msgstr ""
+
+#, fuzzy
+msgid "Begin of the time window for the automatic restart."
+msgstr "auto-start fereastra începe"
+
+msgid "Belarusian"
+msgstr ""
+
+msgid "Bengali"
+msgstr ""
+
+msgid "Bihari"
+msgstr ""
+
+msgid "Bislama"
+msgstr ""
 
 msgid "Black"
 msgstr ""
@@ -179,11 +310,23 @@ msgstr "Funcţie butonu albastru"
 msgid "Bookmark"
 msgstr "Marcaj"
 
+msgid "Bosnian"
+msgstr ""
+
 msgid "Both"
 msgstr "Ambele"
 
 msgid "Bouquet buttons behaviour"
 msgstr "Comportamentul butonului buchet"
+
+msgid "Breton"
+msgstr ""
+
+msgid "Bulgarian"
+msgstr ""
+
+msgid "Burmese"
+msgstr ""
 
 msgid "Button disabled"
 msgstr "Buton dezactivat"
@@ -197,10 +340,20 @@ msgstr "CSFD"
 msgid "CSFD Info"
 msgstr "Informatii CSFD"
 
-msgid "Can not save "
+msgid "Cache recording information (useful for network shares)"
 msgstr ""
 
-msgid "Can not save Cover in "
+#, python-format
+msgid ""
+"Can not save %(file)s !\n"
+" Save Cover now in %(path)s ?"
+msgstr ""
+
+#, python-format
+msgid ""
+"Can not save Cover in %s !\n"
+"\n"
+" Now you can select another folder to save the Cover."
 msgstr ""
 
 msgid "Can not save current Playlist!"
@@ -227,6 +380,12 @@ msgstr "Anulare"
 msgid "Cannot delete the parent directory."
 msgstr "Directorul tata nu poate fi sters"
 
+msgid "Catalan"
+msgstr ""
+
+msgid "Chamorro"
+msgstr ""
+
 msgid "Change File/Moviename and/or Description"
 msgstr "Schimbare fișiere / Moviename și / sau descriere"
 
@@ -245,7 +404,16 @@ msgstr "Cap."
 msgid "Chapter"
 msgstr "Capitol"
 
+msgid "Chechen"
+msgstr ""
+
 msgid "Check for dead links"
+msgstr ""
+
+msgid "Chichewa; Nyanja"
+msgstr ""
+
+msgid "Chinese"
 msgstr ""
 
 msgid "Choose Directory:"
@@ -265,6 +433,12 @@ msgstr "Alege plugin"
 
 msgid "Choose script"
 msgstr "Alege script"
+
+msgid "Church Slavic"
+msgstr ""
+
+msgid "Chuvash"
+msgstr ""
 
 msgid "Close EMC"
 msgstr "Închide EMC"
@@ -289,6 +463,12 @@ msgstr ""
 
 msgid "Copy file(s):"
 msgstr "Copiaza fisiere :"
+
+msgid "Cornish"
+msgstr ""
+
+msgid "Corsican"
+msgstr ""
 
 #, python-format
 msgid ""
@@ -333,6 +513,12 @@ msgstr "Creaza un link"
 msgid "Creating Search List.."
 msgstr "Creare lista de căutare..."
 
+msgid "Cree"
+msgstr ""
+
+msgid "Croatian"
+msgstr ""
+
 msgid "Current Playlist saved successfully!"
 msgstr ""
 
@@ -366,8 +552,14 @@ msgstr ""
 msgid "DVD / BLU-RAY / FOLDERS"
 msgstr ""
 
+msgid "DVD Menu"
+msgstr ""
+
 msgid "Daily cleanup time"
 msgstr "Ora zilnica de curatare"
+
+msgid "Danish"
+msgstr ""
 
 msgid "Dark green"
 msgstr ""
@@ -440,6 +632,24 @@ msgstr "Ordine de sortare implicita"
 msgid "Default sort mode"
 msgstr "Ordine de sortare implicita"
 
+#, fuzzy
+msgid ""
+"Delay before the cover is shown.\n"
+"This way covers are not loaded while you are scrolling through the movie list."
+msgstr "Cover întârziere în ms"
+
+#, fuzzy
+msgid ""
+"Delay before the description is shown in the movie list.\n"
+"(Speeds up scrolling with the up/down buttons, because the description is only loaded after this delay.)"
+msgstr "Description întârziere actualizare domeniu"
+
+#, fuzzy
+msgid ""
+"Delay before the movie preview starts.\n"
+"This way the preview does not start while you are scrolling through the movie list, and a cover can be shown first."
+msgstr "Movie întârziere previzualizare în ms"
+
 msgid "Delete"
 msgstr "Șterge"
 
@@ -479,6 +689,16 @@ msgstr "Intarziere update camp descriptor"
 msgid "Description:"
 msgstr "Descriere:"
 
+#, fuzzy
+msgid ""
+"Detect recordings another receiver is making on a shared volume.\n"
+"These recordings are shown with their own icon."
+msgstr "Înregistrări de la distanță Enable"
+
+#, fuzzy
+msgid "Directories are sorted in between the movies instead of being shown at the beginning of the movie list."
+msgstr "Directoare Show în movielist"
+
 msgid "Directory"
 msgstr "Director"
 
@@ -504,8 +724,23 @@ msgstr ""
 msgid "Disable EMC"
 msgstr "Dezactivaţi EMC"
 
+#, fuzzy
+msgid ""
+"Disable EMC (the movie list) completely.\n"
+"Some functions like timer list cleaning, trashcan cleanup and auto-restart remain active in the background."
+msgstr "Dezactivare EMC"
+
 msgid "Display directory reading text"
 msgstr "Arata textul explicativ al directorului"
+
+msgid "Divehi"
+msgstr ""
+
+#, fuzzy
+msgid ""
+"Do not search the directories listed in '/etc/enigma2/emc-noscan.cfg' for media structures (e.g. DVD).\n"
+"This can avoid an unwanted wake-up of hard disks or network drives. Changing this setting requires a GUI restart!"
+msgstr "cfgscan_suppress"
 
 msgid ""
 "Do you really want to delete the cut file?\n"
@@ -549,12 +784,22 @@ msgstr "Descarca informatie film"
 msgid "Download Movie Information"
 msgstr "Descarca informatie film"
 
+#, fuzzy
+msgid "Download a cut list for the recording from Cutlist.at."
+msgstr "Download listă de tăieturi din Cutlist.at"
+
 msgid "Download cutlist from Cutlist.at"
 msgstr "Descarca cutlist"
 
 #, python-format
 msgid "Download: %s"
 msgstr "Download: %s"
+
+msgid "Dutch"
+msgstr ""
+
+msgid "Dzongkha"
+msgstr ""
 
 msgid "E2 Bookmark"
 msgstr "E2 Bookmark"
@@ -609,6 +854,11 @@ msgstr "EMC Trashcan Cleanup nu a reușit!"
 msgid "EMC always reload after open"
 msgstr "EMC se reincarca dupa open"
 
+msgid ""
+"EMC always starts in the 'Movie home' directory.\n"
+"Otherwise EMC opens the last used directory."
+msgstr "Help film la inceput"
+
 msgid "EMC output directory"
 msgstr "Director de iesire EMC"
 
@@ -653,14 +903,30 @@ msgstr "Activeaza afisarea auto-subtitling"
 msgid "Enable remote recordings"
 msgstr "Activeaza inregistrarile de la remote"
 
+#, fuzzy
+msgid ""
+"Enable the debug output of EMC. The log file is saved in the 'EMC output directory'.\n"
+"ONLY ENABLE THIS FOR TROUBLESHOOTING!"
+msgstr "Enable EMC ieșire depanare"
+
+#, fuzzy
+msgid "End of the time window for the automatic restart."
+msgstr "Sfârşitul de fereastra auto-start"
+
 msgid "English"
 msgstr "Engleza"
 
-msgid "Enter Name for Playlist"
-msgstr ""
-
 msgid "Enter name for new directory:"
 msgstr "Introdu numele noului director"
+
+msgid "Esperanto"
+msgstr ""
+
+msgid "Estonian"
+msgstr ""
+
+msgid "Ewe"
+msgstr ""
 
 msgid "Exist"
 msgstr "Exista"
@@ -673,11 +939,25 @@ msgstr "Exista: %s"
 msgid "F1-button"
 msgstr "Buton TV"
 
+msgid "Faroese"
+msgstr ""
+
+msgid "Fijian"
+msgstr ""
+
+#, python-format
+msgid "File %s already exists!"
+msgstr ""
+
 msgid "File added to current Playlist."
 msgstr ""
 
 msgid "File exists in current Playlist."
 msgstr ""
+
+#, fuzzy
+msgid "File name of the debug log file."
+msgstr "Debug nume fișier de ieșire"
 
 msgid "File not available."
 msgstr "File not available."
@@ -703,8 +983,23 @@ msgid ""
 "%s"
 msgstr ""
 
+#, fuzzy
+msgid "Finished timers are removed from the timer list automatically."
+msgstr "Cronometre Automatic listă de curățare"
+
 msgid "Finished watching percent"
 msgstr "Arata procentul pana la sfarsit"
+
+msgid "Finnish"
+msgstr ""
+
+#, fuzzy
+msgid "First audio language to be selected, if available."
+msgstr "Primary redare limbă audio"
+
+#, fuzzy
+msgid "First subtitle language to be selected, if available."
+msgstr "Redare Primary limbă de subtitrare"
 
 msgid "Foldername:"
 msgstr "NumeFolder:"
@@ -726,11 +1021,23 @@ msgstr ""
 msgid "French"
 msgstr ""
 
+msgid "Fulah"
+msgstr ""
+
 msgid "GENERAL"
+msgstr ""
+
+msgid "Galician"
+msgstr ""
+
+msgid "Ganda"
 msgstr ""
 
 msgid "Genre:"
 msgstr "Gen:"
+
+msgid "Georgian"
+msgstr ""
 
 msgid "German"
 msgstr "Germană"
@@ -742,429 +1049,32 @@ msgstr "Calea %s nu exista ... corectati"
 msgid "Go to trashcan"
 msgstr "Mergi la trashcan"
 
+msgid "Greek, Modern (1453-)"
+msgstr ""
+
 msgid "Green"
 msgstr ""
 
 msgid "Grey"
 msgstr ""
 
-msgid "HELP_About"
-msgstr "HELP_Despre"
-
-msgid "HELP_After file OPs only re-scan affected dirs"
+msgid "Guarani"
 msgstr ""
 
-msgid "HELP_Age of finished movies in movie folder (days)"
-msgstr "HELP_Age de filme finite din dosar film (zile)"
-
-msgid "HELP_Always save last played progress as marker"
-msgstr "HELP_Always cu excepția a jucat ultima progres ca să îi trimită"
-
-msgid "HELP_Automatic timers list cleaning"
-msgstr "Cronometre HELP_Automatic listă de curățare"
-
-msgid "HELP_Blue button function"
-msgstr "Functia buton HELP_Blue"
-
-msgid "HELP_Bouquet buttons behaviour"
-msgstr "HELP_Bouquet buton"
-
-#, fuzzy
-msgid "HELP_Check for dead links"
-msgstr "HELP_Cover întârziere în ms"
-
-msgid "HELP_Configure in etc/enigma2/emc-topdir.cfg"
-msgstr "Help etc/enigma2/emc-topdir.cfg"
-
-msgid "HELP_Cover background"
-msgstr "HELP_Cover fundal"
-
-msgid "HELP_Cover delay in ms"
-msgstr "HELP_Cover întârziere în ms"
-
-msgid "HELP_Cursor predictive move after selection"
-msgstr "Help predictie miscare"
-
-msgid "HELP_Daily auto-start"
-msgstr "HELP_Daily auto-start"
-
-msgid "HELP_Daily cleanup time"
-msgstr "HELP_Daily ora de curatire"
-
-msgid "HELP_Date format"
-msgstr "Format HELP_Date"
-
-msgid "HELP_Debug output file name"
-msgstr "HELP_Debug nume fișier de ieșire"
-
-msgid "HELP_Default color highlighted"
+msgid "Gujarati"
 msgstr ""
 
-msgid "HELP_Default color partially watched"
+msgid "Haitian Creole"
 msgstr ""
 
-#, fuzzy
-msgid "HELP_Default color recording"
-msgstr "Înregistrări de la distanță HELP_Enable"
-
-msgid "HELP_Default color unwatched"
+msgid "Hausa"
 msgstr ""
 
-#, fuzzy
-msgid "HELP_Default color watched"
-msgstr "Format HELP_Date"
-
-msgid "HELP_Delete validation"
-msgstr "Validare HELP_Delete"
-
-msgid "HELP_Description field update delay"
-msgstr "HELP_Description întârziere actualizare domeniu"
-
-msgid "HELP_Disable EMC"
-msgstr "HELP_Dezactivare EMC"
-
-msgid "HELP_Display directory reading text"
-msgstr "HELP_Display textului lectură director"
-
-msgid "HELP_Don't auto scan size of dirs from emc-noscan.cfg"
+msgid "Hebrew"
 msgstr ""
 
-msgid "HELP_Download cutlist from Cutlist.at"
-msgstr "HELP_Download listă de tăieturi din Cutlist.at"
-
-msgid "HELP_Dynamic trashcan"
-msgstr "HELP_Dynamic gunoi"
-
-msgid "HELP_EMC always reload after open"
-msgstr "HELP_EMC reîncărcați întotdeauna după deschis"
-
-msgid "HELP_EMC output directory"
-msgstr "Directorul de ieșire HELP_EMC"
-
-msgid "HELP_EMC path access limit"
-msgstr "Help limita cale EMC"
-
-msgid "HELP_EMC re-open list after Movie end"
-msgstr "HELP_EMC-re deschis listă după terminarea Film"
-
-msgid "HELP_EMC re-open list after STOP-press"
-msgstr "HELP_EMC re-deschis listă după STOP-press"
-
-msgid "HELP_Enable EMC debug output"
-msgstr "HELP_Enable EMC ieșire depanare"
-
-msgid "HELP_Enable daily trashcan cleanup"
-msgstr "HELP_Enable aleatorie trashcan zilnic"
-
-msgid "HELP_Enable playback AC3-track first"
+msgid "Herero"
 msgstr ""
-
-msgid "HELP_Enable playback auto-language selection"
-msgstr "Selecție HELP_Enable limba auto redare"
-
-msgid "HELP_Enable playback auto-subtitling"
-msgstr "HELP_Enable redare auto-subtitrare"
-
-msgid "HELP_Enable remote recordings"
-msgstr "Înregistrări de la distanță HELP_Enable"
-
-msgid "HELP_Fallback Cover"
-msgstr "HELP_Fallback coperta"
-
-msgid "HELP_Finished watching percent"
-msgstr "Help - Arata procentul pana la sfarsit"
-
-msgid "HELP_Force standby after auto-start"
-msgstr "HELP_Force aşteptare după auto-start"
-
-msgid "HELP_Hide movies being deleted"
-msgstr "Filme HELP_Hide fiind eliminat"
-
-msgid "HELP_Hide movies being moved"
-msgstr "Filme HELP_Hide deplasate"
-
-msgid "HELP_Horizontal alignment for count / size"
-msgstr ""
-
-msgid "HELP_Horizontal alignment for date"
-msgstr ""
-
-msgid "HELP_How many days files may remain in trashcan"
-msgstr "HELP_How multe fișiere zi poate rămâne în gunoi"
-
-msgid "HELP_Icon shown for initially unknown count / size"
-msgstr ""
-
-msgid "HELP_Jump to first mark when playing movie"
-msgstr "HELP_Jump la primul marcaj când redați un film"
-
-msgid "HELP_Key period value (50-900)"
-msgstr "Valoarea perioada HELP_Key (50-900)"
-
-msgid "HELP_Key repeat value (250-900)"
-msgstr "Valoarea repeta HELP_Key (250-900)"
-
-msgid "HELP_Latest Recordings directory limit"
-msgstr ""
-
-msgid "HELP_Latest Recordings directory use emc-noscan.cfg"
-msgstr ""
-
-msgid "HELP_Leave Movie with Exit"
-msgstr "HELP_Leave film cu Exit"
-
-msgid "HELP_Limit file operations in dirs from emc-noscan.cfg"
-msgstr ""
-
-msgid "HELP_List entries to skip"
-msgstr "HELP_List intrări de sărit"
-
-msgid "HELP_Listbox is skin able"
-msgstr "HELP_Listbox este capabil piele"
-
-msgid "HELP_Long Blue button function"
-msgstr "Functia  HELP_Long Blue"
-
-msgid "HELP_Long Red button function"
-msgstr "Functia buton HELP_Long Red"
-
-msgid "HELP_Long Yellow button function"
-msgstr "HELP_Long galben lung"
-
-msgid "HELP_LongInfo Button"
-msgstr "Help LongInfo"
-
-msgid "HELP_Mark new recordings with a star"
-msgstr "HELP_Mark noi înregistrări cu o stea"
-
-msgid "HELP_Minimum file cache limit"
-msgstr ""
-
-msgid "HELP_Move finished movies in trashcan"
-msgstr "HELP_Move terminat filme în gunoi"
-
-msgid "HELP_Movie home at start"
-msgstr "Help film la inceput"
-
-msgid "HELP_Movie home home path"
-msgstr "Help cale film"
-
-msgid "HELP_Movie preview delay in ms"
-msgstr "HELP_Movie întârziere previzualizare în ms"
-
-msgid "HELP_Movie preview offset in seconds"
-msgstr "HELP_Movie previzualizare compensate în câteva secunde"
-
-msgid "HELP_No resume below 10 seconds"
-msgstr "HELP_No reia de mai jos 10 secunde"
-
-msgid "HELP_Own Path to movie picons"
-msgstr ""
-
-msgid "HELP_Path to movie picons"
-msgstr ""
-
-msgid "HELP_Position movie picons"
-msgstr ""
-
-msgid "HELP_Preferred EPG language"
-msgstr "Limba HELP_Preferred EPG"
-
-msgid "HELP_Primary playback audio language"
-msgstr "HELP_Primary redare limbă audio"
-
-msgid "HELP_Primary playback subtitle language"
-msgstr "Redare HELP_Primary limbă de subtitrare"
-
-msgid "HELP_Red button function"
-msgstr "Functia buton HELP_Red"
-
-msgid "HELP_Replace special chars in title"
-msgstr "HELP_Replace caractere speciale în titlu"
-
-msgid "HELP_Resolve links and show real path"
-msgstr "Link-uri HELP_Resolve și arată calea reală"
-
-msgid "HELP_Rewind finished movies before playing"
-msgstr "HELP_Rewind terminat filme înainte de a juca"
-
-msgid "HELP_Scan for DVD structures"
-msgstr "HELP_Scan pentru structuri DVD"
-
-msgid "HELP_Scan for bluray structures"
-msgstr "HELP_Scan pentru structuri BluRay"
-
-msgid "HELP_Scan for bluray structures in .iso"
-msgstr ""
-
-msgid "HELP_Scan for movie structures"
-msgstr "HELP_Scan pentru structuri de film"
-
-msgid "HELP_Secondary playback audio language"
-msgstr "HELP_Secondary redare limbă audio"
-
-msgid "HELP_Secondary playback subtitle language"
-msgstr "Redare HELP_Secondary limbă de subtitrare"
-
-msgid "HELP_Short watching percent"
-msgstr "HELP_Short uitam la sută"
-
-msgid "HELP_Show Bookmarks in movielist"
-msgstr "HELP_Show Marcaje în movielist"
-
-msgid "HELP_Show Cover"
-msgstr "HELP_Show Cover"
-
-msgid "HELP_Show Cut-Nr if exist"
-msgstr "HELP_Show Cut-Nr dacă există"
-
-msgid "HELP_Show EMC in extensions menu"
-msgstr "EMC HELP_Show în meniul de extensii"
-
-#, fuzzy
-msgid "HELP_Show EMC in main menu"
-msgstr "EMC HELP_Show în meniul de extensii"
-
-msgid "HELP_Show Latest Recordings directory"
-msgstr "HELP_Show Ultimele director Înregistrări"
-
-msgid "HELP_Show Movie Format"
-msgstr "HELP_Show film Format"
-
-msgid "HELP_Show Path if no extended description available"
-msgstr "HELP_Show Calea dacă există descriere extinsă disponibile"
-
-msgid "HELP_Show VLC directory"
-msgstr "Director HELP_Show VLC"
-
-#, fuzzy
-msgid "HELP_Show audio metadata"
-msgstr "HELP_Show film Format"
-
-msgid "HELP_Show directories"
-msgstr "Help arata directoare"
-
-msgid "HELP_Show directories information"
-msgstr "Informații directoare HELP_Show"
-
-msgid "HELP_Show directories within movielist"
-msgstr "Directoare HELP_Show în movielist"
-
-msgid "HELP_Show directory size in skin"
-msgstr ""
-
-msgid "HELP_Show experimental options"
-msgstr ""
-
-msgid "HELP_Show link arrow"
-msgstr "HELP_Show link sageata"
-
-msgid "HELP_Show message if file added to playlist"
-msgstr ""
-
-msgid "HELP_Show movie icons"
-msgstr "HELP_Show icoane film"
-
-msgid "HELP_Show movie picons"
-msgstr ""
-
-msgid "HELP_Show movie preview"
-msgstr "HELP_Show previzualizare film"
-
-msgid "HELP_Show movie progress"
-msgstr "HELP_Show progres film"
-
-msgid "HELP_Show plugin config in extensions menu"
-msgstr "HELP_Show plugin config în meniul de extensii"
-
-msgid "HELP_Show real length of running records"
-msgstr "HELP_Show lungime reală a înregistrărilor de funcționare"
-
-msgid "HELP_Show symlinks"
-msgstr "Legături simbolice HELP_Show"
-
-msgid "HELP_Show trashcan directory"
-msgstr "HELP_Show director gunoi"
-
-msgid "HELP_Sort mode at startup"
-msgstr "Help ordine implicita"
-
-msgid "HELP_Start EMC with"
-msgstr "HELP_Start EMC cu"
-
-msgid "HELP_Style for original EMC-skin (needs reopen)"
-msgstr ""
-
-msgid "HELP_Tertiary playback audio language"
-msgstr "HELP_Tertiary redare limbă audio"
-
-msgid "HELP_Tertiary playback subtitle language"
-msgstr "Redare HELP_Tertiary limbă de subtitrare"
-
-msgid "HELP_Text shown for initially unknown count and size"
-msgstr ""
-
-msgid "HELP_Text shown for initially unknown directory size"
-msgstr ""
-
-msgid "HELP_Text shown for initially unknown file count"
-msgstr ""
-
-msgid "HELP_Trashcan enable"
-msgstr "HELP_Trashcan activare"
-
-msgid "HELP_Trashcan path"
-msgstr "Cale HELP_Trashcan"
-
-#, fuzzy
-msgid "HELP_Try to load extra title and more from .meta files"
-msgstr "HELP_Try pentru a încărca titluri din fișiere .meta"
-
-msgid "HELP_Try to load titles from .eit files"
-msgstr "HELP_Try pentru a încărca titluri din fișiere .eit"
-
-msgid "HELP_Try to load titles from .meta files"
-msgstr "HELP_Try pentru a încărca titluri din fișiere .meta"
-
-msgid "HELP_Use cache for files and directories"
-msgstr "Cache HELP_Use pentru fișiere și directoare"
-
-msgid "HELP_Use original EMC-skin (needs reopen)"
-msgstr ""
-
-msgid "HELP_Wake device when entering dir from emc-noscan.cfg"
-msgstr ""
-
-msgid "HELP_Yellow button function"
-msgstr "Functia buton HELP_Yellow"
-
-msgid "HELP_Zap to channel after record EOF"
-msgstr "HELP_Zap revenire la canal după înregistrare EOF"
-
-msgid "HELP_auto-start window begin"
-msgstr "HELP_auto-start fereastra începe"
-
-msgid "HELP_auto-start window end"
-msgstr "Sfârşitul de fereastra HELP_auto-start"
-
-msgid "HELP_cfghide_enable"
-msgstr "HELP_cfghide_enable"
-
-msgid "HELP_cfgscan_suppress"
-msgstr "HELP_cfgscan_suppress"
-
-#, fuzzy
-msgid "HELP_hide_MiniTV"
-msgstr "HELP_cfghide_enable"
-
-msgid "HELP_hide_MiniTV cover"
-msgstr ""
-
-msgid "HELP_hide_MiniTV_method"
-msgstr ""
-
-msgid "HELP_scan_linked"
-msgstr "HELP_scan_linked"
 
 msgid "Hide Cover"
 msgstr "Ascunde Cover"
@@ -1183,6 +1093,21 @@ msgstr "Ascunde filmele sterse"
 
 msgid "Hide movies being moved"
 msgstr "Ascund filmele mutate"
+
+msgid "Hide the MiniTV in the background while a cover is shown."
+msgstr ""
+
+#, fuzzy
+msgid ""
+"Hide the files and directories listed in '/etc/enigma2/emc-hide.cfg'.\n"
+"Changing this setting requires a GUI restart!"
+msgstr "cfghide_enable"
+
+msgid "Hindi"
+msgstr ""
+
+msgid "Hiri Motu"
+msgstr ""
 
 msgid "HomeEnd"
 msgstr "HomeEnd"
@@ -1206,6 +1131,9 @@ msgid ""
 "Select some movies with the VIDEO-button, move the cursor on top of the destination directory and press yellow."
 msgstr ""
 
+msgid "Hungarian"
+msgstr ""
+
 msgid "IMDBSearch / EMC-TMDBInfo / TMDBInfo / TMBDInfo / CSFDInfo"
 msgstr ""
 
@@ -1215,14 +1143,72 @@ msgstr "IMDB"
 msgid "IMDb Search"
 msgstr "Cautare IMDB"
 
+msgid "Icelandic"
+msgstr ""
+
 msgid "Icon shown for initially unknown count / size"
+msgstr ""
+
+msgid "Ido"
+msgstr ""
+
+msgid "If movies are played with a distorted aspect ratio, it can help not to stop live TV but to reduce the MiniTV to a single pixel."
+msgstr ""
+
+#, fuzzy
+msgid "If the end of a running recording is reached during playback, e.g. by fast forward or by skipping, EMC is closed and the live channel of the recording is shown."
+msgstr "Zap revenire la canal după înregistrare EOF"
+
+#, fuzzy
+msgid ""
+"If the receiver restarts during a recording, the recording is continued in a new file with a number at the end of the file name.\n"
+"With this option the number is appended to the title."
+msgstr "Show Cut-Nr dacă există"
+
+msgid "Igbo"
+msgstr ""
+
+#, fuzzy
+msgid ""
+"Ignore a resume position within the first 10 seconds.\n"
+"If playback is stopped during the first 10 seconds, no resume is offered the next time."
+msgstr "No reia de mai jos 10 secunde"
+
+msgid "Indonesian"
 msgstr ""
 
 msgid "Information"
 msgstr "Informație"
 
+msgid "Interlingua (International Auxiliary Language Association)"
+msgstr ""
+
+msgid "Interlingue"
+msgstr ""
+
+msgid "Inuktitut"
+msgstr ""
+
+msgid "Inupiaq"
+msgstr ""
+
+msgid "Irish"
+msgstr ""
+
 msgid "Italian"
 msgstr ""
+
+msgid "Japanese"
+msgstr ""
+
+msgid "Javanese"
+msgstr ""
+
+#, fuzzy
+msgid ""
+"Jump automatically to the first marker if it is located at the beginning of the recording.\n"
+"(This can help to skip the lead time automatically.)"
+msgstr "Jump la primul marcaj când redați un film"
 
 msgid "Jump to first mark when playing movie"
 msgstr "Salt la primul marcaj cand vizionezi"
@@ -1230,17 +1216,68 @@ msgstr "Salt la primul marcaj cand vizionezi"
 msgid "KEYMAPPING"
 msgstr ""
 
+msgid "Kalaallisut"
+msgstr ""
+
+msgid "Kannada"
+msgstr ""
+
+msgid "Kanuri"
+msgstr ""
+
+msgid "Kashmiri"
+msgstr ""
+
+msgid "Kazakh"
+msgstr ""
+
+#, fuzzy
+msgid ""
+"Keep the content of directories that were already read in memory.\n"
+"The movie list opens faster and sleeping disks are not woken up."
+msgstr "Cache Use pentru fișiere și directoare"
+
 msgid "Key period value (50-900)"
 msgstr "Perioada buton apasat 50-900"
 
 msgid "Key repeat value (250-900)"
 msgstr "Perioada de repetitie 250-900"
 
+msgid "Khmer"
+msgstr ""
+
+msgid "Kikuyu"
+msgstr ""
+
+msgid "Kinyarwanda"
+msgstr ""
+
+msgid "Kirghiz"
+msgstr ""
+
+msgid "Komi"
+msgstr ""
+
+msgid "Kongo"
+msgstr ""
+
+msgid "Korean"
+msgstr ""
+
+msgid "Kuanyama"
+msgstr ""
+
+msgid "Kurdish"
+msgstr ""
+
 msgid "LANGUAGE"
 msgstr ""
 
 msgid "Language:"
 msgstr "Limbi:"
+
+msgid "Lao"
+msgstr ""
 
 msgid "Last played movie/playlist not available..."
 msgstr "Last played movie/playlist not available..."
@@ -1257,8 +1294,17 @@ msgstr ""
 msgid "Latest Recordings directory use emc-noscan.cfg"
 msgstr ""
 
+msgid "Latin"
+msgstr ""
+
+msgid "Latvian"
+msgstr ""
+
 msgid "Leave Movie with Exit"
 msgstr "Abandoneaza vizionarea prin Exit"
+
+msgid "Leave out the directories listed in '/etc/enigma2/emc-noscan.cfg' when the 'Latest Recordings' directory is created."
+msgstr ""
 
 msgid "Light green"
 msgstr ""
@@ -1272,17 +1318,37 @@ msgstr ""
 msgid "Light red"
 msgstr ""
 
+msgid "Limburgish"
+msgstr ""
+
 msgid "Limit file operations in dirs from emc-noscan.cfg"
+msgstr ""
+
+msgid ""
+"Limits how far you can navigate up from 'Movie home' in the directory tree.\n"
+"With 'Directory up' in the EMC menu it is still possible to go beyond this limit."
+msgstr "Help limita cale EMC"
+
+msgid "Lingala"
 msgstr ""
 
 msgid "Link"
 msgstr "Referinta"
+
+#, fuzzy
+msgid ""
+"Links are resolved and the real path is shown as extended description.\n"
+"Disable this option if you have problems with the spinner or with a NAS being woken up."
+msgstr "Link-uri Resolve și arată calea reală"
 
 msgid "List entries to skip"
 msgstr "Lista de intrări de sărit"
 
 msgid "Listbox is skin able"
 msgstr "Listbox capabil de skin"
+
+msgid "Lithuanian"
+msgstr ""
 
 msgid "Load Genre:"
 msgstr "Gen:"
@@ -1298,6 +1364,10 @@ msgstr "Runtime:"
 
 msgid "Load Vote:"
 msgstr "Vot:"
+
+#, fuzzy
+msgid "Load additional information for the title, e.g. the episode title, from the .meta file."
+msgstr "Try pentru a încărca titluri din fișiere .meta"
 
 msgid "Load default settings will overwrite all settings, really load them?"
 msgstr "Reset general ! sunteti sigur ?"
@@ -1320,17 +1390,66 @@ msgstr "Functia galben lung "
 msgid "LongInfo Button"
 msgstr "LongInfo buton"
 
+msgid "Luba-Katanga"
+msgstr ""
+
+msgid "Luxembourgish"
+msgstr ""
+
 msgid "MM/DD HH:MM"
 msgstr "MM/DD HH:MM"
 
+msgid "MOVIE HOME"
+msgstr ""
+
+msgid "MOVIE LIST"
+msgstr ""
+
+msgid "Macedonian"
+msgstr ""
+
+msgid "Malagasy"
+msgstr ""
+
+msgid "Malay"
+msgstr ""
+
+msgid "Malayalam"
+msgstr ""
+
+msgid "Maltese"
+msgstr ""
+
 msgid "Manage Cover"
 msgstr "Administrare copertă"
+
+msgid "Manx"
+msgstr ""
+
+msgid "Maori"
+msgstr ""
+
+msgid "Marathi"
+msgstr ""
 
 msgid "Mark all movies"
 msgstr "Marcheza toate filmele"
 
 msgid "Mark new recordings with a star"
 msgstr "Marcheaza cu * inregistrarile noi"
+
+#, fuzzy
+msgid "Mark recordings that are less than one day old and have not been watched yet with a star."
+msgstr "Mark noi înregistrări cu o stea"
+
+msgid "Marshallese"
+msgstr ""
+
+msgid "Maximum age of the recordings shown in the 'Latest Recordings' directory."
+msgstr ""
+
+msgid "Menu"
+msgstr ""
 
 msgid "Method of hiding MiniTV"
 msgstr ""
@@ -1340,6 +1459,12 @@ msgstr ""
 
 msgid "Minutes"
 msgstr "Minute"
+
+msgid "Miscellaneous languages"
+msgstr ""
+
+msgid "Mongolian"
+msgstr ""
 
 msgid "Month"
 msgstr ""
@@ -1358,6 +1483,10 @@ msgstr ""
 
 msgid "Move Files"
 msgstr ""
+
+#, fuzzy
+msgid "Move all watched recordings in 'Movie home' and its subdirectories to the trashcan when they have reached the age specified below."
+msgstr "Move terminat filme în gunoi"
 
 msgid "Move cursor down"
 msgstr "Mutați cursorul în jos"
@@ -1443,11 +1572,27 @@ msgstr ""
 msgid "Movietitle:"
 msgstr "Titlu film:"
 
+msgid "Multiple languages"
+msgstr ""
+
 msgid "N/A"
 msgstr "Indisponibil"
 
-msgid "Next auto-start in "
-msgstr "Urmatorul auto-start in "
+msgid "Nauru"
+msgstr ""
+
+msgid "Navajo"
+msgstr ""
+
+msgid "Ndonga"
+msgstr ""
+
+msgid "Nepali"
+msgstr ""
+
+#, python-format
+msgid "Next auto-start in %(hours)d h %(minutes)d min"
+msgstr "Urmatorul auto-start in %(hours)d h %(minutes)d min"
 
 msgid "No"
 msgstr "Nu"
@@ -1456,9 +1601,6 @@ msgstr "Nu"
 msgid "No Cover: %s"
 msgstr "Fara coperta : %s"
 
-msgid "No DVD-Player found!"
-msgstr "DVD-Player negăsit!"
-
 msgid "No Movies found!"
 msgstr ""
 
@@ -1466,6 +1608,9 @@ msgid "No functionality set..."
 msgstr "No functionality set..."
 
 msgid "No limit"
+msgstr ""
+
+msgid "No linguistic content"
 msgstr ""
 
 msgid "No override"
@@ -1480,6 +1625,21 @@ msgstr "Nu sunt fisiere rogue"
 msgid "No script operation for VLC streams."
 msgstr "Nici o operațiune script pentru VLC stream."
 
+msgid "North Ndebele"
+msgstr ""
+
+msgid "Northern Sami"
+msgstr ""
+
+msgid "Norwegian"
+msgstr ""
+
+msgid "Norwegian Bokmål"
+msgstr ""
+
+msgid "Norwegian Nynorsk"
+msgstr ""
+
 #, fuzzy
 msgid "Not all timers have been stopped. Modify them with the timer editor."
 msgstr "Not stopping any repeating timers. Modify them with the timer editor."
@@ -1487,14 +1647,38 @@ msgstr "Not stopping any repeating timers. Modify them with the timer editor."
 msgid "Nothing was found !"
 msgstr ""
 
-msgid "OSError - please reload list (EMC menu)"
-msgstr ""
+#, fuzzy
+msgid "Number of days files remain in the trashcan before they are deleted permanently."
+msgstr "How multe fișiere zi poate rămâne în gunoi"
+
+#, fuzzy
+msgid "Number of days watched recordings remain in 'Movie home' before they are moved to the trashcan."
+msgstr "Age de filme finite din dosar film (zile)"
+
+#, fuzzy
+msgid ""
+"Number of list entries the bouquet buttons jump over at once.\n"
+"Only used when 'Bouquet buttons behaviour' is set to 'Skip'."
+msgstr "List intrări de sărit"
 
 msgid "OTHER"
 msgstr ""
 
+msgid "Occitan (post 1500); Provençal"
+msgstr ""
+
 msgid "Off"
 msgstr "Off"
+
+msgid "Ojibwa"
+msgstr ""
+
+#, fuzzy
+msgid "Once a day EMC deletes the files that have been in the trashcan longer than specified below."
+msgstr "Enable aleatorie trashcan zilnic"
+
+msgid "Only directories with more entries than specified here are kept in the cache."
+msgstr ""
 
 msgid "Open"
 msgstr ""
@@ -1514,10 +1698,32 @@ msgstr "Deschideți lista timer"
 msgid "Open menu"
 msgstr "Deschideți meniul"
 
+#, fuzzy
+msgid "Opens the About dialog box."
+msgstr "Despre"
+
 msgid "Orange"
 msgstr ""
 
+msgid "Oriya"
+msgstr ""
+
+msgid "Oromo"
+msgstr ""
+
+msgid "Ossetian; Ossetic"
+msgstr ""
+
 msgid "Own Path to movie picons"
+msgstr ""
+
+msgid "PLAYBACK"
+msgstr ""
+
+msgid "Pali"
+msgstr ""
+
+msgid "Panjabi"
 msgstr ""
 
 msgid "Path to movie picons"
@@ -1526,11 +1732,25 @@ msgstr ""
 msgid "Percent (%)"
 msgstr "Procent (%)"
 
+#, fuzzy
+msgid ""
+"Percentage from which a movie counts as partially watched.\n"
+"The color of the progress display changes then."
+msgstr "Short uitam la sută"
+
+msgid ""
+"Percentage from which a movie counts as watched.\n"
+"The color of the progress display changes then."
+msgstr "Help - Arata procentul pana la sfarsit"
+
 msgid "Performance"
 msgstr "Performanta"
 
 msgid "Permanently delete all files in trashcan?"
 msgstr "Sterge definitiv fisierele din trashcan"
+
+msgid "Persian"
+msgstr ""
 
 msgid "Play All"
 msgstr "Reda toate"
@@ -1553,6 +1773,14 @@ msgstr ""
 msgid "Play selected movie(s)"
 msgstr "Joaca film selectat (e)"
 
+#, fuzzy
+msgid "Play the selected recording in the MiniTV after the delay set below."
+msgstr "Show previzualizare film"
+
+#, fuzzy
+msgid "Playback can be stopped with the EXIT button in addition to the STOP button."
+msgstr "Leave film cu Exit"
+
 msgid "Playlist Options"
 msgstr ""
 
@@ -1568,14 +1796,20 @@ msgid ""
 "Try to save the Playlist with another name?"
 msgstr ""
 
+msgid "Plugin not found!"
+msgstr ""
+
+msgid "Polish"
+msgstr ""
+
 msgid "Portuguese"
 msgstr ""
 
 msgid "Position movie picons"
 msgstr ""
 
-msgid "Preferred EPG language"
-msgstr "Limba favorita EPG"
+msgid "Prefer AC3 tracks when an audio track is selected automatically."
+msgstr ""
 
 msgid "Preferred cover resolution (if possible):"
 msgstr ""
@@ -1603,6 +1837,12 @@ msgstr "Sortare dupa progres descrescator"
 
 msgid "ProgressBar"
 msgstr "ProgressBar"
+
+msgid "Pushto"
+msgstr ""
+
+msgid "Quechua"
+msgstr ""
 
 msgid "REC"
 msgstr ""
@@ -1673,6 +1913,10 @@ msgstr "Renumeste filmul selectat"
 msgid "Replace special chars in title"
 msgstr "Inlocuieste caracterele speciale din titlu"
 
+#, fuzzy
+msgid "Replace underscores and dots in titles with spaces."
+msgstr "Replace caractere speciale în titlu"
+
 msgid "Reset marker from selected movie(s)"
 msgstr ""
 
@@ -1689,13 +1933,37 @@ msgstr "Reluare vizionare"
 msgid "Rewind finished movies before playing"
 msgstr "Repune la inceputul filmului inainte de play"
 
+msgid "Romanian"
+msgstr ""
+
+msgid "Romansh"
+msgstr ""
+
+msgid "Rundi"
+msgstr ""
+
 msgid "Runtime:"
 msgstr "Runtime :"
+
+msgid "Russian"
+msgstr ""
 
 msgid "SINGLE COVER-SEARCH"
 msgstr ""
 
 msgid "SKIN-SETTINGS"
+msgstr ""
+
+msgid "Samoan"
+msgstr ""
+
+msgid "Sango"
+msgstr ""
+
+msgid "Sanskrit"
+msgstr ""
+
+msgid "Sardinian"
 msgstr ""
 
 msgid "Save"
@@ -1708,6 +1976,11 @@ msgid "Save current Playlist"
 msgstr ""
 
 msgid "Save description to movie.txt file:"
+msgstr ""
+
+msgid ""
+"Save title, description and length of the recordings in a file on the receiver.\n"
+"This way large directories, especially on network shares, open quickly even after a restart."
 msgstr ""
 
 msgid "Scan for DVD structures"
@@ -1725,8 +1998,16 @@ msgstr "Scaneaza structurile film"
 msgid "Scan linked folders"
 msgstr "Scaneaza directoarele referite"
 
+msgid "Scottish Gaelic"
+msgstr ""
+
 msgid "Search"
 msgstr "Căutare"
+
+msgid ""
+"Search .iso files for Blu-ray structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr ""
 
 #, fuzzy
 msgid "Search Results per Search Site (without counting cover range):"
@@ -1735,6 +2016,24 @@ msgstr "REzultat cautare pentru :"
 #, fuzzy
 msgid "Search Results per Search Site:"
 msgstr "REzultat cautare pentru :"
+
+#, fuzzy
+msgid ""
+"Search directories for Blu-ray structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr "Scan pentru structuri BluRay"
+
+#, fuzzy
+msgid ""
+"Search directories for DVD structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr "Scan pentru structuri DVD"
+
+#, fuzzy
+msgid ""
+"Search directories for movie structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr "Scan pentru structuri de film"
 
 msgid "Search filter for matching existing terms in the title:"
 msgstr ""
@@ -1748,6 +2047,14 @@ msgstr "Căutare pentru %s"
 
 msgid "Searching..."
 msgstr "Cauta..."
+
+#, fuzzy
+msgid "Second audio language to be selected, if available."
+msgstr "Secondary redare limbă audio"
+
+#, fuzzy
+msgid "Second subtitle language to be selected, if available."
+msgstr "Redare Secondary limbă de subtitrare"
 
 msgid "Secondary playback audio language"
 msgstr "Limba secundara audio"
@@ -1764,11 +2071,106 @@ msgstr "Cauta înainte"
 msgid "Select Location"
 msgstr "Alegeti locatia"
 
+#, fuzzy
+msgid "Select in which situations the MiniTV is hidden."
+msgstr "cfghide_enable"
+
+#, fuzzy
+msgid "Select the audio track automatically by the languages set below."
+msgstr "Selecție Enable limba auto redare"
+
+#, fuzzy
+msgid "Select the background of the cover."
+msgstr "Cover fundal"
+
+#, fuzzy
+msgid "Select the button that opens EMC."
+msgstr "Start EMC cu"
+
+#, fuzzy
+msgid "Select the directory for the debug log file."
+msgstr "Directorul de ieșire EMC"
+
+#, fuzzy
+msgid "Select the format of the date shown for each recording in the movie list, or hide the date."
+msgstr "Format Date"
+
+msgid ""
+"Select the layout of the original EMC skin.\n"
+"EMC has to be reopened afterwards."
+msgstr ""
+
+msgid "Select the sort order of the movie list when EMC is started."
+msgstr "Help ordine implicita"
+
+#, fuzzy
+msgid "Select the subtitles automatically by the languages set below."
+msgstr "Enable redare auto-subtitrare"
+
+#, fuzzy
+msgid "Select what the bouquet buttons do in the movie list: jump to the beginning or end of the list, skip a number of entries or change the folder."
+msgstr "Bouquet buton"
+
+#, fuzzy
+msgid "Select what the receiver does automatically once a day."
+msgstr "Daily auto-start"
+
+#, fuzzy
+msgid ""
+"Select when EMC checks for dead links.\n"
+"Fewer checks help to keep external disks in standby, but files that no longer exist may still be shown."
+msgstr "Cover întârziere în ms"
+
+msgid "Select where the picons are shown."
+msgstr ""
+
+msgid "Select whether number, size or description of the directories and the trashcan are aligned left, centered or right."
+msgstr ""
+
+msgid "Select whether the date is aligned left, centered or right."
+msgstr ""
+
+#, fuzzy
+msgid "Select which bookmarks are shown in the movie list."
+msgstr "Show Marcaje în movielist"
+
+msgid "Serbian"
+msgstr ""
+
 msgid "Set path to save the folder Cover:"
 msgstr ""
 
 msgid "Set permanent sort"
 msgstr "Defineste sortarea permanenta"
+
+#, fuzzy
+msgid ""
+"Set the path of the trashcan.\n"
+"If the trashcan is enabled, deleted files are moved to this directory."
+msgstr "Cale Trashcan"
+
+msgid "Set the path of your 'Movie home' directory."
+msgstr "Help cale film"
+
+msgid "Set the path where the picons are stored."
+msgstr ""
+
+msgid "Sets the default color for partially watched movies."
+msgstr ""
+
+#, fuzzy
+msgid "Sets the default color for running recordings."
+msgstr "Înregistrări de la distanță Enable"
+
+msgid "Sets the default color for the highlighted movie."
+msgstr ""
+
+msgid "Sets the default color for unwatched movies."
+msgstr ""
+
+#, fuzzy
+msgid "Sets the default color for watched movies."
+msgstr "Format Date"
 
 msgid "Settings have been Saved."
 msgstr ""
@@ -1777,6 +2179,9 @@ msgid "Setup"
 msgstr "Configurare"
 
 msgid "Setup open"
+msgstr ""
+
+msgid "Shona"
 msgstr ""
 
 msgid "Short watching percent"
@@ -1810,8 +2215,40 @@ msgstr "Arata calea daca nu exista descriere extinsa"
 msgid "Show VLC directory"
 msgstr "Arata directorul VLC"
 
+#, fuzzy
+msgid "Show a VLC directory if the VLC player plugin is installed."
+msgstr "Director Show VLC"
+
+#, fuzzy
+msgid "Show a default cover if no cover is available."
+msgstr "Fallback coperta"
+
+#, fuzzy
+msgid "Show a matching icon in front of each recording in the movie list."
+msgstr "Show icoane film"
+
+msgid "Show a message whether a file could be added to the playlist or not."
+msgstr ""
+
+#, fuzzy
+msgid ""
+"Show a virtual directory with the latest recordings in 'Movie home'.\n"
+"It also contains the recordings from the subdirectories of 'Movie home'."
+msgstr "Show Ultimele director Înregistrări"
+
+#, fuzzy
+msgid "Show an arrow for symlinks."
+msgstr "Show link sageata"
+
+msgid "Show an icon instead of the text as long as the number of files and/or the used disk space of a directory are not known yet."
+msgstr ""
+
 msgid "Show audio metadata"
 msgstr ""
+
+#, fuzzy
+msgid "Show covers if available."
+msgstr "Show Cover"
 
 msgid "Show current Playlist"
 msgstr ""
@@ -1834,8 +2271,17 @@ msgstr "Informatie eveniment"
 msgid "Show experimental options"
 msgstr ""
 
+msgid "Show experimental options that prevent devices (hard disks, NAS) from being woken up."
+msgstr ""
+
 msgid "Show fallback cover"
 msgstr "Arata retragerea copertii"
+
+#, fuzzy
+msgid ""
+"Show how much of a recording was watched, as a progress bar or in percent.\n"
+"With 'Movie Color' the progress is only shown by the color of the icon and the text."
+msgstr "Show progres film"
 
 msgid "Show info at the bottom"
 msgstr ""
@@ -1867,6 +2313,29 @@ msgstr "Arata preview movie"
 msgid "Show movie progress"
 msgstr "Arata progresul filmului"
 
+#, fuzzy
+msgid ""
+"Show or hide EMC in the extensions menu.\n"
+"The extensions menu is normally opened with the blue button."
+msgstr "EMC Show în meniul de extensii"
+
+#, fuzzy
+msgid "Show or hide EMC in the main menu."
+msgstr "EMC Show în meniul de extensii"
+
+msgid "Show or hide directories in the movie list."
+msgstr "Help arata directoare"
+
+#, fuzzy
+msgid "Show or hide symlinks in the movie list."
+msgstr "Legături simbolice Show"
+
+#, fuzzy
+msgid ""
+"Show or hide the EMC setup in the extensions menu.\n"
+"The extensions menu is normally opened with the blue button."
+msgstr "Show plugin config în meniul de extensii"
+
 msgid "Show plugin config in extensions menu"
 msgstr "Afişează plugin config in meniul de extensii"
 
@@ -1875,6 +2344,42 @@ msgstr "Arata lungimea reala a inregistrarii"
 
 msgid "Show symlinks"
 msgstr "Arata symlinks"
+
+#, fuzzy
+msgid "Show the actual length of recordings that are still running."
+msgstr "Show lungime reală a înregistrărilor de funcționare"
+
+#, fuzzy
+msgid "Show the message 'Reading directory...' while a directory is being read."
+msgstr "Display textului lectură director"
+
+#, fuzzy
+msgid "Show the metadata (tags) of audio files in the movie list."
+msgstr "Show film Format"
+
+#, fuzzy
+msgid "Show the number of recordings and/or the used disk space of the directories."
+msgstr "Informații directoare Show"
+
+#, fuzzy
+msgid "Show the number of recordings and/or the used disk space of the trashcan."
+msgstr "Dynamic gunoi"
+
+#, fuzzy
+msgid "Show the path if no extended description is available."
+msgstr "Show Calea dacă există descriere extinsă disponibile"
+
+msgid "Show the picon of the channel next to the movie title."
+msgstr ""
+
+msgid "Show the size of the selected directory in the info area of the skin."
+msgstr ""
+
+#, fuzzy
+msgid ""
+"Show the trashcan directory in the movie list.\n"
+"(The trashcan can always be opened with the EMC menu, even if it is hidden.)"
+msgstr "Show director gunoi"
 
 msgid "Show trashcan directory"
 msgstr "Arata director Trashcan"
@@ -1888,11 +2393,20 @@ msgstr "Start redare aleatorie"
 msgid "Shuffle All starting"
 msgstr "Start redare aleatorie"
 
+msgid "Sichuan Yi"
+msgstr ""
+
+msgid "Sindhi"
+msgstr ""
+
 msgid "Single Search:"
 msgstr "Cautare singulara:"
 
 msgid "Single search"
 msgstr "Căutare singulara"
+
+msgid "Sinhalese"
+msgstr ""
 
 msgid "Skip"
 msgstr "Salt"
@@ -1900,6 +2414,15 @@ msgstr "Salt"
 msgid ""
 "Skipping movie, the file does not exist.\n"
 "\n"
+msgstr ""
+
+msgid "Slovak"
+msgstr ""
+
+msgid "Slovenian"
+msgstr ""
+
+msgid "Somali"
 msgstr ""
 
 msgid "Some settings changes require GUI restart to take effect."
@@ -1913,6 +2436,12 @@ msgstr "Optiuni de sortare"
 
 msgid "Sort Order"
 msgstr "Sort Order"
+
+msgid "Sotho, Southern"
+msgstr ""
+
+msgid "South Ndebele"
+msgstr ""
 
 msgid "Spanish"
 msgstr ""
@@ -1938,8 +2467,20 @@ msgstr "Opriti redarea"
 msgid "Style for original EMC-skin (needs reopen)"
 msgstr ""
 
+msgid "Sundanese"
+msgstr ""
+
 msgid "Suppress scan in selected folders"
 msgstr "Suprima scanarea in directoarele selectate"
+
+msgid "Swahili"
+msgstr ""
+
+msgid "Swati"
+msgstr ""
+
+msgid "Swedish"
+msgstr ""
 
 msgid "TMBD Info"
 msgstr ""
@@ -1959,11 +2500,38 @@ msgstr ""
 msgid "TV-button"
 msgstr "Buton TV"
 
+msgid "Tagalog"
+msgstr ""
+
+msgid "Tahitian"
+msgstr ""
+
+msgid "Tajik"
+msgstr ""
+
+msgid "Tamil"
+msgstr ""
+
+msgid "Tatar"
+msgstr ""
+
+msgid "Telugu"
+msgstr ""
+
 msgid "Tertiary playback audio language"
 msgstr "Limba tertiara audio"
 
 msgid "Tertiary playback subtitle language"
 msgstr "Limba tertiara de subtitrare"
+
+msgid "Text shown for a directory as long as the number of files and the used disk space are not known yet."
+msgstr ""
+
+msgid "Text shown for a directory as long as the number of files is not known yet."
+msgstr ""
+
+msgid "Text shown for a directory as long as the used disk space is not known yet."
+msgstr ""
 
 msgid "Text shown for initially unknown count and size"
 msgstr ""
@@ -1974,9 +2542,31 @@ msgstr ""
 msgid "Text shown for initially unknown file count"
 msgstr ""
 
+msgid "Thai"
+msgstr ""
+
+#, fuzzy
+msgid ""
+"The current position is saved as a marker every time playback is stopped.\n"
+"Later you can jump to these markers with the < and > buttons, independent of the resume function."
+msgstr "Always cu excepția a jucat ultima progres ca să îi trimită"
+
+msgid "The directories listed in '/etc/enigma2/emc-topdir.cfg' are shown at the beginning of the movie list."
+msgstr "Help etc/enigma2/emc-topdir.cfg"
+
 #, python-format
 msgid "The directory %s is already locked. Do you want to unlock it and all its subfolders?"
 msgstr "Directorul %s este deja blocat ... doresti deblocarea sa si a subdirectoarelor ?"
+
+#, fuzzy
+msgid ""
+"The directory is read again every time EMC is opened.\n"
+"(Otherwise the list from the last time is shown.)"
+msgstr "EMC reîncărcați întotdeauna după deschis"
+
+#, fuzzy
+msgid "The file extension (file format) is appended to the title."
+msgstr "Show film Format"
 
 #, python-format
 msgid ""
@@ -1987,11 +2577,72 @@ msgid ""
 "%s"
 msgstr ""
 
+#, fuzzy
+msgid "The movie preview starts this number of seconds before the last playback position."
+msgstr "Movie previzualizare compensate în câteva secunde"
+
+#, fuzzy
+msgid "The receiver is put into standby after an automatic restart."
+msgstr "Force aşteptare după auto-start"
+
+#, fuzzy
+msgid ""
+"The recording is hidden from the movie list while it is being deleted.\n"
+"(It is deleted in the background in any case.)"
+msgstr "Filme Hide fiind eliminat"
+
+#, fuzzy
+msgid ""
+"The recording is hidden from the movie list while it is being moved.\n"
+"(It is moved in the background in any case.)"
+msgstr "Filme Hide deplasate"
+
+msgid "The size of the directories listed in '/etc/enigma2/emc-noscan.cfg' is not determined automatically."
+msgstr ""
+
+#, fuzzy
+msgid ""
+"The title is loaded from the .eit file if available, otherwise it is taken from the file name.\n"
+"(If .meta and .eit are enabled, the .meta file is read first.)"
+msgstr "Try pentru a încărca titluri din fișiere .eit"
+
+#, fuzzy
+msgid ""
+"The title is loaded from the .meta file if available, otherwise it is taken from the file name.\n"
+"(If .meta and .eit are enabled, the .meta file is read first.)"
+msgstr "Try pentru a încărca titluri din fișiere .meta"
+
+#, fuzzy
+msgid "Third audio language to be selected, if available."
+msgstr "Tertiary redare limbă audio"
+
+#, fuzzy
+msgid "Third subtitle language to be selected, if available."
+msgstr "Redare Tertiary limbă de subtitrare"
+
 msgid "This element belongs to a locked folder and cannot be deleted!"
 msgstr "Elementul apartine unei liste blocate - nu poate fi sters"
 
 msgid "This folder is locked or contains a locked subfolder, unlock it first!"
 msgstr "Acest director este blocat pentru ca contine un subdirector blocat"
+
+msgid "Tibetan"
+msgstr ""
+
+msgid "Tigrinya"
+msgstr ""
+
+#, fuzzy
+msgid "Time between two repetitions while a button is held down."
+msgstr "Valoarea perioada Key (50-900)"
+
+#, fuzzy
+msgid "Time of day when the old files in the trashcan are deleted."
+msgstr "Daily ora de curatire"
+
+#, fuzzy
+msgid "Time until the repetition starts when a button is held down."
+msgstr "Valoarea repeta Key (250-900)"
 
 msgid "Title"
 msgstr "Titlu"
@@ -2004,6 +2655,9 @@ msgstr "Schimba Selecție serviciu"
 
 msgid "Toggle viewed / not viewed"
 msgstr "Schimba văzute / nevazute"
+
+msgid "Tonga (Tonga Islands)"
+msgstr ""
 
 msgid "Total"
 msgstr "Total"
@@ -2030,16 +2684,69 @@ msgstr "Incearca incarcarea titlurilor din fisiere .eit"
 msgid "Try to load titles from .meta files"
 msgstr "Incearca incarcarea titlurilor din meta fisiere"
 
+msgid "Tsonga"
+msgstr ""
+
+msgid "Tswana"
+msgstr ""
+
+msgid "Turkish"
+msgstr ""
+
+msgid "Turkmen"
+msgstr ""
+
+msgid "Twi"
+msgstr ""
+
 msgid "UNKNOWN"
 msgstr "Necunoscut"
 
+msgid "Uighur"
+msgstr ""
+
+msgid "Ukrainian"
+msgstr ""
+
+msgid "Unable to load movie information. Please try again later."
+msgstr ""
+
+msgid "Undetermined"
+msgstr ""
+
 msgid "Up"
 msgstr "Sus"
+
+msgid "Urdu"
+msgstr ""
+
+#, fuzzy
+msgid ""
+"Use a trashcan. Deleted files are moved to the trashcan directory first.\n"
+"Without the trashcan files are deleted immediately after a confirmation."
+msgstr "Trashcan activare"
 
 msgid "Use cache for files and directories"
 msgstr "Foloseste cache pentru fisiere si directoare"
 
 msgid "Use original EMC-skin (needs reopen)"
+msgstr ""
+
+#, fuzzy
+msgid ""
+"Use the look of the movie list from the active skin if available (only <widget name=\"list\">).\n"
+"Otherwise the settings of the EMC setup are used."
+msgstr "Listbox este capabil piele"
+
+msgid ""
+"Use the original EMC skin instead of the active skin.\n"
+"EMC has to be reopened afterwards."
+msgstr ""
+
+msgid "Use your own path for the picons."
+msgstr ""
+
+msgid "Uzbek"
 msgstr ""
 
 msgid "VLC"
@@ -2048,14 +2755,26 @@ msgstr "VLC"
 msgid "VLC Server not reachable"
 msgstr "Server VLC inaccesibil"
 
+msgid "VLC servers"
+msgstr ""
+
 msgid "VLC-Dir"
 msgstr "VLC-Dir"
 
 msgid "VLC-Server"
 msgstr "VLC-Server"
 
+msgid "Venda"
+msgstr ""
+
 msgid "Video-button"
 msgstr "Buton video"
+
+msgid "Vietnamese"
+msgstr ""
+
+msgid "Volapük"
+msgstr ""
 
 msgid "Vote:"
 msgstr "Votează"
@@ -2087,13 +2806,43 @@ msgstr "MM/DD HH:MM"
 msgid "Wake device when entering dir from emc-noscan.cfg"
 msgstr ""
 
+msgid "Wake up the device when a directory listed in '/etc/enigma2/emc-noscan.cfg' is entered."
+msgstr ""
+
+msgid "Walloon"
+msgstr ""
+
 msgid "Week"
 msgstr ""
 
 msgid "Weeks"
 msgstr ""
 
+msgid "Welsh"
+msgstr ""
+
+msgid "Western Frisian"
+msgstr ""
+
+#, fuzzy
+msgid ""
+"When a recording has been played to the end, the EMC movie list is shown again.\n"
+"(Otherwise you return to live TV.)"
+msgstr "EMC-re deschis listă după terminarea Film"
+
+#, fuzzy
+msgid ""
+"When playback is stopped, the EMC movie list is shown again.\n"
+"(Otherwise you return to live TV.)"
+msgstr "EMC re-deschis listă după STOP-press"
+
 msgid "White"
+msgstr ""
+
+msgid "Wolof"
+msgstr ""
+
+msgid "Xhosa"
 msgstr ""
 
 msgid "YYYY/MM/DD"
@@ -2118,6 +2867,12 @@ msgid "Yes, with Message"
 msgstr ""
 
 msgid "Yes, without Message"
+msgstr ""
+
+msgid "Yiddish"
+msgstr ""
+
+msgid "Yoruba"
 msgstr ""
 
 msgid ""
@@ -2151,6 +2906,12 @@ msgstr ""
 msgid "Zap to channel after record EOF"
 msgstr "Revine la canal dupa finalul inregistrarii"
 
+msgid "Zhuang"
+msgstr ""
+
+msgid "Zulu"
+msgstr ""
+
 msgid "after reload list"
 msgstr ""
 
@@ -2175,6 +2936,11 @@ msgstr "Auto-start inceput"
 
 msgid "auto-start window end"
 msgstr "sfârşitul de fereastră auto-start"
+
+msgid ""
+"by\n"
+"Coolman, betonme, Swiss-MAD & the many other volunteers."
+msgstr ""
 
 msgid "center"
 msgstr ""
@@ -2251,6 +3017,9 @@ msgid "off"
 msgstr "off"
 
 msgid "only initially"
+msgstr ""
+
+msgid "or"
 msgstr ""
 
 #, fuzzy
