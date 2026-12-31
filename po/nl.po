@@ -1,8 +1,9 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: EMC V.4.0.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-03-12 09:04+0100\n"
+"POT-Creation-Date: 2026-12-31 15:31+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: neoatomic <neoatomic@users.noreply.github.com>\n"
 "Language-Team: \n"
@@ -11,8 +12,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Poedit-Basepath: ..\n"
 "X-Generator: Poedit 3.0.1\n"
+"X-Poedit-Basepath: ..\n"
 "X-Poedit-SearchPath-0: src\n"
 
 msgid " Deleting remotely recorded and it will display an rec-error dialog on the other DB."
@@ -65,6 +66,15 @@ msgstr "(Toon optioneel DVD audiomenu)"
 msgid "*** Multiselection active ***"
 msgstr "*** Multiselectie actief ***"
 
+msgid "-- CUT --"
+msgstr ""
+
+msgid "-- REC --"
+msgstr ""
+
+msgid "-- rec --"
+msgstr ""
+
 msgid ".../foldername.jpg"
 msgstr ".../foldernaam.jpg"
 
@@ -73,6 +83,30 @@ msgstr ".../foldernaam/folder.jpg"
 
 msgid ".../foldername/foldername.jpg"
 msgstr ".../foldernaam/foldernaam.jpg"
+
+msgid "A recording that was already watched to the end is played from the beginning the next time."
+msgstr "Indien een opname de status \"gezien\" heeft, wordt de opname bij een volgende start weer vanaf het begin afgespeeld."
+
+msgid "A selection of functions can be assigned to the blue button (long press)."
+msgstr "Functie van de Blauwe knop (lang)"
+
+msgid "A selection of functions can be assigned to the blue button."
+msgstr "Een keuzelijst voor het toewijzen van een functie aan de blauwe knop."
+
+msgid "A selection of functions can be assigned to the info button (long press)."
+msgstr "Selecteer welke functie het lang indrukken van de Info knop moet uitvoeren"
+
+msgid "A selection of functions can be assigned to the red button (long press)."
+msgstr "Functie van de Rode knop (lang)"
+
+msgid "A selection of functions can be assigned to the red button."
+msgstr "Functie van de Rode knop"
+
+msgid "A selection of functions can be assigned to the yellow button (long press)."
+msgstr "Functie van de Gele knop (lang)"
+
+msgid "A selection of functions can be assigned to the yellow button."
+msgstr "Functie van de Gele knop"
 
 msgid ""
 "ATTENTION\n"
@@ -95,6 +129,9 @@ msgstr "AUDIO METADATA"
 msgid "AUTOSTART"
 msgstr "AUTOSTART"
 
+msgid "Abkhazian"
+msgstr ""
+
 msgid "About"
 msgstr "EMC info"
 
@@ -110,11 +147,33 @@ msgstr "Toevoegen aan afspeellijst"
 msgid "Add to current Playlist"
 msgstr "Toevoegen aan huidige afspeellijst"
 
+msgid "Afar"
+msgstr ""
+
+msgid "Afrikaans"
+msgstr ""
+
 msgid "After file OPs only re-scan affected dirs"
 msgstr "Na bestandbewerking alleen opnieuw scannen van betroffen mappen"
 
+msgid "After file operations only the directories that were affected are scanned again."
+msgstr "Na bestandbewerking alleen opnieuw scannen van betroffen mappen"
+
+msgid ""
+"After selecting an entry with the VIDEO/PVR button the cursor moves in the direction specified here.\n"
+"With 'up/down' the cursor follows the last direction used."
+msgstr ""
+"De cursor wordt tijdens het kiezen met de [VIDEO/PVR] knop in de ingestelde richting verplaatst.\n"
+"Met \"omhoog/omlaag\" verplaatst de cursor zich in de richting van de laatst uitgevoerde beweging."
+
 msgid "Age of finished movies in movie folder (days)"
 msgstr "Instellen hoeveel dagen de afgespeelde opnames in \"Movie\" mogen blijven."
+
+msgid "Akan"
+msgstr ""
+
+msgid "Albanian"
+msgstr ""
 
 msgid "Album:"
 msgstr "Album:"
@@ -155,20 +214,87 @@ msgstr "Alfabetisch meta"
 msgid "Alpha sort meta date newest"
 msgstr "Alfa meta datum nieuwste"
 
+msgid ""
+"Also search linked directories (symlinks) for media structures (e.g. DVD).\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr ""
+"Niet in (submappen van) symlinks  naar DVD-structuren zoeken.\n"
+"Dit voorkomt het ongewenst opstarten van andere dragers zoals harde schijven, NAS e.d."
+
 msgid "Always save current Playlist"
 msgstr "Huidige afspeellijst altijd opslaan"
 
 msgid "Always save last played progress as marker"
 msgstr "Laatste afspeelpositie altijd als markeerpunt bewaren"
 
+msgid "Amharic"
+msgstr ""
+
+msgid "Arabic"
+msgstr ""
+
+msgid "Aragonese"
+msgstr ""
+
+msgid "Armenian"
+msgstr ""
+
 msgid "Artist:"
 msgstr "Artiest:"
+
+#, fuzzy
+msgid ""
+"Ask for confirmation before files are moved to the trashcan.\n"
+"Deleting files permanently always requires a confirmation."
+msgstr "Indien actief en de prullenbak is in gebruik zal EMC nooit een bevestiging vragen."
+
+msgid "Assamese"
+msgstr ""
 
 msgid "Automatic timers list cleaning"
 msgstr "Automatisch timers opschonen"
 
 msgid "Available plugins menu"
 msgstr "Menu beschikbare plugins"
+
+msgid "Avaric"
+msgstr ""
+
+msgid "Avestan"
+msgstr ""
+
+msgid "Avoid file operations in the directories listed in '/etc/enigma2/emc-noscan.cfg' while the device is in standby."
+msgstr "Limiteer de bestandsbewerkingen van mappen in de emc-noscan.cfg"
+
+msgid "Aymara"
+msgstr ""
+
+msgid "Azerbaijani"
+msgstr ""
+
+msgid "Bambara"
+msgstr ""
+
+msgid "Bashkir"
+msgstr ""
+
+msgid "Basque"
+msgstr ""
+
+msgid "Begin of the time window for the automatic restart."
+msgstr "Stel de begin tijd in"
+
+msgid "Belarusian"
+msgstr ""
+
+msgid "Bengali"
+msgstr ""
+
+msgid "Bihari"
+msgstr ""
+
+msgid "Bislama"
+msgstr ""
 
 msgid "Black"
 msgstr "Zwart"
@@ -179,11 +305,23 @@ msgstr "Functie van de Blauwe knop"
 msgid "Bookmark"
 msgstr "Bladwijzers"
 
+msgid "Bosnian"
+msgstr ""
+
 msgid "Both"
 msgstr "Beide"
 
 msgid "Bouquet buttons behaviour"
 msgstr "Functie van de Bouquet knop"
+
+msgid "Breton"
+msgstr ""
+
+msgid "Bulgarian"
+msgstr ""
+
+msgid "Burmese"
+msgstr ""
 
 msgid "Button disabled"
 msgstr "Knop uitgeschakeld"
@@ -197,11 +335,21 @@ msgstr "CSFD"
 msgid "CSFD Info"
 msgstr "CSFD Info"
 
-msgid "Can not save "
-msgstr "Kan niet opslaan "
+msgid "Cache recording information (useful for network shares)"
+msgstr ""
 
-msgid "Can not save Cover in "
-msgstr "Kan cover niet opslaan in "
+#, python-format
+msgid ""
+"Can not save %(file)s !\n"
+" Save Cover now in %(path)s ?"
+msgstr ""
+
+#, python-format
+msgid ""
+"Can not save Cover in %s !\n"
+"\n"
+" Now you can select another folder to save the Cover."
+msgstr ""
 
 msgid "Can not save current Playlist!"
 msgstr "Kan huidige afspeellijst niet opslaan!"
@@ -234,6 +382,12 @@ msgstr "Annuleren"
 msgid "Cannot delete the parent directory."
 msgstr "Kan bovenliggende map niet verwijderen."
 
+msgid "Catalan"
+msgstr ""
+
+msgid "Chamorro"
+msgstr ""
+
 msgid "Change File/Moviename and/or Description"
 msgstr "Wijzig bestand/naam en/of beschrijving"
 
@@ -252,8 +406,17 @@ msgstr "Hfdstk"
 msgid "Chapter"
 msgstr "Hoofdstuk"
 
+msgid "Chechen"
+msgstr ""
+
 msgid "Check for dead links"
 msgstr "Controleer op niet werkende links"
+
+msgid "Chichewa; Nyanja"
+msgstr ""
+
+msgid "Chinese"
+msgstr ""
 
 msgid "Choose Directory:"
 msgstr "Selecteer map:"
@@ -272,6 +435,12 @@ msgstr "Selecteer plugin"
 
 msgid "Choose script"
 msgstr "Selecteer script"
+
+msgid "Church Slavic"
+msgstr ""
+
+msgid "Chuvash"
+msgstr ""
 
 msgid "Close EMC"
 msgstr "EMC sluiten"
@@ -296,6 +465,12 @@ msgstr "Bestanden kopiëren"
 
 msgid "Copy file(s):"
 msgstr "Kopieer bestand(en):"
+
+msgid "Cornish"
+msgstr ""
+
+msgid "Corsican"
+msgstr ""
 
 #, python-format
 msgid ""
@@ -346,6 +521,12 @@ msgstr "Creëer link"
 msgid "Creating Search List.."
 msgstr "Creëren zoeklijst..."
 
+msgid "Cree"
+msgstr ""
+
+msgid "Croatian"
+msgstr ""
+
 msgid "Current Playlist saved successfully!"
 msgstr "Huidige afspeellijst succesvol opgeslagen!"
 
@@ -379,8 +560,14 @@ msgstr "WEERGAVE-INSTELLINGEN"
 msgid "DVD / BLU-RAY / FOLDERS"
 msgstr "DVD / BLU-RAY / MAPPEN"
 
+msgid "DVD Menu"
+msgstr ""
+
 msgid "Daily cleanup time"
 msgstr "Prullenbak dagelijks leeg maken tijdstip"
+
+msgid "Danish"
+msgstr ""
 
 msgid "Dark green"
 msgstr "Donker Groen"
@@ -454,6 +641,23 @@ msgstr "Standaardkleur bekeken opnames"
 msgid "Default sort mode"
 msgstr "Standaard sorteer methode"
 
+msgid ""
+"Delay before the cover is shown.\n"
+"This way covers are not loaded while you are scrolling through the movie list."
+msgstr "Cover vertraging in ms"
+
+msgid ""
+"Delay before the description is shown in the movie list.\n"
+"(Speeds up scrolling with the up/down buttons, because the description is only loaded after this delay.)"
+msgstr ""
+"Vertraging voor het tonen van de opname beschrijving.\n"
+"(Versneld het snel bladeren met de omhoog/omlaag-knop in de opnamelijst, omdat de beschrijving later ingelezen wordt.)"
+
+msgid ""
+"Delay before the movie preview starts.\n"
+"This way the preview does not start while you are scrolling through the movie list, and a cover can be shown first."
+msgstr "Opname voorbeeld vertraging in ms"
+
 msgid "Delete"
 msgstr "Verwijderen"
 
@@ -493,6 +697,16 @@ msgstr "Vertraging actualisatie beschrijving"
 msgid "Description:"
 msgstr "Beschrijving:"
 
+msgid ""
+"Detect recordings another receiver is making on a shared volume.\n"
+"These recordings are shown with their own icon."
+msgstr ""
+"Detecteer opnames van een andere Dreambox op een gemeenschappelijk volume (bijv. een NAS).\n"
+"Deze opnames krijgen een specifiek icoon."
+
+msgid "Directories are sorted in between the movies instead of being shown at the beginning of the movie list."
+msgstr "Toon mappen in opnamelijst"
+
 msgid "Directory"
 msgstr "Map"
 
@@ -518,8 +732,23 @@ msgstr "Map-cover zoeken"
 msgid "Disable EMC"
 msgstr "EMC uitschakelen"
 
+msgid ""
+"Disable EMC (the movie list) completely.\n"
+"Some functions like timer list cleaning, trashcan cleanup and auto-restart remain active in the background."
+msgstr "EMC (opnamelijst) uitschakelen. Bepaalde speciale functies zoals [Timers opschonen],[Prullenbak leegmaken] en [Auto-herstart] blijven actief op de achtergrond."
+
 msgid "Display directory reading text"
 msgstr "Toon bericht bij actualiseren overzicht"
+
+msgid "Divehi"
+msgstr ""
+
+msgid ""
+"Do not search the directories listed in '/etc/enigma2/emc-noscan.cfg' for media structures (e.g. DVD).\n"
+"This can avoid an unwanted wake-up of hard disks or network drives. Changing this setting requires a GUI restart!"
+msgstr ""
+"Niet zoeken naar DVD-structuren in mappen waarvan de locaties opgenomen zijn in '/etc/enigma2/emc-hide.cfg'.  Dit voorkomt het ongewenst opstarten van andere dragers zoals harde schijven, NAS e.d.\n"
+"Het aanpassen van deze instelling vereist een herstart van Enigma2!"
 
 msgid ""
 "Do you really want to delete the cut file?\n"
@@ -571,12 +800,21 @@ msgstr "Download opname informatie"
 msgid "Download Movie Information"
 msgstr "Download  informatie"
 
+msgid "Download a cut list for the recording from Cutlist.at."
+msgstr "Download cutlist van Cutlist.at"
+
 msgid "Download cutlist from Cutlist.at"
 msgstr "Download cutlist van Cutlist.at"
 
 #, python-format
 msgid "Download: %s"
 msgstr "Download: %s"
+
+msgid "Dutch"
+msgstr ""
+
+msgid "Dzongkha"
+msgstr ""
 
 msgid "E2 Bookmark"
 msgstr "E2 Bladwijzer"
@@ -630,6 +868,13 @@ msgstr "Leegmaken EMC prullenbak mislukt!"
 msgid "EMC always reload after open"
 msgstr "EMC mappen actualiseren bij starten"
 
+msgid ""
+"EMC always starts in the 'Movie home' directory.\n"
+"Otherwise EMC opens the last used directory."
+msgstr ""
+"EMC start steeds in de Standaardmap \"Movie\".\n"
+"(In de volgende regel kan de hoofdmap \"Movie\" ingesteld worden)."
+
 msgid "EMC output directory"
 msgstr "EMC debug Locatie"
 
@@ -676,14 +921,30 @@ msgstr "Selecteer ondertiteling automatisch"
 msgid "Enable remote recordings"
 msgstr "Detecteer opnames van een andere Box"
 
+msgid ""
+"Enable the debug output of EMC. The log file is saved in the 'EMC output directory'.\n"
+"ONLY ENABLE THIS FOR TROUBLESHOOTING!"
+msgstr ""
+"Debuggen van EMC activeren. Het logbestand wordt in de map ingestelde \"EMC map\" geschreven.\n"
+"ENKEL BIJ PROBLEMEN ACTIVEREN !!!"
+
+msgid "End of the time window for the automatic restart."
+msgstr "Stel de eind tijd in"
+
 msgid "English"
 msgstr "Engels"
 
-msgid "Enter Name for Playlist"
-msgstr "Geef naam voor de afspeellijst"
-
 msgid "Enter name for new directory:"
 msgstr "Voer de naam van de nieuwe map in:"
+
+msgid "Esperanto"
+msgstr ""
+
+msgid "Estonian"
+msgstr ""
+
+msgid "Ewe"
+msgstr ""
 
 msgid "Exist"
 msgstr "Bestaat"
@@ -695,11 +956,24 @@ msgstr "Bestaat: %s"
 msgid "F1-button"
 msgstr "F1-knop"
 
+msgid "Faroese"
+msgstr ""
+
+msgid "Fijian"
+msgstr ""
+
+#, python-format
+msgid "File %s already exists!"
+msgstr ""
+
 msgid "File added to current Playlist."
 msgstr "Bestand toegevoegd aan huidige afspeellijst."
 
 msgid "File exists in current Playlist."
 msgstr "Bestand bestaat in huidige afspeellijst."
+
+msgid "File name of the debug log file."
+msgstr "Bestandsnaam van het logbestand voor het debuggen"
 
 msgid "File not available."
 msgstr "Bestand niet beschikbaar."
@@ -732,8 +1006,20 @@ msgstr ""
 "Bestand bestaat in huidige afspeellijst.\n"
 "%s"
 
+msgid "Finished timers are removed from the timer list automatically."
+msgstr "Verlopen Timers worden automatisch uit de TimerLijst verwijderd."
+
 msgid "Finished watching percent"
 msgstr "Percentage volledig afgespeeld"
+
+msgid "Finnish"
+msgstr ""
+
+msgid "First audio language to be selected, if available."
+msgstr "Eerste geluidsspoor, indien beschikbaar, dat gekozen moet worden."
+
+msgid "First subtitle language to be selected, if available."
+msgstr "Eerste taal ondertitels, indien beschikbaar, die gekozen moeten worden."
 
 msgid "Foldername:"
 msgstr "Map naam:"
@@ -757,11 +1043,23 @@ msgstr "Vrij: "
 msgid "French"
 msgstr "Frans"
 
+msgid "Fulah"
+msgstr ""
+
 msgid "GENERAL"
 msgstr "ALGEMEEN"
 
+msgid "Galician"
+msgstr ""
+
+msgid "Ganda"
+msgstr ""
+
 msgid "Genre:"
 msgstr "Genre:"
+
+msgid "Georgian"
+msgstr ""
 
 msgid "German"
 msgstr "Duits"
@@ -773,493 +1071,32 @@ msgstr "Opgegeven locatie %s bestaat niet. Veranderen a.u.b."
 msgid "Go to trashcan"
 msgstr "Ga naar de prullenbak"
 
+msgid "Greek, Modern (1453-)"
+msgstr ""
+
 msgid "Green"
 msgstr "Groen"
 
 msgid "Grey"
 msgstr "Grijs"
 
-msgid "HELP_About"
-msgstr "Opent het \"Info\" venster."
-
-msgid "HELP_After file OPs only re-scan affected dirs"
-msgstr "Na bestandbewerking alleen opnieuw scannen van betroffen mappen"
-
-msgid "HELP_Age of finished movies in movie folder (days)"
-msgstr "Instellen hoeveel dagen de afgespeelde opnames in \"Movie\" mogen blijven."
-
-msgid "HELP_Always save last played progress as marker"
+msgid "Guarani"
 msgstr ""
-"Met deze optie wordt een markeerpunt op de afspeelpositie toegevoegd als het afspelen onderbroken wordt.\n"
-"Bij het hervatten van het afspelen kan met < > knoppen gesprongen worden naar deze posities (onafhankelijk van de functie \"afspelen hervatten\")."
 
-msgid "HELP_Automatic timers list cleaning"
-msgstr "Verlopen Timers worden automatisch uit de TimerLijst verwijderd."
-
-msgid "HELP_Blue button function"
-msgstr "Een keuzelijst voor het toewijzen van een functie aan de blauwe knop."
-
-msgid "HELP_Bouquet buttons behaviour"
-msgstr "Functie van de Bouquet knop"
-
-msgid "HELP_Check for dead links"
-msgstr "Controleer op niet werkende links"
-
-msgid "HELP_Configure in etc/enigma2/emc-topdir.cfg"
-msgstr "Dit kan worden ingesteld in etc/enigma2/emc-topdir.cfg"
-
-msgid "HELP_Cover background"
-msgstr "Cover achtergrond"
-
-msgid "HELP_Cover delay in ms"
-msgstr "Cover vertraging in ms"
-
-msgid "HELP_Cursor predictive move after selection"
+msgid "Gujarati"
 msgstr ""
-"De cursor wordt tijdens het kiezen met de [VIDEO/PVR] knop in de ingestelde richting verplaatst.\n"
-"Met \"omhoog/omlaag\" verplaatst de cursor zich in de richting van de laatst uitgevoerde beweging."
 
-msgid "HELP_Daily auto-start"
-msgstr "Selecteer welke functie de auto-start timer functie moet uitvoeren"
-
-msgid "HELP_Daily cleanup time"
-msgstr "Tijdstip waarop EMC alle bestanden uit de prullenbak verwijderd die de limiet overschrijden."
-
-msgid "HELP_Date format"
-msgstr "Datum verbergen, of de datumweergave kiezen die in de opnamelijst bij elke opname weergegeven wordt."
-
-msgid "HELP_Debug output file name"
-msgstr "Bestandsnaam van het logbestand voor het debuggen"
-
-msgid "HELP_Default color highlighted"
-msgstr "Standaardkleur die wordt gebruikt voor gemarkeerde opname"
-
-msgid "HELP_Default color partially watched"
-msgstr "Standaardkleur die wordt gebruikt voor een gedeeltelijk bekeken opname"
-
-msgid "HELP_Default color recording"
-msgstr "Standaardkleur lopende opname"
-
-msgid "HELP_Default color unwatched"
-msgstr "Standaardkleur onbekeken opnames"
-
-msgid "HELP_Default color watched"
-msgstr "Standaardkleur die wordt gebruikt voor een bekeken opname"
-
-msgid "HELP_Delete validation"
-msgstr "Indien actief en de prullenbak is in gebruik zal EMC nooit een bevestiging vragen."
-
-msgid "HELP_Description field update delay"
+msgid "Haitian Creole"
 msgstr ""
-"Vertraging voor het tonen van de opname beschrijving.\n"
-"(Versneld het snel bladeren met de omhoog/omlaag-knop in de opnamelijst, omdat de beschrijving later ingelezen wordt.)"
 
-msgid "HELP_Disable EMC"
-msgstr "EMC (opnamelijst) uitschakelen. Bepaalde speciale functies zoals [Timers opschonen],[Prullenbak leegmaken] en [Auto-herstart] blijven actief op de achtergrond."
-
-msgid "HELP_Display directory reading text"
-msgstr "Toon bericht \"Mappen inlezen...\" tijdens het inlezen van mappen."
-
-msgid "HELP_Don't auto scan size of dirs from emc-noscan.cfg"
-msgstr "Niet auto scannen naar map grootte van mappen in de EMC-noscan.cfg"
-
-msgid "HELP_Download cutlist from Cutlist.at"
-msgstr "Download cutlist van Cutlist.at"
-
-msgid "HELP_Dynamic trashcan"
-msgstr "Bij de prullenbak kan het aantal opnames, de totale bestandsgrootte , of beide samen weergegeven worden."
-
-msgid "HELP_EMC always reload after open"
+msgid "Hausa"
 msgstr ""
-"Mappen opnieuw inlezen bij elke start van EMC.\n"
-"(Anders worden de gegevens uit een buffer ingelezen vanaf de 2de start.)"
 
-msgid "HELP_EMC output directory"
-msgstr "Map voor het schrijven van EMC-debuginformatie instellen"
-
-msgid "HELP_EMC path access limit"
+msgid "Hebrew"
 msgstr ""
-"Beperk de toegang tot bovenliggende mappen buiten de Standaardmap \"Movie\".\n"
-"Met de [<] en [>] knoppen (naast de Nr.0 knop) is het mogelijk deze beperking te overschrijden."
 
-msgid "HELP_EMC re-open list after Movie end"
+msgid "Herero"
 msgstr ""
-"Indien het afspelen het einde bereikt, de EMC opnamelijst opnieuw tonen.\n"
-"(Anders wordt de TV-mode terug actief.)"
-
-msgid "HELP_EMC re-open list after STOP-press"
-msgstr ""
-"Indien het afspelen afgebroken wordt, de EMC opnamelijst opnieuw tonen.\n"
-"(Anders wordt de TV-mode terug actief.)"
-
-msgid "HELP_Enable EMC debug output"
-msgstr ""
-"Debuggen van EMC activeren. Het logbestand wordt in de map ingestelde \"EMC map\" geschreven.\n"
-"ENKEL BIJ PROBLEMEN ACTIVEREN !!!"
-
-msgid "HELP_Enable daily trashcan cleanup"
-msgstr "EMC verwijderd oude bestanden uit de prullenbak, van zodra ze de limiet bereiken die in de volgende regel ingesteld wordt."
-
-msgid "HELP_Enable playback AC3-track first"
-msgstr "Selecteer AC3-geluidsspoor eerst"
-
-msgid "HELP_Enable playback auto-language selection"
-msgstr "De automatische selectie van het geluidsspooor activeren."
-
-msgid "HELP_Enable playback auto-subtitling"
-msgstr "De automatische selectie van de ondertitels activeren."
-
-msgid "HELP_Enable remote recordings"
-msgstr ""
-"Detecteer opnames van een andere Dreambox op een gemeenschappelijk volume (bijv. een NAS).\n"
-"Deze opnames krijgen een specifiek icoon."
-
-msgid "HELP_Fallback Cover"
-msgstr "Toon terugval cover"
-
-msgid "HELP_Finished watching percent"
-msgstr ""
-"Specifieer welk percentage van de voortgang aanzien wordt als \"gezien\". \n"
-"De voortgangsbalk wordt groen."
-
-msgid "HELP_Force standby after auto-start"
-msgstr "Forceer stand-by na een automatische herstart"
-
-msgid "HELP_Hide movies being deleted"
-msgstr ""
-"De opname wordt verborgen tijdens het verwijderen.\n"
-"(Het verwijderen wordt altijd in de achtergrond uitgevoerd.)"
-
-msgid "HELP_Hide movies being moved"
-msgstr ""
-"De wordt verborgen tijdens het verplaatsen.\n"
-"(Het verplaatsen wordt altijd in de achtergrond uitgevoerd.)"
-
-msgid "HELP_Horizontal alignment for count / size"
-msgstr "Horizontale uitlijning voor totaal / grootte"
-
-msgid "HELP_Horizontal alignment for date"
-msgstr "Horizontale uitlijning voor datum"
-
-msgid "HELP_How many days files may remain in trashcan"
-msgstr ""
-"Instellen hoeveel dagen de bestanden in de prullenbak blijven alvorens EMC deze definitief verwijderd.\n"
-"(Indien ingesteld op [0] worden de bestanden onmiddellijk verwijderd)."
-
-msgid "HELP_Icon shown for initially unknown count / size"
-msgstr "Toon pictogram voor aanvankelijk onbekend aantal / grootte"
-
-msgid "HELP_Jump to first mark when playing movie"
-msgstr ""
-"Automatisch naar het eerste markeerpunt springen indien beschikbaar in het begin van een opname.\n"
-"(Kan helpen om de voorlooptijd automatisch te overbruggen.)"
-
-msgid "HELP_Key period value (50-900)"
-msgstr "Tijd tot de knopdruk herhaald wordt bij blijvend indrukken van de knop."
-
-msgid "HELP_Key repeat value (250-900)"
-msgstr "Snelheid waarmee de knopdruk herhaald wordt bij blijvend indrukken van de knop."
-
-msgid "HELP_Latest Recordings directory limit"
-msgstr "Nieuwste opnames map limiet"
-
-msgid "HELP_Latest Recordings directory use emc-noscan.cfg"
-msgstr "Nieuwste opnames map gebruik emc-noscan.cfg"
-
-msgid "HELP_Leave Movie with Exit"
-msgstr "Het afspelen van een opname kan afgebroken worden met de EXIT knop, als alternatief voor de STOP knop."
-
-msgid "HELP_Limit file operations in dirs from emc-noscan.cfg"
-msgstr "Limiteer de bestandsbewerkingen van mappen in de emc-noscan.cfg"
-
-msgid "HELP_List entries to skip"
-msgstr ""
-"Weergeven invoer tot en met overslaan\n"
-"Functie omschrijving klopt mogelijk niet.! (Origineel : List entries to skip)"
-
-msgid "HELP_Listbox is skin able"
-msgstr ""
-"De weergave van de opnamelijst volgens de Skin (indien beschikbaar) wordt toegepast (enkel <widget name=\"list\").\n"
-"Anders wordt de opnamelijst weergegeven zoals in de EMC instellingen bepaald."
-
-msgid "HELP_Long Blue button function"
-msgstr "Functie van de Blauwe knop (lang)"
-
-msgid "HELP_Long Red button function"
-msgstr "Functie van de Rode knop (lang) "
-
-msgid "HELP_Long Yellow button function"
-msgstr "Functie van de Gele knop (lang)"
-
-msgid "HELP_LongInfo Button"
-msgstr "Selecteer welke functie het lang indrukken van de Info knop moet uitvoeren"
-
-msgid "HELP_Mark new recordings with a star"
-msgstr "Markeer nieuwe opnames met een ster"
-
-msgid "HELP_Minimum file cache limit"
-msgstr "Minimale bestands cache limiet ( 0=cache alles)"
-
-msgid "HELP_Move finished movies in trashcan"
-msgstr "Verplaats alle afgespeelde (geziene) opnames van \"Movie\" naar de prullenbak, van zodra ze de limiet bereiken die in de volgende regel ingesteld wordt."
-
-msgid "HELP_Movie home at start"
-msgstr ""
-"EMC start steeds in de Standaardmap \"Movie\".\n"
-"(In de volgende regel kan de hoofdmap \"Movie\" ingesteld worden)."
-
-msgid "HELP_Movie home home path"
-msgstr "Instellen standaardmap voor opnames. De standaard map is Movie."
-
-msgid "HELP_Movie preview delay in ms"
-msgstr "Opname voorbeeld vertraging in ms"
-
-msgid "HELP_Movie preview offset in seconds"
-msgstr "Opname voorbeeld offset vertraging in ms"
-
-msgid "HELP_No resume below 10 seconds"
-msgstr ""
-"Markeerpunten tijdens de eerste 10 seconden negeren.\n"
-"Indien het afspelen tijdens de eerste 10 seconden onderbroken wordt, zal bij het volgende afspelen geen \"hervatten\" voorgesteld worden."
-
-msgid "HELP_Own Path to movie picons"
-msgstr "Eigen locatie van opname picons"
-
-msgid "HELP_Path to movie picons"
-msgstr "Locatie  picons"
-
-msgid "HELP_Position movie picons"
-msgstr "Stel de positie in van de  picons"
-
-msgid "HELP_Preferred EPG language"
-msgstr "Hier kan de voorkeurstaal voor de EPG ingesteld worden."
-
-msgid "HELP_Primary playback audio language"
-msgstr "Eerste geluidsspoor, indien beschikbaar, dat gekozen moet worden."
-
-msgid "HELP_Primary playback subtitle language"
-msgstr "Eerste taal ondertitels, indien beschikbaar, die gekozen moeten worden."
-
-msgid "HELP_Red button function"
-msgstr "Functie van de Rode knop"
-
-msgid "HELP_Replace special chars in title"
-msgstr "Vervang underscores en punten in de bestandsnaam door spatie."
-
-msgid "HELP_Resolve links and show real path"
-msgstr "Verwijzingen van (symbolische) links worden verwijderd. Bij problemen met \"spinners\" of het ontwaken van een NAS, deze keuze uitschakelen. (De locatie wordt bij \"Uitgebreide beschrijving\" getoond.)"
-
-msgid "HELP_Rewind finished movies before playing"
-msgstr "Indien een opname de status \"gezien\" heeft, wordt de opname bij een volgende start weer vanaf het begin afgespeeld."
-
-msgid "HELP_Scan for DVD structures"
-msgstr ""
-"In geen enkele map naar DVD-structuren zoeken.\n"
-"Dit voorkomt het ongewenst opstarten van andere dragers zoals harde schijven, NAS e.d."
-
-msgid "HELP_Scan for bluray structures"
-msgstr "Naar Bluray-structuren zoeken"
-
-msgid "HELP_Scan for bluray structures in .iso"
-msgstr "Naar Bluray-structuren zoeken in .iso"
-
-msgid "HELP_Scan for movie structures"
-msgstr "Naar opname-structuren zoeken"
-
-msgid "HELP_Secondary playback audio language"
-msgstr "Tweede geluidsspoor, indien beschikbaar, dat gekozen moet worden."
-
-msgid "HELP_Secondary playback subtitle language"
-msgstr "Tweede taal ondertitels, indien beschikbaar, die gekozen moeten worden."
-
-msgid "HELP_Short watching percent"
-msgstr ""
-"Specifieer welk percentage van de voortgang aanzien wordt als \"wordt afgespeeld\". \n"
-"De voortgangsbalk wordt blauw."
-
-msgid "HELP_Show Bookmarks in movielist"
-msgstr "Toon bladwijzers in de opnamelijst"
-
-msgid "HELP_Show Cover"
-msgstr "Toon cover"
-
-msgid "HELP_Show Cut-Nr if exist"
-msgstr ""
-"Indien Enigma2 herstart tijdens een opname, wordt de opname automatisch hervat met een volgnummer aan het einde van de bestandsnaam.\n"
-"Met deze optie wordt dit volgnummer aan de titel toegevoegd."
-
-msgid "HELP_Show EMC in extensions menu"
-msgstr ""
-"EMC-plugin verbergen of tonen in het extensie-menu.\n"
-"Het extensie-menu is normaliter via de blauwe toets te bereiken."
-
-msgid "HELP_Show EMC in main menu"
-msgstr ""
-"EMC verbergen of tonen in het hoofd-menu.\n"
-"Het hoofd-menu is normaliter met de menu toets te bereiken."
-
-msgid "HELP_Show Latest Recordings directory"
-msgstr ""
-"Een virtuele map tonen in \"Movie\" met een lijst van de recentste opnames. Eveneens voor de sub mappen van \"Movie\".\n"
-"(Enkel 1 pagina)"
-
-msgid "HELP_Show Movie Format"
-msgstr "De bestandsextensie (bestandsformaat) wordt weergegeven. bv *.mkv , *.mp4"
-
-msgid "HELP_Show Path if no extended description available"
-msgstr "Toon locatie wanneer geen omschrijving beschikbaar is"
-
-msgid "HELP_Show VLC directory"
-msgstr "VLC map verbergen of tonen, enkel indien VlcPlayerExtended Plugin geïnstalleerd is."
-
-msgid "HELP_Show audio metadata"
-msgstr "Toon geluids-metadata"
-
-msgid "HELP_Show directories"
-msgstr "Toon mappen"
-
-msgid "HELP_Show directories information"
-msgstr "Bij mappen kan het aantal opnames, de totale bestandsgrootte , of beide weergegeven worden."
-
-msgid "HELP_Show directories within movielist"
-msgstr "Toon mappen in opnamelijst"
-
-msgid "HELP_Show directory size in skin"
-msgstr "Toon de gebruikte ruimte van een map in de skin"
-
-msgid "HELP_Show experimental options"
-msgstr "Toont experimentele instellingen die kunnen worden gebruikt"
-
-msgid "HELP_Show link arrow"
-msgstr "Toon link pijl"
-
-msgid "HELP_Show message if file added to playlist"
-msgstr "Toon bericht bij toevoegen aan afspeellijst"
-
-msgid "HELP_Show movie icons"
-msgstr "Een overeenstemmende icon wordt weergegeven in de opnamelijst."
-
-msgid "HELP_Show movie picons"
-msgstr "Toon opname picons"
-
-msgid "HELP_Show movie preview"
-msgstr "Toon voorbeeld"
-
-msgid "HELP_Show movie progress"
-msgstr "Een voortgangsindicatie (balk of percentage) wordt weergegeven in de opnamelijst voor de opnamenaam."
-
-msgid "HELP_Show plugin config in extensions menu"
-msgstr ""
-"EMC-instellingen verbergen of tonen in het extensie-menu.\n"
-"Het extensie-menu is normaliter via de blauwe knop te bereiken."
-
-msgid "HELP_Show real length of running records"
-msgstr "Toon werkelijke lengte van lopende opnames"
-
-msgid "HELP_Show symlinks"
-msgstr "Toon symlinks"
-
-msgid "HELP_Show trashcan directory"
-msgstr ""
-"Laat de prullenbak in de opnamelijst zien.\n"
-"(De prullenbak kan in elk geval via het menu worden opgeroepen, zelfs wanneer het verborgen is.)"
-
-msgid "HELP_Sort mode at startup"
-msgstr "Standaard sorteer methode"
-
-msgid "HELP_Start EMC with"
-msgstr "Selecteer de knop voor het opstarten van EMC instellen."
-
-msgid "HELP_Style for original EMC-skin (needs reopen)"
-msgstr "Selecteer de stijl voor de ogionele EMC-skin die gebruikt moet worden. (herstart EMC noodzakelijk)"
-
-msgid "HELP_Tertiary playback audio language"
-msgstr "Derde geluidsspoor, indien beschikbaar, dat gekozen moet worden."
-
-msgid "HELP_Tertiary playback subtitle language"
-msgstr "Derde taal ondertitels, indien beschikbaar, die gekozen moeten worden."
-
-msgid "HELP_Text shown for initially unknown count and size"
-msgstr "Toon aanvankelijk onbekend aantal bestanden en grootte als"
-
-msgid "HELP_Text shown for initially unknown directory size"
-msgstr "Toon aanvankelijk onbekende map grootte als"
-
-msgid "HELP_Text shown for initially unknown file count"
-msgstr "Toon aanvankelijk onbekend aantal bestanden als"
-
-msgid "HELP_Trashcan enable"
-msgstr ""
-"Instellen van de prullenbak.\n"
-"Drukken op [verwijderen] zal de opnames naar de prullenbak verplaatsen i.p.v. deze onmiddellijk te verwijderen."
-
-msgid "HELP_Trashcan path"
-msgstr ""
-"Instellen van de locatie van de prullenbak.\n"
-"Drukken op [verwijderen] zal de opnames naar de prullenbak verplaatsen i.p.v. deze onmiddellijk te verwijderen."
-
-msgid "HELP_Try to load extra title and more from .meta files"
-msgstr ""
-"Titels worden van het .meta-bestand geladen indien beschikbaar.\n"
-"In andere gevallen wordt de titel uit de bestandsnaam afgeleid.\n"
-"(Indien zowel .meta als .eit geactiveerd zijn, wordt eerst het .meta-bestand gelezen.)"
-
-msgid "HELP_Try to load titles from .eit files"
-msgstr ""
-"Titels worden van het .eit-bestand geladen indien beschikbaar.\n"
-"In andere gevallen wordt de titel uit de bestandsnaam afgeleid.\n"
-"(Indien zowel .meta als .eit geactiveerd zijn, wordt eerst het .meta-bestand gelezen.)"
-
-msgid "HELP_Try to load titles from .meta files"
-msgstr ""
-"Titels worden van het .meta-bestand geladen indien beschikbaar.\n"
-"In andere gevallen wordt de titel uit de bestandsnaam afgeleid.\n"
-"(Indien zowel .meta als .eit geactiveerd zijn, wordt eerst het .meta-bestand gelezen.)"
-
-msgid "HELP_Use cache for files and directories"
-msgstr "Gebruikt cache voor bestanden en mappen"
-
-msgid "HELP_Use original EMC-skin (needs reopen)"
-msgstr "Hiermee wordt de originele EMC-skin gebruikt en niet de variant uit de Enigma2 skin. Matrix-HD, Karven enz."
-
-msgid "HELP_Wake device when entering dir from emc-noscan.cfg"
-msgstr "Apparaat ontwaken bij het openen van map uit emc-noscan.cfg"
-
-msgid "HELP_Yellow button function"
-msgstr "Functie van de Gele knop"
-
-msgid "HELP_Zap to channel after record EOF"
-msgstr "Nadat een opname is beëindigd wordt teruggekeerd naar de TV zender"
-
-msgid "HELP_auto-start window begin"
-msgstr "Stel de begin tijd in"
-
-msgid "HELP_auto-start window end"
-msgstr "Stel de eind tijd in"
-
-msgid "HELP_cfghide_enable"
-msgstr ""
-"Verberg bestanden en mappen die opgenomen zijn in '/etc/enigma2/emc-hide.cfg'.\n"
-"Het aanpassen van deze instelling vereist een herstart van Enigma2!"
-
-msgid "HELP_cfgscan_suppress"
-msgstr ""
-"Niet zoeken naar DVD-structuren in mappen waarvan de locaties opgenomen zijn in '/etc/enigma2/emc-hide.cfg'.  Dit voorkomt het ongewenst opstarten van andere dragers zoals harde schijven, NAS e.d.\n"
-"Het aanpassen van deze instelling vereist een herstart van Enigma2!"
-
-msgid "HELP_hide_MiniTV"
-msgstr "Verberg het Mini-TV scherm"
-
-msgid "HELP_hide_MiniTV cover"
-msgstr "Mini-TV cover verbergen"
-
-msgid "HELP_hide_MiniTV_method"
-msgstr "Mini-TV verberg methode"
-
-msgid "HELP_scan_linked"
-msgstr ""
-"Niet in (submappen van) symlinks  naar DVD-structuren zoeken.\n"
-"Dit voorkomt het ongewenst opstarten van andere dragers zoals harde schijven, NAS e.d."
 
 msgid "Hide Cover"
 msgstr "Cover verbergen"
@@ -1278,6 +1115,22 @@ msgstr "Verberg opnames die gewist worden"
 
 msgid "Hide movies being moved"
 msgstr "Verberg opnames die verplaatst worden"
+
+msgid "Hide the MiniTV in the background while a cover is shown."
+msgstr "Mini-TV cover verbergen"
+
+msgid ""
+"Hide the files and directories listed in '/etc/enigma2/emc-hide.cfg'.\n"
+"Changing this setting requires a GUI restart!"
+msgstr ""
+"Verberg bestanden en mappen die opgenomen zijn in '/etc/enigma2/emc-hide.cfg'.\n"
+"Het aanpassen van deze instelling vereist een herstart van Enigma2!"
+
+msgid "Hindi"
+msgstr ""
+
+msgid "Hiri Motu"
+msgstr ""
 
 msgid "HomeEnd"
 msgstr "HomeEnd"
@@ -1305,6 +1158,9 @@ msgstr ""
 "Hoe bestanden kopiëren:\n"
 "Selecteer een opname met de VIDEO-knop, met de cursor de doelmap kiezen en daarna op de gele knop drukken."
 
+msgid "Hungarian"
+msgstr ""
+
 msgid "IMDBSearch / EMC-TMDBInfo / TMDBInfo / TMBDInfo / CSFDInfo"
 msgstr "IMDBSearch / EMC-TMDBInfo / TMDBInfo / TMBDInfo / CSFDInfo"
 
@@ -1314,14 +1170,74 @@ msgstr "IMDb"
 msgid "IMDb Search"
 msgstr "IMDb zoeken"
 
+msgid "Icelandic"
+msgstr ""
+
 msgid "Icon shown for initially unknown count / size"
 msgstr "Toon pictogram voor aanvankelijk onbekend aantal / grootte"
+
+msgid "Ido"
+msgstr ""
+
+msgid "If movies are played with a distorted aspect ratio, it can help not to stop live TV but to reduce the MiniTV to a single pixel."
+msgstr "Mini-TV verberg methode"
+
+msgid "If the end of a running recording is reached during playback, e.g. by fast forward or by skipping, EMC is closed and the live channel of the recording is shown."
+msgstr "Nadat een opname is beëindigd wordt teruggekeerd naar de TV zender"
+
+msgid ""
+"If the receiver restarts during a recording, the recording is continued in a new file with a number at the end of the file name.\n"
+"With this option the number is appended to the title."
+msgstr ""
+"Indien Enigma2 herstart tijdens een opname, wordt de opname automatisch hervat met een volgnummer aan het einde van de bestandsnaam.\n"
+"Met deze optie wordt dit volgnummer aan de titel toegevoegd."
+
+msgid "Igbo"
+msgstr ""
+
+msgid ""
+"Ignore a resume position within the first 10 seconds.\n"
+"If playback is stopped during the first 10 seconds, no resume is offered the next time."
+msgstr ""
+"Markeerpunten tijdens de eerste 10 seconden negeren.\n"
+"Indien het afspelen tijdens de eerste 10 seconden onderbroken wordt, zal bij het volgende afspelen geen \"hervatten\" voorgesteld worden."
+
+msgid "Indonesian"
+msgstr ""
 
 msgid "Information"
 msgstr "Informatie"
 
+msgid "Interlingua (International Auxiliary Language Association)"
+msgstr ""
+
+msgid "Interlingue"
+msgstr ""
+
+msgid "Inuktitut"
+msgstr ""
+
+msgid "Inupiaq"
+msgstr ""
+
+msgid "Irish"
+msgstr ""
+
 msgid "Italian"
 msgstr "Italiaans"
+
+msgid "Japanese"
+msgstr ""
+
+msgid "Javanese"
+msgstr ""
+
+msgid ""
+"Jump automatically to the first marker if it is located at the beginning of the recording.\n"
+"(This can help to skip the lead time automatically.)"
+msgstr ""
+"Automatisch naar het eerste markeerpunt springen indien beschikbaar in het begin van een opname.\n"
+"(Kan helpen om de voorlooptijd automatisch te overbruggen.)"
 
 msgid "Jump to first mark when playing movie"
 msgstr "Automatisch naar het eerste markeerpunt springen bij afspelen"
@@ -1329,17 +1245,67 @@ msgstr "Automatisch naar het eerste markeerpunt springen bij afspelen"
 msgid "KEYMAPPING"
 msgstr "KNOP TOEWIJZINGEN"
 
+msgid "Kalaallisut"
+msgstr ""
+
+msgid "Kannada"
+msgstr ""
+
+msgid "Kanuri"
+msgstr ""
+
+msgid "Kashmiri"
+msgstr ""
+
+msgid "Kazakh"
+msgstr ""
+
+msgid ""
+"Keep the content of directories that were already read in memory.\n"
+"The movie list opens faster and sleeping disks are not woken up."
+msgstr "Gebruikt cache voor bestanden en mappen"
+
 msgid "Key period value (50-900)"
 msgstr "Toetsduur (50-900)"
 
 msgid "Key repeat value (250-900)"
 msgstr "Toets herhaalwaarde (250-900)"
 
+msgid "Khmer"
+msgstr ""
+
+msgid "Kikuyu"
+msgstr ""
+
+msgid "Kinyarwanda"
+msgstr ""
+
+msgid "Kirghiz"
+msgstr ""
+
+msgid "Komi"
+msgstr ""
+
+msgid "Kongo"
+msgstr ""
+
+msgid "Korean"
+msgstr ""
+
+msgid "Kuanyama"
+msgstr ""
+
+msgid "Kurdish"
+msgstr ""
+
 msgid "LANGUAGE"
 msgstr "TAAL"
 
 msgid "Language:"
 msgstr "Taal:"
+
+msgid "Lao"
+msgstr ""
 
 msgid "Last played movie/playlist not available..."
 msgstr "Laatst afgespeelde opname/afspeellijst niet beschikbaar..."
@@ -1356,8 +1322,17 @@ msgstr "Nieuwste opnames map limiet"
 msgid "Latest Recordings directory use emc-noscan.cfg"
 msgstr "Nieuwste opnames map gebruik emc-noscan.cfg"
 
+msgid "Latin"
+msgstr ""
+
+msgid "Latvian"
+msgstr ""
+
 msgid "Leave Movie with Exit"
 msgstr "Stop afspelen met Exit?"
+
+msgid "Leave out the directories listed in '/etc/enigma2/emc-noscan.cfg' when the 'Latest Recordings' directory is created."
+msgstr "Nieuwste opnames map gebruik emc-noscan.cfg"
 
 msgid "Light green"
 msgstr "Licht Groen"
@@ -1371,17 +1346,38 @@ msgstr "Licht Oranje"
 msgid "Light red"
 msgstr "Licht Rood"
 
+msgid "Limburgish"
+msgstr ""
+
 msgid "Limit file operations in dirs from emc-noscan.cfg"
 msgstr "Limiteer de bestandsbewerkingen van mappen in de emc-noscan.cfg"
 
+msgid ""
+"Limits how far you can navigate up from 'Movie home' in the directory tree.\n"
+"With 'Directory up' in the EMC menu it is still possible to go beyond this limit."
+msgstr ""
+"Beperk de toegang tot bovenliggende mappen buiten de Standaardmap \"Movie\".\n"
+"Met de [<] en [>] knoppen (naast de Nr.0 knop) is het mogelijk deze beperking te overschrijden."
+
+msgid "Lingala"
+msgstr ""
+
 msgid "Link"
 msgstr "Link"
+
+msgid ""
+"Links are resolved and the real path is shown as extended description.\n"
+"Disable this option if you have problems with the spinner or with a NAS being woken up."
+msgstr "Verwijzingen van (symbolische) links worden verwijderd. Bij problemen met \"spinners\" of het ontwaken van een NAS, deze keuze uitschakelen. (De locatie wordt bij \"Uitgebreide beschrijving\" getoond.)"
 
 msgid "List entries to skip"
 msgstr "Weergeven invoer tot en met overslaan"
 
 msgid "Listbox is skin able"
 msgstr "Opnamelijst is skinbaar"
+
+msgid "Lithuanian"
+msgstr ""
 
 msgid "Load Genre:"
 msgstr "Laad genre:"
@@ -1397,6 +1393,12 @@ msgstr "Laat speeltijd:"
 
 msgid "Load Vote:"
 msgstr "Laad stemmen:"
+
+msgid "Load additional information for the title, e.g. the episode title, from the .meta file."
+msgstr ""
+"Titels worden van het .meta-bestand geladen indien beschikbaar.\n"
+"In andere gevallen wordt de titel uit de bestandsnaam afgeleid.\n"
+"(Indien zowel .meta als .eit geactiveerd zijn, wordt eerst het .meta-bestand gelezen.)"
 
 msgid "Load default settings will overwrite all settings, really load them?"
 msgstr "Standaard instellingen, zal alle instellingen herstellen. Wilt u doorgaan?"
@@ -1419,17 +1421,65 @@ msgstr "Functie van de Gele knop (lang)"
 msgid "LongInfo Button"
 msgstr "Functie van de Info knop (lang)"
 
+msgid "Luba-Katanga"
+msgstr ""
+
+msgid "Luxembourgish"
+msgstr ""
+
 msgid "MM/DD HH:MM"
 msgstr "MM/DD hh:mm"
 
+msgid "MOVIE HOME"
+msgstr ""
+
+msgid "MOVIE LIST"
+msgstr ""
+
+msgid "Macedonian"
+msgstr ""
+
+msgid "Malagasy"
+msgstr ""
+
+msgid "Malay"
+msgstr ""
+
+msgid "Malayalam"
+msgstr ""
+
+msgid "Maltese"
+msgstr ""
+
 msgid "Manage Cover"
 msgstr "Beheer cover"
+
+msgid "Manx"
+msgstr ""
+
+msgid "Maori"
+msgstr ""
+
+msgid "Marathi"
+msgstr ""
 
 msgid "Mark all movies"
 msgstr "Markeer alle opnames"
 
 msgid "Mark new recordings with a star"
 msgstr "Markeer nieuwe opnames met een ster"
+
+msgid "Mark recordings that are less than one day old and have not been watched yet with a star."
+msgstr "Markeer nieuwe opnames met een ster"
+
+msgid "Marshallese"
+msgstr ""
+
+msgid "Maximum age of the recordings shown in the 'Latest Recordings' directory."
+msgstr "Nieuwste opnames map limiet"
+
+msgid "Menu"
+msgstr ""
 
 msgid "Method of hiding MiniTV"
 msgstr "Mini-TV verbergen methode"
@@ -1439,6 +1489,12 @@ msgstr "Minimale bestands cache limiet ( 0=cache alles)"
 
 msgid "Minutes"
 msgstr "Minuten"
+
+msgid "Miscellaneous languages"
+msgstr ""
+
+msgid "Mongolian"
+msgstr ""
 
 msgid "Month"
 msgstr "Maand"
@@ -1457,6 +1513,9 @@ msgstr "Bestand verplaatsen"
 
 msgid "Move Files"
 msgstr "Bestanden verplaatsen"
+
+msgid "Move all watched recordings in 'Movie home' and its subdirectories to the trashcan when they have reached the age specified below."
+msgstr "Verplaats alle afgespeelde (geziene) opnames van \"Movie\" naar de prullenbak, van zodra ze de limiet bereiken die in de volgende regel ingesteld wordt."
 
 msgid "Move cursor down"
 msgstr "Cursor omlaag"
@@ -1552,11 +1611,27 @@ msgstr "Opnames"
 msgid "Movietitle:"
 msgstr "Opname titel:"
 
+msgid "Multiple languages"
+msgstr ""
+
 msgid "N/A"
 msgstr "Niet beschikbaar"
 
-msgid "Next auto-start in "
-msgstr "Volgende auto-start in"
+msgid "Nauru"
+msgstr ""
+
+msgid "Navajo"
+msgstr ""
+
+msgid "Ndonga"
+msgstr ""
+
+msgid "Nepali"
+msgstr ""
+
+#, python-format
+msgid "Next auto-start in %(hours)d h %(minutes)d min"
+msgstr "Volgende auto-start in %(hours)d h %(minutes)d min"
 
 msgid "No"
 msgstr "Nee"
@@ -1564,9 +1639,6 @@ msgstr "Nee"
 #, python-format
 msgid "No Cover: %s"
 msgstr "Geen cover: %s"
-
-msgid "No DVD-Player found!"
-msgstr "Geen DVD-speler gevonden!"
 
 msgid "No Movies found!"
 msgstr "Geen opnames gevonden!"
@@ -1576,6 +1648,9 @@ msgstr "Geen functie toegewezen..."
 
 msgid "No limit"
 msgstr "Geen limiet"
+
+msgid "No linguistic content"
+msgstr ""
 
 msgid "No override"
 msgstr "Niet overschrijven"
@@ -1589,20 +1664,59 @@ msgstr "Geen ongewenste bestanden gevonden."
 msgid "No script operation for VLC streams."
 msgstr "Geen script werking voor VLC streams."
 
+msgid "North Ndebele"
+msgstr ""
+
+msgid "Northern Sami"
+msgstr ""
+
+msgid "Norwegian"
+msgstr ""
+
+msgid "Norwegian Bokmål"
+msgstr ""
+
+msgid "Norwegian Nynorsk"
+msgstr ""
+
 msgid "Not all timers have been stopped. Modify them with the timer editor."
 msgstr "Niet alle timers zijn gestopt. Bewerk ze met de Timer-Editor."
 
 msgid "Nothing was found !"
 msgstr "Niets gevonden !"
 
-msgid "OSError - please reload list (EMC menu)"
-msgstr "OSError - actualiseer de lijst a.u.b. (EMC menu)"
+msgid "Number of days files remain in the trashcan before they are deleted permanently."
+msgstr ""
+"Instellen hoeveel dagen de bestanden in de prullenbak blijven alvorens EMC deze definitief verwijderd.\n"
+"(Indien ingesteld op [0] worden de bestanden onmiddellijk verwijderd)."
+
+msgid "Number of days watched recordings remain in 'Movie home' before they are moved to the trashcan."
+msgstr "Instellen hoeveel dagen de afgespeelde opnames in \"Movie\" mogen blijven."
+
+msgid ""
+"Number of list entries the bouquet buttons jump over at once.\n"
+"Only used when 'Bouquet buttons behaviour' is set to 'Skip'."
+msgstr ""
+"Weergeven invoer tot en met overslaan\n"
+"Functie omschrijving klopt mogelijk niet.! (Origineel : List entries to skip)"
 
 msgid "OTHER"
 msgstr "OVERIGE"
 
+msgid "Occitan (post 1500); Provençal"
+msgstr ""
+
 msgid "Off"
 msgstr "Uit"
+
+msgid "Ojibwa"
+msgstr ""
+
+msgid "Once a day EMC deletes the files that have been in the trashcan longer than specified below."
+msgstr "EMC verwijderd oude bestanden uit de prullenbak, van zodra ze de limiet bereiken die in de volgende regel ingesteld wordt."
+
+msgid "Only directories with more entries than specified here are kept in the cache."
+msgstr "Minimale bestands cache limiet ( 0=cache alles)"
 
 msgid "Open"
 msgstr "Open"
@@ -1622,11 +1736,32 @@ msgstr "Timerlijst openen"
 msgid "Open menu"
 msgstr "Menu openen"
 
+msgid "Opens the About dialog box."
+msgstr "Opent het \"Info\" venster."
+
 msgid "Orange"
 msgstr "Oranje"
 
+msgid "Oriya"
+msgstr ""
+
+msgid "Oromo"
+msgstr ""
+
+msgid "Ossetian; Ossetic"
+msgstr ""
+
 msgid "Own Path to movie picons"
 msgstr "Eigen locatie van opname picons"
+
+msgid "PLAYBACK"
+msgstr ""
+
+msgid "Pali"
+msgstr ""
+
+msgid "Panjabi"
+msgstr ""
 
 msgid "Path to movie picons"
 msgstr "Locatie  picons"
@@ -1634,11 +1769,28 @@ msgstr "Locatie  picons"
 msgid "Percent (%)"
 msgstr "Percent (%)"
 
+msgid ""
+"Percentage from which a movie counts as partially watched.\n"
+"The color of the progress display changes then."
+msgstr ""
+"Specifieer welk percentage van de voortgang aanzien wordt als \"wordt afgespeeld\". \n"
+"De voortgangsbalk wordt blauw."
+
+msgid ""
+"Percentage from which a movie counts as watched.\n"
+"The color of the progress display changes then."
+msgstr ""
+"Specifieer welk percentage van de voortgang aanzien wordt als \"gezien\". \n"
+"De voortgangsbalk wordt groen."
+
 msgid "Performance"
 msgstr "Prestaties"
 
 msgid "Permanently delete all files in trashcan?"
 msgstr "Alle opnames uit de prullenbak definitief verwijderen?"
+
+msgid "Persian"
+msgstr ""
 
 msgid "Play All"
 msgstr "Alles afspelen"
@@ -1661,6 +1813,12 @@ msgstr "Speel willekeurig uit huidige afspeellijst"
 msgid "Play selected movie(s)"
 msgstr "Geselecteerde opname(s) afspelen"
 
+msgid "Play the selected recording in the MiniTV after the delay set below."
+msgstr "Toon voorbeeld"
+
+msgid "Playback can be stopped with the EXIT button in addition to the STOP button."
+msgstr "Het afspelen van een opname kan afgebroken worden met de EXIT knop, als alternatief voor de STOP knop."
+
 msgid "Playlist Options"
 msgstr "Afspeellijst instellingen"
 
@@ -1679,14 +1837,20 @@ msgstr ""
 "\n"
 "Probeer de afspeellijst met een andere naam op te slaan?"
 
+msgid "Plugin not found!"
+msgstr ""
+
+msgid "Polish"
+msgstr ""
+
 msgid "Portuguese"
 msgstr "Portugees"
 
 msgid "Position movie picons"
 msgstr "Positie  picons"
 
-msgid "Preferred EPG language"
-msgstr "EPG taal voorkeur"
+msgid "Prefer AC3 tracks when an audio track is selected automatically."
+msgstr "Selecteer AC3-geluidsspoor eerst"
 
 msgid "Preferred cover resolution (if possible):"
 msgstr "Voorkeurs resolutie cover (als mogelijk):"
@@ -1714,6 +1878,12 @@ msgstr "Vooruitgang aflopend (P-)"
 
 msgid "ProgressBar"
 msgstr "Voortgangsbalk"
+
+msgid "Pushto"
+msgstr ""
+
+msgid "Quechua"
+msgstr ""
 
 msgid "REC"
 msgstr "REC"
@@ -1784,6 +1954,9 @@ msgstr "Hernoem geselecteerde opname(s)"
 msgid "Replace special chars in title"
 msgstr "Vervang speciale tekens in de titel"
 
+msgid "Replace underscores and dots in titles with spaces."
+msgstr "Vervang underscores en punten in de bestandsnaam door spatie."
+
 msgid "Reset marker from selected movie(s)"
 msgstr "Verwijder markering van geselecteerde opname(s)"
 
@@ -1800,14 +1973,38 @@ msgstr "Afspelen hervatten"
 msgid "Rewind finished movies before playing"
 msgstr "Terugspoelen van bekeken opnames voor het afspelen"
 
+msgid "Romanian"
+msgstr ""
+
+msgid "Romansh"
+msgstr ""
+
+msgid "Rundi"
+msgstr ""
+
 msgid "Runtime:"
 msgstr "Speeltijd:"
+
+msgid "Russian"
+msgstr ""
 
 msgid "SINGLE COVER-SEARCH"
 msgstr ""
 
 msgid "SKIN-SETTINGS"
 msgstr "SKIN-INSTELLINGEN"
+
+msgid "Samoan"
+msgstr ""
+
+msgid "Sango"
+msgstr ""
+
+msgid "Sanskrit"
+msgstr ""
+
+msgid "Sardinian"
+msgstr ""
 
 msgid "Save"
 msgstr "Bevestigen"
@@ -1820,6 +2017,11 @@ msgstr "Huidige afspeellijst opslaan"
 
 msgid "Save description to movie.txt file:"
 msgstr "Informatie opslaan naar movie.txt:"
+
+msgid ""
+"Save title, description and length of the recordings in a file on the receiver.\n"
+"This way large directories, especially on network shares, open quickly even after a restart."
+msgstr ""
 
 msgid "Scan for DVD structures"
 msgstr "Naar DVD-structuren zoeken"
@@ -1836,8 +2038,16 @@ msgstr "Naar opname-structuren zoeken"
 msgid "Scan linked folders"
 msgstr "Naar DVD-structuren zoeken blokkeren (symlinks)"
 
+msgid "Scottish Gaelic"
+msgstr ""
+
 msgid "Search"
 msgstr "Zoeken"
+
+msgid ""
+"Search .iso files for Blu-ray structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr "Naar Bluray-structuren zoeken in .iso"
 
 #, fuzzy
 msgid "Search Results per Search Site (without counting cover range):"
@@ -1845,6 +2055,23 @@ msgstr " (geen rekening houden met de grootte van de cover)"
 
 msgid "Search Results per Search Site:"
 msgstr "Zoekresultaten per zoeksite:"
+
+msgid ""
+"Search directories for Blu-ray structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr "Naar Bluray-structuren zoeken"
+
+msgid ""
+"Search directories for DVD structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr ""
+"In geen enkele map naar DVD-structuren zoeken.\n"
+"Dit voorkomt het ongewenst opstarten van andere dragers zoals harde schijven, NAS e.d."
+
+msgid ""
+"Search directories for movie structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr "Naar opname-structuren zoeken"
 
 msgid "Search filter for matching existing terms in the title:"
 msgstr "Zoekfilter voor overeenkomsten in termen in de titel:"
@@ -1858,6 +2085,12 @@ msgstr "Zoeken naar %s"
 
 msgid "Searching..."
 msgstr "Zoeken..."
+
+msgid "Second audio language to be selected, if available."
+msgstr "Tweede geluidsspoor, indien beschikbaar, dat gekozen moet worden."
+
+msgid "Second subtitle language to be selected, if available."
+msgstr "Tweede taal ondertitels, indien beschikbaar, die gekozen moeten worden."
 
 msgid "Secondary playback audio language"
 msgstr "Tweede voorkeur voor geluidsspoor"
@@ -1874,11 +2107,94 @@ msgstr "Spoel vooruit"
 msgid "Select Location"
 msgstr "Selecteer locatie"
 
+msgid "Select in which situations the MiniTV is hidden."
+msgstr "Verberg het Mini-TV scherm"
+
+msgid "Select the audio track automatically by the languages set below."
+msgstr "De automatische selectie van het geluidsspooor activeren."
+
+msgid "Select the background of the cover."
+msgstr "Cover achtergrond"
+
+msgid "Select the button that opens EMC."
+msgstr "Selecteer de knop voor het opstarten van EMC instellen."
+
+msgid "Select the directory for the debug log file."
+msgstr "Map voor het schrijven van EMC-debuginformatie instellen"
+
+msgid "Select the format of the date shown for each recording in the movie list, or hide the date."
+msgstr "Datum verbergen, of de datumweergave kiezen die in de opnamelijst bij elke opname weergegeven wordt."
+
+msgid ""
+"Select the layout of the original EMC skin.\n"
+"EMC has to be reopened afterwards."
+msgstr "Selecteer de stijl voor de ogionele EMC-skin die gebruikt moet worden. (herstart EMC noodzakelijk)"
+
+msgid "Select the sort order of the movie list when EMC is started."
+msgstr "Standaard sorteer methode"
+
+msgid "Select the subtitles automatically by the languages set below."
+msgstr "De automatische selectie van de ondertitels activeren."
+
+msgid "Select what the bouquet buttons do in the movie list: jump to the beginning or end of the list, skip a number of entries or change the folder."
+msgstr "Functie van de Bouquet knop"
+
+msgid "Select what the receiver does automatically once a day."
+msgstr "Selecteer welke functie de auto-start timer functie moet uitvoeren"
+
+msgid ""
+"Select when EMC checks for dead links.\n"
+"Fewer checks help to keep external disks in standby, but files that no longer exist may still be shown."
+msgstr "Controleer op niet werkende links"
+
+msgid "Select where the picons are shown."
+msgstr "Stel de positie in van de  picons"
+
+msgid "Select whether number, size or description of the directories and the trashcan are aligned left, centered or right."
+msgstr "Horizontale uitlijning voor totaal / grootte"
+
+msgid "Select whether the date is aligned left, centered or right."
+msgstr "Horizontale uitlijning voor datum"
+
+msgid "Select which bookmarks are shown in the movie list."
+msgstr "Toon bladwijzers in de opnamelijst"
+
+msgid "Serbian"
+msgstr ""
+
 msgid "Set path to save the folder Cover:"
 msgstr "Selecteer locatie voor opslaan cover map:"
 
 msgid "Set permanent sort"
 msgstr "Permanente sortering instellen"
+
+msgid ""
+"Set the path of the trashcan.\n"
+"If the trashcan is enabled, deleted files are moved to this directory."
+msgstr ""
+"Instellen van de locatie van de prullenbak.\n"
+"Drukken op [verwijderen] zal de opnames naar de prullenbak verplaatsen i.p.v. deze onmiddellijk te verwijderen."
+
+msgid "Set the path of your 'Movie home' directory."
+msgstr "Instellen standaardmap voor opnames. De standaard map is Movie."
+
+msgid "Set the path where the picons are stored."
+msgstr "Locatie  picons"
+
+msgid "Sets the default color for partially watched movies."
+msgstr "Standaardkleur die wordt gebruikt voor een gedeeltelijk bekeken opname"
+
+msgid "Sets the default color for running recordings."
+msgstr "Standaardkleur lopende opname"
+
+msgid "Sets the default color for the highlighted movie."
+msgstr "Standaardkleur die wordt gebruikt voor gemarkeerde opname"
+
+msgid "Sets the default color for unwatched movies."
+msgstr "Standaardkleur onbekeken opnames"
+
+msgid "Sets the default color for watched movies."
+msgstr "Standaardkleur die wordt gebruikt voor een bekeken opname"
 
 msgid "Settings have been Saved."
 msgstr "Instellingen zijn opgeslagen."
@@ -1888,6 +2204,9 @@ msgstr "Instellingen"
 
 msgid "Setup open"
 msgstr "Instellingen openen"
+
+msgid "Shona"
+msgstr ""
 
 msgid "Short watching percent"
 msgstr "Percentage kort afspelen"
@@ -1919,8 +2238,36 @@ msgstr "Toon locatie wanneer geen omschrijving beschikbaar is"
 msgid "Show VLC directory"
 msgstr "Toon VLC map"
 
+msgid "Show a VLC directory if the VLC player plugin is installed."
+msgstr "VLC map verbergen of tonen, enkel indien VlcPlayerExtended Plugin geïnstalleerd is."
+
+msgid "Show a default cover if no cover is available."
+msgstr "Toon terugval cover"
+
+msgid "Show a matching icon in front of each recording in the movie list."
+msgstr "Een overeenstemmende icon wordt weergegeven in de opnamelijst."
+
+msgid "Show a message whether a file could be added to the playlist or not."
+msgstr "Toon bericht bij toevoegen aan afspeellijst"
+
+msgid ""
+"Show a virtual directory with the latest recordings in 'Movie home'.\n"
+"It also contains the recordings from the subdirectories of 'Movie home'."
+msgstr ""
+"Een virtuele map tonen in \"Movie\" met een lijst van de recentste opnames. Eveneens voor de sub mappen van \"Movie\".\n"
+"(Enkel 1 pagina)"
+
+msgid "Show an arrow for symlinks."
+msgstr "Toon link pijl"
+
+msgid "Show an icon instead of the text as long as the number of files and/or the used disk space of a directory are not known yet."
+msgstr "Toon pictogram voor aanvankelijk onbekend aantal / grootte"
+
 msgid "Show audio metadata"
 msgstr "Toon geluids-metadata"
+
+msgid "Show covers if available."
+msgstr "Toon cover"
 
 msgid "Show current Playlist"
 msgstr "Toon huidige afspeellijst"
@@ -1943,8 +2290,16 @@ msgstr "Toon programma info"
 msgid "Show experimental options"
 msgstr "Toon experimentele instellingen"
 
+msgid "Show experimental options that prevent devices (hard disks, NAS) from being woken up."
+msgstr "Toont experimentele instellingen die kunnen worden gebruikt"
+
 msgid "Show fallback cover"
 msgstr "Toon terugval cover"
+
+msgid ""
+"Show how much of a recording was watched, as a progress bar or in percent.\n"
+"With 'Movie Color' the progress is only shown by the color of the icon and the text."
+msgstr "Een voortgangsindicatie (balk of percentage) wordt weergegeven in de opnamelijst voor de opnamenaam."
 
 msgid "Show info at the bottom"
 msgstr "Toon info aan de onderkant"
@@ -1976,6 +2331,31 @@ msgstr "Toon voorbeeld"
 msgid "Show movie progress"
 msgstr "Toon voortgang"
 
+msgid ""
+"Show or hide EMC in the extensions menu.\n"
+"The extensions menu is normally opened with the blue button."
+msgstr ""
+"EMC-plugin verbergen of tonen in het extensie-menu.\n"
+"Het extensie-menu is normaliter via de blauwe toets te bereiken."
+
+msgid "Show or hide EMC in the main menu."
+msgstr ""
+"EMC verbergen of tonen in het hoofd-menu.\n"
+"Het hoofd-menu is normaliter met de menu toets te bereiken."
+
+msgid "Show or hide directories in the movie list."
+msgstr "Toon mappen"
+
+msgid "Show or hide symlinks in the movie list."
+msgstr "Toon symlinks"
+
+msgid ""
+"Show or hide the EMC setup in the extensions menu.\n"
+"The extensions menu is normally opened with the blue button."
+msgstr ""
+"EMC-instellingen verbergen of tonen in het extensie-menu.\n"
+"Het extensie-menu is normaliter via de blauwe knop te bereiken."
+
 msgid "Show plugin config in extensions menu"
 msgstr "EMC-instellingen in extensie menu laten zien"
 
@@ -1984,6 +2364,37 @@ msgstr "Toon werkelijke lengte van lopende opnames"
 
 msgid "Show symlinks"
 msgstr "Toon symlinks"
+
+msgid "Show the actual length of recordings that are still running."
+msgstr "Toon werkelijke lengte van lopende opnames"
+
+msgid "Show the message 'Reading directory...' while a directory is being read."
+msgstr "Toon bericht \"Mappen inlezen...\" tijdens het inlezen van mappen."
+
+msgid "Show the metadata (tags) of audio files in the movie list."
+msgstr "Toon geluids-metadata"
+
+msgid "Show the number of recordings and/or the used disk space of the directories."
+msgstr "Bij mappen kan het aantal opnames, de totale bestandsgrootte , of beide weergegeven worden."
+
+msgid "Show the number of recordings and/or the used disk space of the trashcan."
+msgstr "Bij de prullenbak kan het aantal opnames, de totale bestandsgrootte , of beide samen weergegeven worden."
+
+msgid "Show the path if no extended description is available."
+msgstr "Toon locatie wanneer geen omschrijving beschikbaar is"
+
+msgid "Show the picon of the channel next to the movie title."
+msgstr "Toon opname picons"
+
+msgid "Show the size of the selected directory in the info area of the skin."
+msgstr "Toon de gebruikte ruimte van een map in de skin"
+
+msgid ""
+"Show the trashcan directory in the movie list.\n"
+"(The trashcan can always be opened with the EMC menu, even if it is hidden.)"
+msgstr ""
+"Laat de prullenbak in de opnamelijst zien.\n"
+"(De prullenbak kan in elk geval via het menu worden opgeroepen, zelfs wanneer het verborgen is.)"
 
 msgid "Show trashcan directory"
 msgstr "Toon prullenbak"
@@ -1997,11 +2408,20 @@ msgstr "Alles willekeurig afspelen"
 msgid "Shuffle All starting"
 msgstr "Start alles afspelen in willekeurige volgorde"
 
+msgid "Sichuan Yi"
+msgstr ""
+
+msgid "Sindhi"
+msgstr ""
+
 msgid "Single Search:"
 msgstr "Enkele zoekopdracht:"
 
 msgid "Single search"
 msgstr "Enkele zoekopdracht"
+
+msgid "Sinhalese"
+msgstr ""
 
 msgid "Skip"
 msgstr "Overslaan"
@@ -2012,6 +2432,15 @@ msgid ""
 msgstr ""
 "Opname overslaan, het bestand bestaat niet.\n"
 "\n"
+
+msgid "Slovak"
+msgstr ""
+
+msgid "Slovenian"
+msgstr ""
+
+msgid "Somali"
+msgstr ""
 
 msgid "Some settings changes require GUI restart to take effect."
 msgstr "Sommige veranderingen eisen een herstart van E2, de GUI a.u.b. opnieuw starten."
@@ -2024,6 +2453,12 @@ msgstr "Sorteer instellingen"
 
 msgid "Sort Order"
 msgstr "Sorteer volgorde"
+
+msgid "Sotho, Southern"
+msgstr ""
+
+msgid "South Ndebele"
+msgstr ""
 
 msgid "Spanish"
 msgstr "Spaans"
@@ -2049,8 +2484,20 @@ msgstr "Afspelen stoppen"
 msgid "Style for original EMC-skin (needs reopen)"
 msgstr "Stijl voor originele EMC-skin (herstart nodig)"
 
+msgid "Sundanese"
+msgstr ""
+
 msgid "Suppress scan in selected folders"
 msgstr "Naar DVD-structuren zoeken blokkeren (mappen)"
+
+msgid "Swahili"
+msgstr ""
+
+msgid "Swati"
+msgstr ""
+
+msgid "Swedish"
+msgstr ""
 
 msgid "TMBD Info"
 msgstr "TMBD Info"
@@ -2070,11 +2517,38 @@ msgstr "TV series"
 msgid "TV-button"
 msgstr "TV-knop"
 
+msgid "Tagalog"
+msgstr ""
+
+msgid "Tahitian"
+msgstr ""
+
+msgid "Tajik"
+msgstr ""
+
+msgid "Tamil"
+msgstr ""
+
+msgid "Tatar"
+msgstr ""
+
+msgid "Telugu"
+msgstr ""
+
 msgid "Tertiary playback audio language"
 msgstr "Derde voorkeur voor geluidsspoor"
 
 msgid "Tertiary playback subtitle language"
 msgstr "Derde voorkeur voor ondertiteltaal"
+
+msgid "Text shown for a directory as long as the number of files and the used disk space are not known yet."
+msgstr "Toon aanvankelijk onbekend aantal bestanden en grootte als"
+
+msgid "Text shown for a directory as long as the number of files is not known yet."
+msgstr "Toon aanvankelijk onbekend aantal bestanden als"
+
+msgid "Text shown for a directory as long as the used disk space is not known yet."
+msgstr "Toon aanvankelijk onbekende map grootte als"
 
 msgid "Text shown for initially unknown count and size"
 msgstr "Toon aanvankelijk onbekend aantal bestanden en grootte als"
@@ -2085,9 +2559,32 @@ msgstr "Toon aanvankelijk onbekende map grootte als"
 msgid "Text shown for initially unknown file count"
 msgstr "Toon aanvankelijk onbekend aantal bestanden als"
 
+msgid "Thai"
+msgstr ""
+
+msgid ""
+"The current position is saved as a marker every time playback is stopped.\n"
+"Later you can jump to these markers with the < and > buttons, independent of the resume function."
+msgstr ""
+"Met deze optie wordt een markeerpunt op de afspeelpositie toegevoegd als het afspelen onderbroken wordt.\n"
+"Bij het hervatten van het afspelen kan met < > knoppen gesprongen worden naar deze posities (onafhankelijk van de functie \"afspelen hervatten\")."
+
+msgid "The directories listed in '/etc/enigma2/emc-topdir.cfg' are shown at the beginning of the movie list."
+msgstr "Dit kan worden ingesteld in etc/enigma2/emc-topdir.cfg"
+
 #, python-format
 msgid "The directory %s is already locked. Do you want to unlock it and all its subfolders?"
 msgstr "De map %s is al vergrendeld. Wilt u deze ontgrendelen en alle onderliggende mappen?"
+
+msgid ""
+"The directory is read again every time EMC is opened.\n"
+"(Otherwise the list from the last time is shown.)"
+msgstr ""
+"Mappen opnieuw inlezen bij elke start van EMC.\n"
+"(Anders worden de gegevens uit een buffer ingelezen vanaf de 2de start.)"
+
+msgid "The file extension (file format) is appended to the title."
+msgstr "De bestandsextensie (bestandsformaat) wordt weergegeven. bv *.mkv , *.mp4"
 
 #, python-format
 msgid ""
@@ -2103,11 +2600,71 @@ msgstr ""
 "\n"
 "%s"
 
+msgid "The movie preview starts this number of seconds before the last playback position."
+msgstr "Opname voorbeeld offset vertraging in ms"
+
+msgid "The receiver is put into standby after an automatic restart."
+msgstr "Forceer stand-by na een automatische herstart"
+
+msgid ""
+"The recording is hidden from the movie list while it is being deleted.\n"
+"(It is deleted in the background in any case.)"
+msgstr ""
+"De opname wordt verborgen tijdens het verwijderen.\n"
+"(Het verwijderen wordt altijd in de achtergrond uitgevoerd.)"
+
+msgid ""
+"The recording is hidden from the movie list while it is being moved.\n"
+"(It is moved in the background in any case.)"
+msgstr ""
+"De wordt verborgen tijdens het verplaatsen.\n"
+"(Het verplaatsen wordt altijd in de achtergrond uitgevoerd.)"
+
+msgid "The size of the directories listed in '/etc/enigma2/emc-noscan.cfg' is not determined automatically."
+msgstr "Niet auto scannen naar map grootte van mappen in de EMC-noscan.cfg"
+
+msgid ""
+"The title is loaded from the .eit file if available, otherwise it is taken from the file name.\n"
+"(If .meta and .eit are enabled, the .meta file is read first.)"
+msgstr ""
+"Titels worden van het .eit-bestand geladen indien beschikbaar.\n"
+"In andere gevallen wordt de titel uit de bestandsnaam afgeleid.\n"
+"(Indien zowel .meta als .eit geactiveerd zijn, wordt eerst het .meta-bestand gelezen.)"
+
+msgid ""
+"The title is loaded from the .meta file if available, otherwise it is taken from the file name.\n"
+"(If .meta and .eit are enabled, the .meta file is read first.)"
+msgstr ""
+"Titels worden van het .meta-bestand geladen indien beschikbaar.\n"
+"In andere gevallen wordt de titel uit de bestandsnaam afgeleid.\n"
+"(Indien zowel .meta als .eit geactiveerd zijn, wordt eerst het .meta-bestand gelezen.)"
+
+msgid "Third audio language to be selected, if available."
+msgstr "Derde geluidsspoor, indien beschikbaar, dat gekozen moet worden."
+
+msgid "Third subtitle language to be selected, if available."
+msgstr "Derde taal ondertitels, indien beschikbaar, die gekozen moeten worden."
+
 msgid "This element belongs to a locked folder and cannot be deleted!"
 msgstr "Dit element behoort tot een vergrendelde map en kan niet worden verwijderd!"
 
 msgid "This folder is locked or contains a locked subfolder, unlock it first!"
 msgstr "Deze map is vergrendeld of bevat een vergrendelde onderliggende map, ontgrendel deze eerst!"
+
+msgid "Tibetan"
+msgstr ""
+
+msgid "Tigrinya"
+msgstr ""
+
+msgid "Time between two repetitions while a button is held down."
+msgstr "Snelheid waarmee de knopdruk herhaald wordt bij blijvend indrukken van de knop."
+
+msgid "Time of day when the old files in the trashcan are deleted."
+msgstr "Tijdstip waarop EMC alle bestanden uit de prullenbak verwijderd die de limiet overschrijden."
+
+msgid "Time until the repetition starts when a button is held down."
+msgstr "Tijd tot de knopdruk herhaald wordt bij blijvend indrukken van de knop."
 
 msgid "Title"
 msgstr "Titel"
@@ -2120,6 +2677,9 @@ msgstr "Verwissel zenderselectie"
 
 msgid "Toggle viewed / not viewed"
 msgstr "Verwissel gezien / niet gezien"
+
+msgid "Tonga (Tonga Islands)"
+msgstr ""
 
 msgid "Total"
 msgstr "Totaal"
@@ -2145,11 +2705,48 @@ msgstr "Probeer om titels uit .eit-bestand te lezen"
 msgid "Try to load titles from .meta files"
 msgstr "Probeer om titels uit .meta-bestand te lezen"
 
+msgid "Tsonga"
+msgstr ""
+
+msgid "Tswana"
+msgstr ""
+
+msgid "Turkish"
+msgstr ""
+
+msgid "Turkmen"
+msgstr ""
+
+msgid "Twi"
+msgstr ""
+
 msgid "UNKNOWN"
 msgstr "ONBEKEND"
 
+msgid "Uighur"
+msgstr ""
+
+msgid "Ukrainian"
+msgstr ""
+
+msgid "Unable to load movie information. Please try again later."
+msgstr ""
+
+msgid "Undetermined"
+msgstr ""
+
 msgid "Up"
 msgstr "Omhoog"
+
+msgid "Urdu"
+msgstr ""
+
+msgid ""
+"Use a trashcan. Deleted files are moved to the trashcan directory first.\n"
+"Without the trashcan files are deleted immediately after a confirmation."
+msgstr ""
+"Instellen van de prullenbak.\n"
+"Drukken op [verwijderen] zal de opnames naar de prullenbak verplaatsen i.p.v. deze onmiddellijk te verwijderen."
 
 msgid "Use cache for files and directories"
 msgstr "Gebruikt cache voor bestanden en mappen"
@@ -2157,11 +2754,32 @@ msgstr "Gebruikt cache voor bestanden en mappen"
 msgid "Use original EMC-skin (needs reopen)"
 msgstr "Gebruik originele EMC-skin (herstart nodig)"
 
+msgid ""
+"Use the look of the movie list from the active skin if available (only <widget name=\"list\">).\n"
+"Otherwise the settings of the EMC setup are used."
+msgstr ""
+"De weergave van de opnamelijst volgens de Skin (indien beschikbaar) wordt toegepast (enkel <widget name=\"list\").\n"
+"Anders wordt de opnamelijst weergegeven zoals in de EMC instellingen bepaald."
+
+msgid ""
+"Use the original EMC skin instead of the active skin.\n"
+"EMC has to be reopened afterwards."
+msgstr "Hiermee wordt de originele EMC-skin gebruikt en niet de variant uit de Enigma2 skin. Matrix-HD, Karven enz."
+
+msgid "Use your own path for the picons."
+msgstr "Eigen locatie van opname picons"
+
+msgid "Uzbek"
+msgstr ""
+
 msgid "VLC"
 msgstr "VLC"
 
 msgid "VLC Server not reachable"
 msgstr "VLC server onbereikbaar"
+
+msgid "VLC servers"
+msgstr ""
 
 msgid "VLC-Dir"
 msgstr "VLC-map"
@@ -2169,8 +2787,17 @@ msgstr "VLC-map"
 msgid "VLC-Server"
 msgstr "VLC-server"
 
+msgid "Venda"
+msgstr ""
+
 msgid "Video-button"
 msgstr "Video-knop"
+
+msgid "Vietnamese"
+msgstr ""
+
+msgid "Volapük"
+msgstr ""
 
 msgid "Vote:"
 msgstr "Stemmen:"
@@ -2196,14 +2823,46 @@ msgstr "WD YYYY/MM/DD HH:MM"
 msgid "Wake device when entering dir from emc-noscan.cfg"
 msgstr "Apparaat ontwaken bij het openen van map uit emc-noscan.cfg"
 
+msgid "Wake up the device when a directory listed in '/etc/enigma2/emc-noscan.cfg' is entered."
+msgstr "Apparaat ontwaken bij het openen van map uit emc-noscan.cfg"
+
+msgid "Walloon"
+msgstr ""
+
 msgid "Week"
 msgstr "Week"
 
 msgid "Weeks"
 msgstr "Weken"
 
+msgid "Welsh"
+msgstr ""
+
+msgid "Western Frisian"
+msgstr ""
+
+msgid ""
+"When a recording has been played to the end, the EMC movie list is shown again.\n"
+"(Otherwise you return to live TV.)"
+msgstr ""
+"Indien het afspelen het einde bereikt, de EMC opnamelijst opnieuw tonen.\n"
+"(Anders wordt de TV-mode terug actief.)"
+
+msgid ""
+"When playback is stopped, the EMC movie list is shown again.\n"
+"(Otherwise you return to live TV.)"
+msgstr ""
+"Indien het afspelen afgebroken wordt, de EMC opnamelijst opnieuw tonen.\n"
+"(Anders wordt de TV-mode terug actief.)"
+
 msgid "White"
 msgstr "Wit"
+
+msgid "Wolof"
+msgstr ""
+
+msgid "Xhosa"
+msgstr ""
 
 msgid "YYYY/MM/DD"
 msgstr "YYYY/MM/DD"
@@ -2228,6 +2887,12 @@ msgstr "Ja, met bericht"
 
 msgid "Yes, without Message"
 msgstr "Ja, zonder bericht"
+
+msgid "Yiddish"
+msgstr ""
+
+msgid "Yoruba"
+msgstr ""
 
 msgid ""
 "Your Box is about to go into DeepStandby, continue?\n"
@@ -2260,6 +2925,12 @@ msgstr ""
 msgid "Zap to channel after record EOF"
 msgstr "Keer terug naar de zender na einde opname"
 
+msgid "Zhuang"
+msgstr ""
+
+msgid "Zulu"
+msgstr ""
+
 msgid "after reload list"
 msgstr "na actualiseren lijst"
 
@@ -2283,6 +2954,11 @@ msgstr "Tijdsvenster auto-start begin"
 
 msgid "auto-start window end"
 msgstr "Tijdsvenster auto-start einde"
+
+msgid ""
+"by\n"
+"Coolman, betonme, Swiss-MAD & the many other volunteers."
+msgstr ""
 
 msgid "center"
 msgstr "midden"
@@ -2358,6 +3034,9 @@ msgstr "uit"
 
 msgid "only initially"
 msgstr "enkel bij aanvang"
+
+msgid "or"
+msgstr ""
 
 msgid "overall"
 msgstr "algeheel"

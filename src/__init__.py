@@ -6,6 +6,8 @@ from Tools.Directories import SCOPE_PLUGINS, resolveFilename
 
 loadSkin("/usr/lib/enigma2/python/Plugins/Extensions/EnhancedMovieCenter/CoolSkin/EMCMediaCenter_LCD.xml")
 
+PluginLanguageDomain = "EnhancedMovieCenter"
+
 defaultlang = "en"
 
 
@@ -15,7 +17,7 @@ class InitTranslations(NullTranslations):
 		localePath = resolveFilename(SCOPE_PLUGINS, "Extensions/EnhancedMovieCenter/locale")
 		try:
 			# Do not retain the temporary catalog in gettext's process-wide cache.
-			for fileName in find("EnhancedMovieCenter", localePath, all=True):
+			for fileName in find(PluginLanguageDomain, localePath, all=True):
 				with open(fileName, "rb") as source:
 					self.add_fallback(GNUTranslations(source))
 		except OSError:
@@ -30,11 +32,11 @@ def localeInit():
 	defaultlang = language.getLanguage().split("_", 1)[0]
 	if len(defaultlang) < 2:
 		defaultlang = "en"
-	bindtextdomain("EnhancedMovieCenter", resolveFilename(SCOPE_PLUGINS, "Extensions/EnhancedMovieCenter/locale"))
+	bindtextdomain(PluginLanguageDomain, resolveFilename(SCOPE_PLUGINS, "Extensions/EnhancedMovieCenter/locale"))
 
 
 def _(text):
-	return dgettext("EnhancedMovieCenter", text) if text else ""
+	return dgettext(PluginLanguageDomain, text) if text else ""
 
 
 localeInit()

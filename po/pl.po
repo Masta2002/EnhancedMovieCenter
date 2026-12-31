@@ -1,8 +1,9 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: EMC\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-03-12 09:04+0100\n"
+"POT-Creation-Date: 2026-12-31 15:31+0100\n"
 "PO-Revision-Date: 2026-05-02 13:00+0100\n"
 "Last-Translator: @Kos\n"
 "Language-Team: special OpenATV\n"
@@ -63,6 +64,15 @@ msgstr "(pokaż opcjonalne menu audio DVD)"
 msgid "*** Multiselection active ***"
 msgstr "*** Multi wybór aktywny***"
 
+msgid "-- CUT --"
+msgstr ""
+
+msgid "-- REC --"
+msgstr ""
+
+msgid "-- rec --"
+msgstr ""
+
 msgid ".../foldername.jpg"
 msgstr ""
 
@@ -71,6 +81,30 @@ msgstr ""
 
 msgid ".../foldername/foldername.jpg"
 msgstr ""
+
+msgid "A recording that was already watched to the end is played from the beginning the next time."
+msgstr "Jeśli nagranie ze statusem \"widziany\" zostanie ponownie uruchomione, film zostanie odtworzony od początku."
+
+msgid "A selection of functions can be assigned to the blue button (long press)."
+msgstr "Funkcja długiego niebieskiego przycisku"
+
+msgid "A selection of functions can be assigned to the blue button."
+msgstr "Wybór funkcji można przypisać do niebieskiego przycisku."
+
+msgid "A selection of functions can be assigned to the info button (long press)."
+msgstr "Funkcja długiego info przycisku"
+
+msgid "A selection of functions can be assigned to the red button (long press)."
+msgstr "Funkcja długiego czerwonego przycisku"
+
+msgid "A selection of functions can be assigned to the red button."
+msgstr "Funkcjia czerwonego przycisku."
+
+msgid "A selection of functions can be assigned to the yellow button (long press)."
+msgstr "Funkcja długiego żółtego przycisku"
+
+msgid "A selection of functions can be assigned to the yellow button."
+msgstr "Funkcja żółtego przycisku"
 
 msgid ""
 "ATTENTION\n"
@@ -87,6 +121,9 @@ msgstr "AUDIO METADATA"
 msgid "AUTOSTART"
 msgstr "AUTOMATYCZNY START"
 
+msgid "Abkhazian"
+msgstr ""
+
 msgid "About"
 msgstr "O wtyczce"
 
@@ -102,11 +139,32 @@ msgstr "Dodaj do listy odtwarzania"
 msgid "Add to current Playlist"
 msgstr "Dodaj do bieżącej listy odtwarzania"
 
+msgid "Afar"
+msgstr ""
+
+msgid "Afrikaans"
+msgstr ""
+
 msgid "After file OPs only re-scan affected dirs"
 msgstr "Po operacjach na plikach ponownie skanuj tylko katalogi, których dotyczy problem"
 
+#, fuzzy
+msgid "After file operations only the directories that were affected are scanned again."
+msgstr "Po ponownym przeskanowaniu plików OP tylko dotknięte katalogi"
+
+msgid ""
+"After selecting an entry with the VIDEO/PVR button the cursor moves in the direction specified here.\n"
+"With 'up/down' the cursor follows the last direction used."
+msgstr "Przewidywany ruch kursora po zaznaczeniu"
+
 msgid "Age of finished movies in movie folder (days)"
 msgstr "Wiek ukończonych filmów w folderze filmowym (dni)"
+
+msgid "Akan"
+msgstr ""
+
+msgid "Albanian"
+msgstr ""
 
 msgid "Album:"
 msgstr ""
@@ -147,13 +205,41 @@ msgstr "Sortowanie alfabetyczne"
 msgid "Alpha sort meta date newest"
 msgstr "Sortowanie alf. wg. najnowszej daty"
 
+msgid ""
+"Also search linked directories (symlinks) for media structures (e.g. DVD).\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr ""
+"Wyłącz parsowanie dla struktur DVD w dowiązaniach symbolicznych odnoszących się do podkatalogów.\n"
+"Pozwala to uniknąć niechcianego wznawiania dysków (sieciowych)."
+
 msgid "Always save current Playlist"
 msgstr "Zawsze zapisuj aktualną listę odtwarzania"
 
 msgid "Always save last played progress as marker"
 msgstr "Zawsze zapisuj jako marker ostatnie odtwarzanie "
 
+msgid "Amharic"
+msgstr ""
+
+msgid "Arabic"
+msgstr ""
+
+msgid "Aragonese"
+msgstr ""
+
+msgid "Armenian"
+msgstr ""
+
 msgid "Artist:"
+msgstr ""
+
+#, fuzzy
+msgid ""
+"Ask for confirmation before files are moved to the trashcan.\n"
+"Deleting files permanently always requires a confirmation."
+msgstr "Po aktywacji i użyciu kosza na śmieci EMC nigdy nie poprosi o potwierdzenie."
+
+msgid "Assamese"
 msgstr ""
 
 msgid "Automatic timers list cleaning"
@@ -161,6 +247,45 @@ msgstr "Automatyczne czyszczenie listy Timerów"
 
 msgid "Available plugins menu"
 msgstr "Menu dostępnych wtyczek"
+
+msgid "Avaric"
+msgstr ""
+
+msgid "Avestan"
+msgstr ""
+
+msgid "Avoid file operations in the directories listed in '/etc/enigma2/emc-noscan.cfg' while the device is in standby."
+msgstr "Ogranicz operacje na plikach w katalogach z emc-noscan.cfg"
+
+msgid "Aymara"
+msgstr ""
+
+msgid "Azerbaijani"
+msgstr ""
+
+msgid "Bambara"
+msgstr ""
+
+msgid "Bashkir"
+msgstr ""
+
+msgid "Basque"
+msgstr ""
+
+msgid "Begin of the time window for the automatic restart."
+msgstr "Okno automatycznego uruchamiania"
+
+msgid "Belarusian"
+msgstr ""
+
+msgid "Bengali"
+msgstr ""
+
+msgid "Bihari"
+msgstr ""
+
+msgid "Bislama"
+msgstr ""
 
 msgid "Black"
 msgstr "Czarny"
@@ -171,11 +296,23 @@ msgstr "Niebieski przycisk funkcyjny"
 msgid "Bookmark"
 msgstr "Zakładki"
 
+msgid "Bosnian"
+msgstr ""
+
 msgid "Both"
 msgstr "Oba urządzenia"
 
 msgid "Bouquet buttons behaviour"
 msgstr "Zachowanie przycisków bukietu"
+
+msgid "Breton"
+msgstr ""
+
+msgid "Bulgarian"
+msgstr ""
+
+msgid "Burmese"
+msgstr ""
 
 msgid "Button disabled"
 msgstr "Przycisk wyłączony"
@@ -189,11 +326,21 @@ msgstr ""
 msgid "CSFD Info"
 msgstr ""
 
-msgid "Can not save "
-msgstr "Nie można zapisać "
+msgid "Cache recording information (useful for network shares)"
+msgstr ""
 
-msgid "Can not save Cover in "
-msgstr "Nie można zapisać okładki"
+#, python-format
+msgid ""
+"Can not save %(file)s !\n"
+" Save Cover now in %(path)s ?"
+msgstr ""
+
+#, python-format
+msgid ""
+"Can not save Cover in %s !\n"
+"\n"
+" Now you can select another folder to save the Cover."
+msgstr ""
 
 msgid "Can not save current Playlist!"
 msgstr "Nie można zapisać bieżącej playlisty!"
@@ -226,6 +373,12 @@ msgstr "Anuluj"
 msgid "Cannot delete the parent directory."
 msgstr "Nie można usunąć katalogu nadrzędnego."
 
+msgid "Catalan"
+msgstr ""
+
+msgid "Chamorro"
+msgstr ""
+
 msgid "Change File/Moviename and/or Description"
 msgstr "Zmień plik / nazwę pliku  / lub opis"
 
@@ -244,8 +397,17 @@ msgstr "Rozdział"
 msgid "Chapter"
 msgstr "Rozdział"
 
+msgid "Chechen"
+msgstr ""
+
 msgid "Check for dead links"
 msgstr "Sprawdź martwe linki"
+
+msgid "Chichewa; Nyanja"
+msgstr ""
+
+msgid "Chinese"
+msgstr ""
 
 msgid "Choose Directory:"
 msgstr "Wybierz katalog:"
@@ -264,6 +426,12 @@ msgstr "Wybierz wtyczkę"
 
 msgid "Choose script"
 msgstr "Wybierz skrypt"
+
+msgid "Church Slavic"
+msgstr ""
+
+msgid "Chuvash"
+msgstr ""
 
 msgid "Close EMC"
 msgstr "Zamknij EMC"
@@ -288,6 +456,12 @@ msgstr "Kopiuj pliki..."
 
 msgid "Copy file(s):"
 msgstr "Kopiuj pliki:"
+
+msgid "Cornish"
+msgstr ""
+
+msgid "Corsican"
+msgstr ""
 
 #, python-format
 msgid ""
@@ -338,6 +512,12 @@ msgstr "Utwórz link"
 msgid "Creating Search List.."
 msgstr "Tworzenie listy wyszukiwania.."
 
+msgid "Cree"
+msgstr ""
+
+msgid "Croatian"
+msgstr ""
+
 msgid "Current Playlist saved successfully!"
 msgstr ""
 
@@ -371,8 +551,14 @@ msgstr "USTAWIENIA WYŚWIETLANIA"
 msgid "DVD / BLU-RAY / FOLDERS"
 msgstr "DVD / BLU-RAY / FOLDERY"
 
+msgid "DVD Menu"
+msgstr ""
+
 msgid "Daily cleanup time"
 msgstr "Codzienne czyszczenie"
+
+msgid "Danish"
+msgstr ""
 
 msgid "Dark green"
 msgstr "Ciemnozielony"
@@ -446,6 +632,21 @@ msgstr "Domyślny kolor oglądanego filmu"
 msgid "Default sort mode"
 msgstr "Domyślny tryb sortowania"
 
+msgid ""
+"Delay before the cover is shown.\n"
+"This way covers are not loaded while you are scrolling through the movie list."
+msgstr "Opóźnienie okładki w ms"
+
+msgid ""
+"Delay before the description is shown in the movie list.\n"
+"(Speeds up scrolling with the up/down buttons, because the description is only loaded after this delay.)"
+msgstr "Opóźnienie wyświetlenia opisu na liście filmów."
+
+msgid ""
+"Delay before the movie preview starts.\n"
+"This way the preview does not start while you are scrolling through the movie list, and a cover can be shown first."
+msgstr "Opóźnienie podglądu filmu w ms"
+
 msgid "Delete"
 msgstr "Usuń"
 
@@ -485,6 +686,16 @@ msgstr "Opóźnienie aktualizacji pola"
 msgid "Description:"
 msgstr "Opis:"
 
+msgid ""
+"Detect recordings another receiver is making on a shared volume.\n"
+"These recordings are shown with their own icon."
+msgstr ""
+"Wykryj nagrania z innego Dreamboxa do wspólnego woluminu.\n"
+"To nagranie ma ikonę specjalną"
+
+msgid "Directories are sorted in between the movies instead of being shown at the beginning of the movie list."
+msgstr "Pokaż katalogi w liście filmów"
+
 msgid "Directory"
 msgstr "Katalog"
 
@@ -510,8 +721,23 @@ msgstr "Wyszukiwanie okładki"
 msgid "Disable EMC"
 msgstr "Wyłącz EMC"
 
+msgid ""
+"Disable EMC (the movie list) completely.\n"
+"Some functions like timer list cleaning, trashcan cleanup and auto-restart remain active in the background."
+msgstr "Wyłącz EMC"
+
 msgid "Display directory reading text"
 msgstr "Wyświetla katalog czytania tekstu"
+
+msgid "Divehi"
+msgstr ""
+
+msgid ""
+"Do not search the directories listed in '/etc/enigma2/emc-noscan.cfg' for media structures (e.g. DVD).\n"
+"This can avoid an unwanted wake-up of hard disks or network drives. Changing this setting requires a GUI restart!"
+msgstr ""
+"Nie analizuj struktur DVD w podkatalogach ze ścieżek wymienionych w '/etc/enigma2/emc-noscan.cfg'. Pozwala to uniknąć niechcianego wznawiania dysków (sieciowych).\n"
+"Zmiana tego ustawienia wymaga ponownego uruchomienia Enigma2!"
 
 msgid ""
 "Do you really want to delete the cut file?\n"
@@ -555,12 +781,21 @@ msgstr "Pobierz informacje o filmie"
 msgid "Download Movie Information"
 msgstr "Pobierz informacje o filmie"
 
+msgid "Download a cut list for the recording from Cutlist.at."
+msgstr "Pobierz listę cięć z Cutlist.at"
+
 msgid "Download cutlist from Cutlist.at"
 msgstr ""
 
 #, python-format
 msgid "Download: %s"
 msgstr "Pobrano: %s"
+
+msgid "Dutch"
+msgstr ""
+
+msgid "Dzongkha"
+msgstr ""
 
 msgid "E2 Bookmark"
 msgstr "E2 Zakładki"
@@ -612,6 +847,13 @@ msgstr "Czyszczenie kosza EMC nie powiodło się!"
 msgid "EMC always reload after open"
 msgstr "Zawsze przeładować po otwarciu"
 
+msgid ""
+"EMC always starts in the 'Movie home' directory.\n"
+"Otherwise EMC opens the last used directory."
+msgstr ""
+"EMC zaczyna się zawsze w katalogu \"Strona główna filmu\".\n"
+"(W następnym wpisie możesz ustawić katalog \"Strona główna filmu\")."
+
 msgid "EMC output directory"
 msgstr "Katalog wyjściowy EMC"
 
@@ -656,14 +898,30 @@ msgstr "Włącz auto odtwarzanie napisów"
 msgid "Enable remote recordings"
 msgstr "Włącz zdalne nagrania"
 
+msgid ""
+"Enable the debug output of EMC. The log file is saved in the 'EMC output directory'.\n"
+"ONLY ENABLE THIS FOR TROUBLESHOOTING!"
+msgstr ""
+"Aktywuj debugowanie EMC. Plik dziennika zostanie zapisany w katalogu \"Katalog wyjściowy EMC \".\n"
+"AKTYWUJ TYLKO W PRZYPADKU PROBLEMÓW !!!"
+
+msgid "End of the time window for the automatic restart."
+msgstr "Zakończenie okna automatycznego uruchamiania"
+
 msgid "English"
 msgstr "Angielski"
 
-msgid "Enter Name for Playlist"
-msgstr "Wpisz nazwę playlisty"
-
 msgid "Enter name for new directory:"
 msgstr "Wpisz nazwę nowego katalogu:"
+
+msgid "Esperanto"
+msgstr ""
+
+msgid "Estonian"
+msgstr ""
+
+msgid "Ewe"
+msgstr ""
 
 msgid "Exist"
 msgstr "Istnieje"
@@ -675,11 +933,24 @@ msgstr "Istnieje: %s"
 msgid "F1-button"
 msgstr "Przycisk F1"
 
+msgid "Faroese"
+msgstr ""
+
+msgid "Fijian"
+msgstr ""
+
+#, python-format
+msgid "File %s already exists!"
+msgstr ""
+
 msgid "File added to current Playlist."
 msgstr "Plik dodany do bieżącej listy odtwarzania."
 
 msgid "File exists in current Playlist."
 msgstr "Plik istnieje na bieżącej liście odtwarzania."
+
+msgid "File name of the debug log file."
+msgstr "Nazwa pliku dziennika do debugowania."
 
 msgid "File not available."
 msgstr "Plik nie jest dostępny."
@@ -707,8 +978,20 @@ msgstr ""
 "Plik istnieje na bieżącej liście odtwarzania:\n"
 "%s"
 
+msgid "Finished timers are removed from the timer list automatically."
+msgstr "Gotowe Timery zostaną automatycznie usunięte z Listy Timerów."
+
 msgid "Finished watching percent"
 msgstr "Koniec oglądania w procentach"
+
+msgid "Finnish"
+msgstr ""
+
+msgid "First audio language to be selected, if available."
+msgstr "Pierwszy kanał audio, który należy wybrać, jeśli jest dostępny."
+
+msgid "First subtitle language to be selected, if available."
+msgstr "Pierwszy język, który należy wybrać, jeśli jest dostępny, dla napisów."
 
 msgid "Foldername:"
 msgstr "Nazwa folderu:"
@@ -732,11 +1015,23 @@ msgstr "Wolne: "
 msgid "French"
 msgstr "Francuski"
 
+msgid "Fulah"
+msgstr ""
+
 msgid "GENERAL"
 msgstr "OGÓLNE"
 
+msgid "Galician"
+msgstr ""
+
+msgid "Ganda"
+msgstr ""
+
 msgid "Genre:"
 msgstr "Gatunek:"
+
+msgid "Georgian"
+msgstr ""
 
 msgid "German"
 msgstr "Niemiecki"
@@ -748,482 +1043,32 @@ msgstr "Dana ścieżka %s nie istnieje. Proszę zmienić."
 msgid "Go to trashcan"
 msgstr "Przejdź do kosza"
 
+msgid "Greek, Modern (1453-)"
+msgstr ""
+
 msgid "Green"
 msgstr "Zielony"
 
 msgid "Grey"
 msgstr "Szary"
 
-msgid "HELP_About"
+msgid "Guarani"
 msgstr ""
 
-msgid "HELP_After file OPs only re-scan affected dirs"
-msgstr "POMOC_Po ponownym przeskanowaniu plików OP tylko dotknięte katalogi"
-
-msgid "HELP_Age of finished movies in movie folder (days)"
+msgid "Gujarati"
 msgstr ""
 
-msgid "HELP_Always save last played progress as marker"
+msgid "Haitian Creole"
 msgstr ""
-"Dzięki tej opcji znacznik pozycji jest ustawiany za każdym razem, gdy odtwarzanie zostanie zatrzymane.\n"
-"Po ponownym uruchomieniu odtwarzania można użyć przycisków <>, aby przejść do tej pozycji (niezależnie od funkcji wznowienia)."
 
-msgid "HELP_Automatic timers list cleaning"
-msgstr "Gotowe Timery zostaną automatycznie usunięte z Listy Timerów."
-
-msgid "HELP_Blue button function"
-msgstr "Wybór funkcji można przypisać do niebieskiego przycisku."
-
-msgid "HELP_Bouquet buttons behaviour"
-msgstr "Zachowanie przycisków bukietu"
-
-msgid "HELP_Check for dead links"
-msgstr "Sprawdź, czy nie ma niedziałających linków"
-
-msgid "HELP_Configure in etc/enigma2/emc-topdir.cfg"
-msgstr "Skonfiguruj w etc/enigma2/emc-topdir.cfg"
-
-msgid "HELP_Cover background"
-msgstr "Tło okładki"
-
-msgid "HELP_Cover delay in ms"
-msgstr "Opóźnienie okładki w ms"
-
-msgid "HELP_Cursor predictive move after selection"
-msgstr "Przewidywany ruch kursora po zaznaczeniu"
-
-msgid "HELP_Daily auto-start"
-msgstr "Codzienny automatyczny start"
-
-msgid "HELP_Daily cleanup time"
-msgstr "Czas, w którym EMC usuwa wszystkie pliki w koszu poza limitem ważności."
-
-msgid "HELP_Date format"
-msgstr "Wybierz format daty i godziny, który będzie wyświetlany za plikami."
-
-msgid "HELP_Debug output file name"
-msgstr "Nazwa pliku dziennika do debugowania."
-
-msgid "HELP_Default color highlighted"
-msgstr "Domyślny kolor podświetlonego filmu"
-
-msgid "HELP_Default color partially watched"
-msgstr "Domyślny kolor dla częściowo oglądanego filmu"
-
-msgid "HELP_Default color recording"
-msgstr "Domyślny kolor do nagrywania filmu"
-
-msgid "HELP_Default color unwatched"
-msgstr "Domyślny kolor dla nieoglądanego filmu"
-
-msgid "HELP_Default color watched"
-msgstr "Domyślny kolor oglądanego filmu"
-
-msgid "HELP_Delete validation"
-msgstr "Po aktywacji i użyciu kosza na śmieci EMC nigdy nie poprosi o potwierdzenie."
-
-msgid "HELP_Description field update delay"
-msgstr "Opóźnienie wyświetlenia opisu na liście filmów."
-
-msgid "HELP_Disable EMC"
-msgstr "Wyłącz EMC"
-
-msgid "HELP_Display directory reading text"
-msgstr "Wyświetl komunikat \"Czytanie katalogu ... \" podczas czytania katalogu."
-
-msgid "HELP_Don't auto scan size of dirs from emc-noscan.cfg"
-msgstr "Nie skanuj automatycznie rozmiarów katalogów z emc-noscan.cfg"
-
-msgid "HELP_Download cutlist from Cutlist.at"
-msgstr "Pobierz listę cięć z Cutlist.at"
-
-msgid "HELP_Dynamic trashcan"
-msgstr "Wyświetl ilość nagrań i / lub ile miejsca na dysku zużyją w koszu."
-
-msgid "HELP_EMC always reload after open"
+msgid "Hausa"
 msgstr ""
-"Katalog jest odczytywany przy każdym uruchomieniu EMC.\n"
-"(W przeciwnym razie katalog zostanie odczytany z pamięci podręcznej od drugiego startu.)"
 
-msgid "HELP_EMC output directory"
-msgstr "Wybierz katalog wyjściowy dla pliku dziennika."
-
-msgid "HELP_EMC path access limit"
+msgid "Hebrew"
 msgstr ""
-"Ogranicz ścieżkę dostępu do swojego \"Domu filmowego\".\n"
-"Za pomocą przycisków [<] i [>] (obok klawisza nr 0) można pominąć ten limit naiśnij OK lub TXT-TTX."
 
-msgid "HELP_EMC re-open list after Movie end"
+msgid "Herero"
 msgstr ""
-"Jeśli odtwarzanie osiągnie koniec, lista filmów EMC zostanie ponownie wyświetlona.\n"
-"(W przeciwnym razie moduł TV ponownie się uaktywni.)"
-
-msgid "HELP_EMC re-open list after STOP-press"
-msgstr ""
-"Jeśli odtwarzanie zostanie zatrzymane, lista filmów EMC zostanie ponownie wyświetlona.\n"
-"(W przeciwnym razie moduł TV ponownie się uaktywni.)"
-
-msgid "HELP_Enable EMC debug output"
-msgstr ""
-"Aktywuj debugowanie EMC. Plik dziennika zostanie zapisany w katalogu \"Katalog wyjściowy EMC \".\n"
-"AKTYWUJ TYLKO W PRZYPADKU PROBLEMÓW !!!"
-
-msgid "HELP_Enable daily trashcan cleanup"
-msgstr "EMC usuwa stare pliki z kosza, gdy osiągną limit wygaśnięcia ustawiony w następnym wpisie."
-
-msgid "HELP_Enable playback AC3-track first"
-msgstr "Najpierw włącz odtwarzanie ścieżki AC3"
-
-msgid "HELP_Enable playback auto-language selection"
-msgstr "Aktywuj automatyczny wybór kanału audio."
-
-msgid "HELP_Enable playback auto-subtitling"
-msgstr "Aktywuj automatyczny wybór języków napisów."
-
-msgid "HELP_Enable remote recordings"
-msgstr ""
-"Wykryj nagrania z innego Dreamboxa do wspólnego woluminu.\n"
-"To nagranie ma ikonę specjalną"
-
-msgid "HELP_Fallback Cover"
-msgstr "Pokaż okładkę rezerwową"
-
-msgid "HELP_Finished watching percent"
-msgstr ""
-"Określa, jaki procent postępu jest klasyfikowany jako \"widoczny\".\n"
-"Pasek postępu zmieni kolor na zielony."
-
-msgid "HELP_Force standby after auto-start"
-msgstr "Przejdź w tryb Standby po auto restarcie"
-
-msgid "HELP_Hide movies being deleted"
-msgstr ""
-"Podczas usuwania nagranie zostanie ukryte przed listą filmów.\n"
-"(W każdym razie akcja usuwania zostanie wykonana w tle)."
-
-msgid "HELP_Hide movies being moved"
-msgstr ""
-"Podczas przenoszenia nagranie zostanie ukryte przed listą filmów.\n"
-"(W każdym razie akcja przesuwania zostanie wykonana w tle)."
-
-msgid "HELP_Horizontal alignment for count / size"
-msgstr "Wyrównanie w poziomie dla liczby / rozmiaru"
-
-msgid "HELP_Horizontal alignment for date"
-msgstr "Wyrównanie w poziomie dla daty"
-
-msgid "HELP_How many days files may remain in trashcan"
-msgstr ""
-"Ustaw, przez ile dni pliki mogą pozostać w koszu, zanim EMC usunie je na stałe.\n"
-"(Po ustawieniu na [0] pliki zostaną natychmiast usunięte)."
-
-msgid "HELP_Icon shown for initially unknown count / size"
-msgstr "Pokaż Ikone dla początkowo nieznanej liczby / rozmiaru"
-
-msgid "HELP_Jump to first mark when playing movie"
-msgstr ""
-"Przeskakuje automatycznie do pierwszego znacznika, jeśli jest dostępny na początku nagrania.\n"
-"(Może pomóc w automatycznym pomijaniu czasu realizacji)."
-
-msgid "HELP_Key period value (50-900)"
-msgstr "Czas do ponownego wysłania przycisku przy wciśniętym przycisku."
-
-msgid "HELP_Key repeat value (250-900)"
-msgstr "Szybkość ponownego wysyłania przycisku po przytrzymaniu przycisku."
-
-msgid "HELP_Latest Recordings directory limit"
-msgstr "Limit katalogu najnowszych nagrań"
-
-msgid "HELP_Latest Recordings directory use emc-noscan.cfg"
-msgstr "Katalog najnowszych nagrań używa emc-noscan.cfg"
-
-msgid "HELP_Leave Movie with Exit"
-msgstr "Odtwarzanie nagrania można zatrzymać za pomocą przycisku EXIT, oprócz przycisku Stop."
-
-msgid "HELP_Limit file operations in dirs from emc-noscan.cfg"
-msgstr "Ogranicz operacje na plikach w katalogach z emc-noscan.cfg"
-
-msgid "HELP_List entries to skip"
-msgstr "Lista wpisów do pominięcia"
-
-msgid "HELP_Listbox is skin able"
-msgstr ""
-"Zostanie użyty wizualny wyświetlacz MovieList ze skórki (jeśli jest dostępny) (tylko <nazwa widżetu = \"lista\").\n"
-"W przeciwnym razie zostanie zastosowana konfiguracja EMC."
-
-msgid "HELP_Long Blue button function"
-msgstr "Funkcja długiego niebieskiego przycisku"
-
-msgid "HELP_Long Red button function"
-msgstr "Funkcja długiego czerwonego przycisku"
-
-msgid "HELP_Long Yellow button function"
-msgstr "Funkcja długiego żółtego przycisku"
-
-msgid "HELP_LongInfo Button"
-msgstr "Funkcja długiego info przycisku"
-
-msgid "HELP_Mark new recordings with a star"
-msgstr "Oznacz nowe nagrania gwiazdką"
-
-msgid "HELP_Minimum file cache limit"
-msgstr "Minimalny limit pamięci podręcznej plików (0 = wszystko buforuj)"
-
-msgid "HELP_Move finished movies in trashcan"
-msgstr "Przenieś wszystkie ukończone (oglądane) nagrania z folderu „Strona główna filmu” do kosza, gdy osiągną limit wygaśnięcia ustawiony w następnym wpisie."
-
-msgid "HELP_Movie home at start"
-msgstr ""
-"EMC zaczyna się zawsze w katalogu \"Strona główna filmu\".\n"
-"(W następnym wpisie możesz ustawić katalog \"Strona główna filmu\")."
-
-msgid "HELP_Movie home home path"
-msgstr "Ustaw ścieżkę \"Strona główna filmu\" naiśnij OK lu TXT-TTX."
-
-msgid "HELP_Movie preview delay in ms"
-msgstr "Opóźnienie podglądu filmu w ms"
-
-msgid "HELP_Movie preview offset in seconds"
-msgstr "Opóźnienie podglądu filmu w ms"
-
-msgid "HELP_No resume below 10 seconds"
-msgstr ""
-"Ignoruje znacznik początkowy poniżej 10 sekund.\n"
-"Jeśli odtwarzanie zostanie zatrzymane w ciągu pierwszych 10 sekund, przy następnym odtwarzaniu nie zostanie zaproponowane Wznowienie."
-
-msgid "HELP_Own Path to movie picons"
-msgstr "Własna ścieżka do pikonów filmowych"
-
-msgid "HELP_Path to movie picons"
-msgstr "Ścieżka do pikonów filmowych"
-
-msgid "HELP_Position movie picons"
-msgstr "Pozycjonuj pikiny filmowe"
-
-msgid "HELP_Preferred EPG language"
-msgstr "Tutaj możesz określić preferowany język EPG."
-
-msgid "HELP_Primary playback audio language"
-msgstr "Pierwszy kanał audio, który należy wybrać, jeśli jest dostępny."
-
-msgid "HELP_Primary playback subtitle language"
-msgstr "Pierwszy język, który należy wybrać, jeśli jest dostępny, dla napisów."
-
-msgid "HELP_Red button function"
-msgstr "Funkcjia czerwonego przycisku."
-
-msgid "HELP_Replace special chars in title"
-msgstr "Zastąp podkreślenia i punkty w tytułach spacjami."
-
-msgid "HELP_Resolve links and show real path"
-msgstr ""
-"Ścieżka linków zostanie rozwiązana.\n"
-"W przypadku problemów z uruchamianiem tarczy typu spinner lub NAS wyłącz tę opcję. (Ścieżka zostanie wyświetlona jako \"Opis rozszerzony \".)"
-
-msgid "HELP_Rewind finished movies before playing"
-msgstr "Jeśli nagranie ze statusem \"widziany\" zostanie ponownie uruchomione, film zostanie odtworzony od początku."
-
-msgid "HELP_Scan for DVD structures"
-msgstr ""
-"Wyłącz parsowanie struktur DVD we wszystkich katalogach.\n"
-"Pozwala to uniknąć niechcianego wznawiania dysków (sieciowych)."
-
-msgid "HELP_Scan for bluray structures"
-msgstr "Wyszukaj struktury dla Bluray"
-
-msgid "HELP_Scan for bluray structures in .iso"
-msgstr "Szukaj struktur Bluray w .iso"
-
-msgid "HELP_Scan for movie structures"
-msgstr "Wyszukaj struktury dla filmów"
-
-msgid "HELP_Secondary playback audio language"
-msgstr "Drugi kanał audio, który należy wybrać, jeśli jest dostępny."
-
-msgid "HELP_Secondary playback subtitle language"
-msgstr "Drugi język, który należy wybrać, jeśli jest dostępny, dla napisów."
-
-msgid "HELP_Short watching percent"
-msgstr ""
-"Określa, jaki procent postępu jest klasyfikowany jako \"obserwowany\".\n"
-"Pasek postępu zmieni kolor na niebieski."
-
-msgid "HELP_Show Bookmarks in movielist"
-msgstr "Pokaż zakładki w liście odtwarzania"
-
-msgid "HELP_Show Cover"
-msgstr "Pokaż okładkę"
-
-msgid "HELP_Show Cut-Nr if exist"
-msgstr ""
-"Jeśli Enigma2 uruchomi się ponownie podczas nagrywania, nagrywanie będzie kontynuowane automatycznie z numerem indeksu na końcu nazwy pliku.\n"
-"Dzięki tej opcji indeks jest dołączany do tytułu."
-
-msgid "HELP_Show EMC in extensions menu"
-msgstr ""
-"Pokaż lub ukryj wtyczkę EMC w menu rozszerzeń.\n"
-"Menu rozszerzeń jest zwykle dostępne za pomocą klawisza [niebieski]."
-
-msgid "HELP_Show EMC in main menu"
-msgstr "Pokaż EMC w menu głównym"
-
-msgid "HELP_Show Latest Recordings directory"
-msgstr ""
-"Wyświetl wirtualny folder w swoim \"Domu filmowym\" z listą najnowszych nagrań. Również z podkatalogów w twoim \"Domu filmowym\".\n"
-"(Tylko jedna strona)"
-
-msgid "HELP_Show Movie Format"
-msgstr "Rozszerzenie pliku (format pliku) zostanie dołączone do tytułu."
-
-msgid "HELP_Show Path if no extended description available"
-msgstr "Pokaż ścieżkę, jeśli nie jest dostępny rozszerzony opis"
-
-msgid "HELP_Show VLC directory"
-msgstr "Pokaż lub ukryj katalog VLC, jeśli zainstalowana jest wtyczka VlcPlayerExtended."
-
-msgid "HELP_Show audio metadata"
-msgstr "Pokaż metadane audio"
-
-msgid "HELP_Show directories"
-msgstr "Pokaż lub ukryj katalogi w liście odtwarzania"
-
-msgid "HELP_Show directories information"
-msgstr "Wyświetl ilość nagrań i / lub ile miejsca na dysku używają."
-
-msgid "HELP_Show directories within movielist"
-msgstr "Pokaż katalogi w liście filmów"
-
-msgid "HELP_Show directory size in skin"
-msgstr "Pokaż rozmiar katalogu w skórze"
-
-msgid "HELP_Show experimental options"
-msgstr "Pokaż opcje eksperymentalne"
-
-msgid "HELP_Show link arrow"
-msgstr "Pokaż strzałkę łącza"
-
-msgid "HELP_Show message if file added to playlist"
-msgstr "Pokaż wiadomość, jeśli plik został dodany do listy odtwarzania"
-
-msgid "HELP_Show movie icons"
-msgstr "Odpowiednia ikona jest wyświetlana na liście filmów."
-
-msgid "HELP_Show movie picons"
-msgstr "Odpowiednia ikona jest wyświetlana na liście filmów."
-
-msgid "HELP_Show movie preview"
-msgstr "Pokaż podgląd filmu"
-
-msgid "HELP_Show movie progress"
-msgstr "Pasek postępu przed filmami jest wyświetlany na liście filmów."
-
-msgid "HELP_Show plugin config in extensions menu"
-msgstr ""
-"Pokaż lub ukryj konfigurację EMC w menu rozszerzeń.\n"
-"Menu rozszerzeń jest zwykle dostępne za pomocą klawisza [niebieski]."
-
-msgid "HELP_Show real length of running records"
-msgstr "Pokaż rzeczywistą długość uruchomionych nagrań"
-
-msgid "HELP_Show symlinks"
-msgstr "Pokaż symlinki"
-
-msgid "HELP_Show trashcan directory"
-msgstr ""
-"Wyświetl katalog kosza na śmieci w EMC.\n"
-"(Gdy jest ukryty, można jednak uzyskać dostęp do kosza na śmieci przez EMC [MENU])"
-
-msgid "HELP_Sort mode at startup"
-msgstr "Tryb sortowania podczas uruchamiania"
-
-msgid "HELP_Start EMC with"
-msgstr "Ustaw przycisk bezpośredni, aby otworzyć EMC."
-
-msgid "HELP_Style for original EMC-skin (needs reopen)"
-msgstr "Styl dla oryginalnej skórki EMC (wymaga ponownego otwarcia)"
-
-msgid "HELP_Tertiary playback audio language"
-msgstr "Trzeci kanał audio, który należy wybrać, jeśli jest dostępny."
-
-msgid "HELP_Tertiary playback subtitle language"
-msgstr "Trzeci język, który należy wybrać, jeśli jest dostępny, dla napisów."
-
-msgid "HELP_Text shown for initially unknown count and size"
-msgstr "Tekst wyświetlany dla początkowo nieznanej liczby i rozmiaru"
-
-msgid "HELP_Text shown for initially unknown directory size"
-msgstr "Tekst wyświetlany dla początkowo nieznanego rozmiaru katalogu"
-
-msgid "HELP_Text shown for initially unknown file count"
-msgstr "Tekst wyświetlany dla początkowo nieznanej liczby plików"
-
-msgid "HELP_Trashcan enable"
-msgstr "Włącz funkcję kosza na śmieci. Po usunięciu wszystkie pliki zostaną najpierw przeniesione do katalogu kosza."
-
-msgid "HELP_Trashcan path"
-msgstr ""
-"Ustaw ścieżkę kosza.\n"
-"Naciśnięcie [usuń] spowoduje przeniesienie nagrań do aktywowanego kosza na śmieci zamiast natychmiastowego usuwania plików naiśnij OK lub TXT-TTX."
-
-msgid "HELP_Try to load extra title and more from .meta files"
-msgstr "Spróbuj załadować dodatkowy tytuł i więcej z plików .meta"
-
-msgid "HELP_Try to load titles from .eit files"
-msgstr ""
-"Tytuły zostaną załadowane z .eit, jeśli są dostępne.\n"
-"W przeciwnym razie tytuł zostanie wyodrębniony z nazwy pliku.\n"
-"(Czy .meta i .eit activatetd, .meta zostanie przeczytany jako pierwszy.)"
-
-msgid "HELP_Try to load titles from .meta files"
-msgstr ""
-"Tytuły zostaną załadowane z .meta, jeśli są dostępne.\n"
-"W przeciwnym razie tytuł zostanie wyodrębniony z nazwy pliku.\n"
-"(Czy .meta i .eit activatetd, .meta zostanie przeczytany jako pierwszy.)"
-
-msgid "HELP_Use cache for files and directories"
-msgstr "Użyj pamięci podręcznej dla plików i katalogów"
-
-msgid "HELP_Use original EMC-skin (needs reopen)"
-msgstr "Użyj oryginalnej skóry EMC (wymaga ponownego otwarcia)"
-
-msgid "HELP_Wake device when entering dir from emc-noscan.cfg"
-msgstr "Obudź urządzenie przy wprowadzaniu katalogu z emc-noscan.cfg"
-
-msgid "HELP_Yellow button function"
-msgstr "Funkcja żółtego przycisku"
-
-msgid "HELP_Zap to channel after record EOF"
-msgstr "Jeśli gracz osiągnie koniec bieżącego rekordu, z powodu szybkiego przewijania do przodu lub do przodu, zamknij emc i przełącz bezpośrednio na kanał telewizyjny na żywo z tego rekordu."
-
-msgid "HELP_auto-start window begin"
-msgstr "Okno automatycznego uruchamiania"
-
-msgid "HELP_auto-start window end"
-msgstr "Zakończenie okna automatycznego uruchamiania"
-
-msgid "HELP_cfghide_enable"
-msgstr ""
-"Ukryj pliki i katalogi wymienione w \"/etc/enigma2/emc-hide.cfg\".\n"
-"Zmiana tego ustawienia wymaga ponownego uruchomienia Enigma2!"
-
-msgid "HELP_cfgscan_suppress"
-msgstr ""
-"Nie analizuj struktur DVD w podkatalogach ze ścieżek wymienionych w '/etc/enigma2/emc-noscan.cfg'. Pozwala to uniknąć niechcianego wznawiania dysków (sieciowych).\n"
-"Zmiana tego ustawienia wymaga ponownego uruchomienia Enigma2!"
-
-msgid "HELP_hide_MiniTV"
-msgstr "Ukryj MiniTV"
-
-msgid "HELP_hide_MiniTV cover"
-msgstr "Ukryj okładkę MiniTV"
-
-msgid "HELP_hide_MiniTV_method"
-msgstr "Metoda ukrywania okładki MiniTV"
-
-msgid "HELP_scan_linked"
-msgstr ""
-"Wyłącz parsowanie dla struktur DVD w dowiązaniach symbolicznych odnoszących się do podkatalogów.\n"
-"Pozwala to uniknąć niechcianego wznawiania dysków (sieciowych)."
 
 msgid "Hide Cover"
 msgstr "Ukryjokładkę"
@@ -1242,6 +1087,22 @@ msgstr "Ukryte filmy będą usuwane"
 
 msgid "Hide movies being moved"
 msgstr "Ukryte filmy będą przenoszone"
+
+msgid "Hide the MiniTV in the background while a cover is shown."
+msgstr "Ukryj okładkę MiniTV"
+
+msgid ""
+"Hide the files and directories listed in '/etc/enigma2/emc-hide.cfg'.\n"
+"Changing this setting requires a GUI restart!"
+msgstr ""
+"Ukryj pliki i katalogi wymienione w \"/etc/enigma2/emc-hide.cfg\".\n"
+"Zmiana tego ustawienia wymaga ponownego uruchomienia Enigma2!"
+
+msgid "Hindi"
+msgstr ""
+
+msgid "Hiri Motu"
+msgstr ""
 
 msgid "HomeEnd"
 msgstr "Home End"
@@ -1265,6 +1126,9 @@ msgid ""
 "Select some movies with the VIDEO-button, move the cursor on top of the destination directory and press yellow."
 msgstr ""
 
+msgid "Hungarian"
+msgstr ""
+
 msgid "IMDBSearch / EMC-TMDBInfo / TMDBInfo / TMBDInfo / CSFDInfo"
 msgstr ""
 
@@ -1274,14 +1138,74 @@ msgstr "IMDb"
 msgid "IMDb Search"
 msgstr "IMDb Szukaj"
 
+msgid "Icelandic"
+msgstr ""
+
 msgid "Icon shown for initially unknown count / size"
 msgstr "Pokaż Ikone dla początkowo nieznanej liczby / rozmiaru"
+
+msgid "Ido"
+msgstr ""
+
+msgid "If movies are played with a distorted aspect ratio, it can help not to stop live TV but to reduce the MiniTV to a single pixel."
+msgstr "Metoda ukrywania okładki MiniTV"
+
+msgid "If the end of a running recording is reached during playback, e.g. by fast forward or by skipping, EMC is closed and the live channel of the recording is shown."
+msgstr "Jeśli gracz osiągnie koniec bieżącego rekordu, z powodu szybkiego przewijania do przodu lub do przodu, zamknij emc i przełącz bezpośrednio na kanał telewizyjny na żywo z tego rekordu."
+
+msgid ""
+"If the receiver restarts during a recording, the recording is continued in a new file with a number at the end of the file name.\n"
+"With this option the number is appended to the title."
+msgstr ""
+"Jeśli Enigma2 uruchomi się ponownie podczas nagrywania, nagrywanie będzie kontynuowane automatycznie z numerem indeksu na końcu nazwy pliku.\n"
+"Dzięki tej opcji indeks jest dołączany do tytułu."
+
+msgid "Igbo"
+msgstr ""
+
+msgid ""
+"Ignore a resume position within the first 10 seconds.\n"
+"If playback is stopped during the first 10 seconds, no resume is offered the next time."
+msgstr ""
+"Ignoruje znacznik początkowy poniżej 10 sekund.\n"
+"Jeśli odtwarzanie zostanie zatrzymane w ciągu pierwszych 10 sekund, przy następnym odtwarzaniu nie zostanie zaproponowane Wznowienie."
+
+msgid "Indonesian"
+msgstr ""
 
 msgid "Information"
 msgstr "Informacje"
 
+msgid "Interlingua (International Auxiliary Language Association)"
+msgstr ""
+
+msgid "Interlingue"
+msgstr ""
+
+msgid "Inuktitut"
+msgstr ""
+
+msgid "Inupiaq"
+msgstr ""
+
+msgid "Irish"
+msgstr ""
+
 msgid "Italian"
 msgstr "Włoski"
+
+msgid "Japanese"
+msgstr ""
+
+msgid "Javanese"
+msgstr ""
+
+msgid ""
+"Jump automatically to the first marker if it is located at the beginning of the recording.\n"
+"(This can help to skip the lead time automatically.)"
+msgstr ""
+"Przeskakuje automatycznie do pierwszego znacznika, jeśli jest dostępny na początku nagrania.\n"
+"(Może pomóc w automatycznym pomijaniu czasu realizacji)."
 
 msgid "Jump to first mark when playing movie"
 msgstr "Przejdź do pierwszego znaku podczas odtwarzania filmu"
@@ -1289,17 +1213,67 @@ msgstr "Przejdź do pierwszego znaku podczas odtwarzania filmu"
 msgid "KEYMAPPING"
 msgstr "MAPOWANIE KLAWISZY"
 
+msgid "Kalaallisut"
+msgstr ""
+
+msgid "Kannada"
+msgstr ""
+
+msgid "Kanuri"
+msgstr ""
+
+msgid "Kashmiri"
+msgstr ""
+
+msgid "Kazakh"
+msgstr ""
+
+msgid ""
+"Keep the content of directories that were already read in memory.\n"
+"The movie list opens faster and sleeping disks are not woken up."
+msgstr "Użyj pamięci podręcznej dla plików i katalogów"
+
 msgid "Key period value (50-900)"
 msgstr "Czas trwania klawisza (50-900)"
 
 msgid "Key repeat value (250-900)"
 msgstr "Czas powtórzeń klawisza (250-900)"
 
+msgid "Khmer"
+msgstr ""
+
+msgid "Kikuyu"
+msgstr ""
+
+msgid "Kinyarwanda"
+msgstr ""
+
+msgid "Kirghiz"
+msgstr ""
+
+msgid "Komi"
+msgstr ""
+
+msgid "Kongo"
+msgstr ""
+
+msgid "Korean"
+msgstr ""
+
+msgid "Kuanyama"
+msgstr ""
+
+msgid "Kurdish"
+msgstr ""
+
 msgid "LANGUAGE"
 msgstr "JĘZYK"
 
 msgid "Language:"
 msgstr "Język:"
+
+msgid "Lao"
+msgstr ""
 
 msgid "Last played movie/playlist not available..."
 msgstr "Ostatnio odtwarzany film/lista odtwarzania nie jest dostępna..."
@@ -1316,8 +1290,17 @@ msgstr "Limit katalogu najnowszych nagrań"
 msgid "Latest Recordings directory use emc-noscan.cfg"
 msgstr "Katalog najnowszych nagrań używa emc-noscan.cfg"
 
+msgid "Latin"
+msgstr ""
+
+msgid "Latvian"
+msgstr ""
+
 msgid "Leave Movie with Exit"
 msgstr "Wyłączyć Film i wyjść"
+
+msgid "Leave out the directories listed in '/etc/enigma2/emc-noscan.cfg' when the 'Latest Recordings' directory is created."
+msgstr "Katalog najnowszych nagrań używa emc-noscan.cfg"
 
 msgid "Light green"
 msgstr "Jasnozielony"
@@ -1331,17 +1314,40 @@ msgstr "Jasnopomarańczowy"
 msgid "Light red"
 msgstr "Jasnoczerwony"
 
+msgid "Limburgish"
+msgstr ""
+
 msgid "Limit file operations in dirs from emc-noscan.cfg"
 msgstr "Ogranicz operacje na plikach w katalogach z emc-noscan.cfg"
 
+msgid ""
+"Limits how far you can navigate up from 'Movie home' in the directory tree.\n"
+"With 'Directory up' in the EMC menu it is still possible to go beyond this limit."
+msgstr ""
+"Ogranicz ścieżkę dostępu do swojego \"Domu filmowego\".\n"
+"Za pomocą przycisków [<] i [>] (obok klawisza nr 0) można pominąć ten limit naiśnij OK lub TXT-TTX."
+
+msgid "Lingala"
+msgstr ""
+
 msgid "Link"
 msgstr ""
+
+msgid ""
+"Links are resolved and the real path is shown as extended description.\n"
+"Disable this option if you have problems with the spinner or with a NAS being woken up."
+msgstr ""
+"Ścieżka linków zostanie rozwiązana.\n"
+"W przypadku problemów z uruchamianiem tarczy typu spinner lub NAS wyłącz tę opcję. (Ścieżka zostanie wyświetlona jako \"Opis rozszerzony \".)"
 
 msgid "List entries to skip"
 msgstr "Lista wpisów do pominięcia"
 
 msgid "Listbox is skin able"
 msgstr "Pole listy jest przystosowane do skóry"
+
+msgid "Lithuanian"
+msgstr ""
 
 msgid "Load Genre:"
 msgstr "Załaduj Gatunek:"
@@ -1357,6 +1363,9 @@ msgstr "Załaduj Czas wykonywania:"
 
 msgid "Load Vote:"
 msgstr "Załaduj Ocene:"
+
+msgid "Load additional information for the title, e.g. the episode title, from the .meta file."
+msgstr "Spróbuj załadować dodatkowy tytuł i więcej z plików .meta"
 
 msgid "Load default settings will overwrite all settings, really load them?"
 msgstr ""
@@ -1379,17 +1388,65 @@ msgstr "Funkcja długiego żółtego przycisku"
 msgid "LongInfo Button"
 msgstr "Funkcja długiego info przycisku"
 
+msgid "Luba-Katanga"
+msgstr ""
+
+msgid "Luxembourgish"
+msgstr ""
+
 msgid "MM/DD HH:MM"
+msgstr ""
+
+msgid "MOVIE HOME"
+msgstr ""
+
+msgid "MOVIE LIST"
+msgstr ""
+
+msgid "Macedonian"
+msgstr ""
+
+msgid "Malagasy"
+msgstr ""
+
+msgid "Malay"
+msgstr ""
+
+msgid "Malayalam"
+msgstr ""
+
+msgid "Maltese"
 msgstr ""
 
 msgid "Manage Cover"
 msgstr "Zarządzaj okładkami"
+
+msgid "Manx"
+msgstr ""
+
+msgid "Maori"
+msgstr ""
+
+msgid "Marathi"
+msgstr ""
 
 msgid "Mark all movies"
 msgstr "Oznacz wszystkie nagrania"
 
 msgid "Mark new recordings with a star"
 msgstr "Oznacz nowe nagrania gwiazdką"
+
+msgid "Mark recordings that are less than one day old and have not been watched yet with a star."
+msgstr "Oznacz nowe nagrania gwiazdką"
+
+msgid "Marshallese"
+msgstr ""
+
+msgid "Maximum age of the recordings shown in the 'Latest Recordings' directory."
+msgstr "Limit katalogu najnowszych nagrań"
+
+msgid "Menu"
+msgstr ""
 
 msgid "Method of hiding MiniTV"
 msgstr "Metoda ukrywania MiniTV"
@@ -1399,6 +1456,12 @@ msgstr "Minimalny limit pamięci podręcznej plików (0 = wszystko buforuj)"
 
 msgid "Minutes"
 msgstr "Minut"
+
+msgid "Miscellaneous languages"
+msgstr ""
+
+msgid "Mongolian"
+msgstr ""
 
 msgid "Month"
 msgstr "Miesiąc"
@@ -1417,6 +1480,9 @@ msgstr "Przenieś plik"
 
 msgid "Move Files"
 msgstr "Przenieś pliki"
+
+msgid "Move all watched recordings in 'Movie home' and its subdirectories to the trashcan when they have reached the age specified below."
+msgstr "Przenieś wszystkie ukończone (oglądane) nagrania z folderu „Strona główna filmu” do kosza, gdy osiągną limit wygaśnięcia ustawiony w następnym wpisie."
 
 msgid "Move cursor down"
 msgstr "Ruch kursorem pozycję w dół"
@@ -1512,11 +1578,27 @@ msgstr "Filmy"
 msgid "Movietitle:"
 msgstr "Tytuł filmu:"
 
+msgid "Multiple languages"
+msgstr ""
+
 msgid "N/A"
 msgstr "Niedostępne"
 
-msgid "Next auto-start in "
-msgstr "Następny autostart za "
+msgid "Nauru"
+msgstr ""
+
+msgid "Navajo"
+msgstr ""
+
+msgid "Ndonga"
+msgstr ""
+
+msgid "Nepali"
+msgstr ""
+
+#, python-format
+msgid "Next auto-start in %(hours)d h %(minutes)d min"
+msgstr "Następny autostart za %(hours)d h %(minutes)d min"
 
 msgid "No"
 msgstr "Nie"
@@ -1524,9 +1606,6 @@ msgstr "Nie"
 #, python-format
 msgid "No Cover: %s"
 msgstr "Nie Znaleziono: %s"
-
-msgid "No DVD-Player found!"
-msgstr "Nie znaleziono odtwarzacza DVD!"
 
 msgid "No Movies found!"
 msgstr "Nie znaleziono filmów!"
@@ -1536,6 +1615,9 @@ msgstr "Nieustawiony..."
 
 msgid "No limit"
 msgstr "Bez ograniczeń"
+
+msgid "No linguistic content"
+msgstr ""
 
 msgid "No override"
 msgstr "Nie zastępują"
@@ -1549,20 +1631,57 @@ msgstr "Nieznaleziono fałszywych plików."
 msgid "No script operation for VLC streams."
 msgstr ""
 
+msgid "North Ndebele"
+msgstr ""
+
+msgid "Northern Sami"
+msgstr ""
+
+msgid "Norwegian"
+msgstr ""
+
+msgid "Norwegian Bokmål"
+msgstr ""
+
+msgid "Norwegian Nynorsk"
+msgstr ""
+
 msgid "Not all timers have been stopped. Modify them with the timer editor."
 msgstr "Nie wszystkie timery zostały zatrzymane. Zmodyfikuj je za pomocą edytora timerów."
 
 msgid "Nothing was found !"
 msgstr "Nic nie znaleziono!"
 
-msgid "OSError - please reload list (EMC menu)"
+msgid "Number of days files remain in the trashcan before they are deleted permanently."
 msgstr ""
+"Ustaw, przez ile dni pliki mogą pozostać w koszu, zanim EMC usunie je na stałe.\n"
+"(Po ustawieniu na [0] pliki zostaną natychmiast usunięte)."
+
+msgid "Number of days watched recordings remain in 'Movie home' before they are moved to the trashcan."
+msgstr ""
+
+msgid ""
+"Number of list entries the bouquet buttons jump over at once.\n"
+"Only used when 'Bouquet buttons behaviour' is set to 'Skip'."
+msgstr "Lista wpisów do pominięcia"
 
 msgid "OTHER"
 msgstr "INNE"
 
+msgid "Occitan (post 1500); Provençal"
+msgstr ""
+
 msgid "Off"
 msgstr "Wyłącz"
+
+msgid "Ojibwa"
+msgstr ""
+
+msgid "Once a day EMC deletes the files that have been in the trashcan longer than specified below."
+msgstr "EMC usuwa stare pliki z kosza, gdy osiągną limit wygaśnięcia ustawiony w następnym wpisie."
+
+msgid "Only directories with more entries than specified here are kept in the cache."
+msgstr "Minimalny limit pamięci podręcznej plików (0 = wszystko buforuj)"
 
 msgid "Open"
 msgstr "Otwórz"
@@ -1582,11 +1701,32 @@ msgstr ""
 msgid "Open menu"
 msgstr "Otwórz menu"
 
+msgid "Opens the About dialog box."
+msgstr ""
+
 msgid "Orange"
 msgstr "Pomarańcz"
 
+msgid "Oriya"
+msgstr ""
+
+msgid "Oromo"
+msgstr ""
+
+msgid "Ossetian; Ossetic"
+msgstr ""
+
 msgid "Own Path to movie picons"
 msgstr "Własna ścieżka do pikonów filmowych"
+
+msgid "PLAYBACK"
+msgstr ""
+
+msgid "Pali"
+msgstr ""
+
+msgid "Panjabi"
+msgstr ""
 
 msgid "Path to movie picons"
 msgstr "Ścieżka do pikonów filmowych"
@@ -1594,11 +1734,28 @@ msgstr "Ścieżka do pikonów filmowych"
 msgid "Percent (%)"
 msgstr "Procent (%)"
 
+msgid ""
+"Percentage from which a movie counts as partially watched.\n"
+"The color of the progress display changes then."
+msgstr ""
+"Określa, jaki procent postępu jest klasyfikowany jako \"obserwowany\".\n"
+"Pasek postępu zmieni kolor na niebieski."
+
+msgid ""
+"Percentage from which a movie counts as watched.\n"
+"The color of the progress display changes then."
+msgstr ""
+"Określa, jaki procent postępu jest klasyfikowany jako \"widoczny\".\n"
+"Pasek postępu zmieni kolor na zielony."
+
 msgid "Performance"
 msgstr "Wydajność"
 
 msgid "Permanently delete all files in trashcan?"
 msgstr "Trwale usunąć wszystkie pliki z kosza?"
+
+msgid "Persian"
+msgstr ""
 
 msgid "Play All"
 msgstr "Odtwórz wszystkie"
@@ -1621,6 +1778,12 @@ msgstr "Odtwórz losowo bieżącą listę odtwarzania"
 msgid "Play selected movie(s)"
 msgstr "Odtwórz wybrany(e) film(y)"
 
+msgid "Play the selected recording in the MiniTV after the delay set below."
+msgstr "Pokaż podgląd filmu"
+
+msgid "Playback can be stopped with the EXIT button in addition to the STOP button."
+msgstr "Odtwarzanie nagrania można zatrzymać za pomocą przycisku EXIT, oprócz przycisku Stop."
+
 msgid "Playlist Options"
 msgstr "Opcje listy odtwarzania"
 
@@ -1636,14 +1799,20 @@ msgid ""
 "Try to save the Playlist with another name?"
 msgstr ""
 
+msgid "Plugin not found!"
+msgstr ""
+
+msgid "Polish"
+msgstr ""
+
 msgid "Portuguese"
 msgstr "Portugalski"
 
 msgid "Position movie picons"
 msgstr "Pozycja pikon filmowych"
 
-msgid "Preferred EPG language"
-msgstr "Preferowany język EPG"
+msgid "Prefer AC3 tracks when an audio track is selected automatically."
+msgstr "Najpierw włącz odtwarzanie ścieżki AC3"
 
 msgid "Preferred cover resolution (if possible):"
 msgstr "Preferowana rozdzielczość okładki (jeśli to możliwe):"
@@ -1671,6 +1840,12 @@ msgstr "Sortuj postępy malejąco (P-)"
 
 msgid "ProgressBar"
 msgstr "Pasek postępu"
+
+msgid "Pushto"
+msgstr ""
+
+msgid "Quechua"
+msgstr ""
 
 msgid "REC"
 msgstr ""
@@ -1741,6 +1916,9 @@ msgstr "Zmień nazwę wybranych filmów"
 msgid "Replace special chars in title"
 msgstr "Zamień znaki specjalne w tytule"
 
+msgid "Replace underscores and dots in titles with spaces."
+msgstr "Zastąp podkreślenia i punkty w tytułach spacjami."
+
 msgid "Reset marker from selected movie(s)"
 msgstr "Resetuj marker z wybranych filmów"
 
@@ -1757,14 +1935,38 @@ msgstr "Wznawianie odtwarzania"
 msgid "Rewind finished movies before playing"
 msgstr "Przewiń zakończone filmy przed odtwarzaniem"
 
+msgid "Romanian"
+msgstr ""
+
+msgid "Romansh"
+msgstr ""
+
+msgid "Rundi"
+msgstr ""
+
 msgid "Runtime:"
 msgstr "Czas:"
+
+msgid "Russian"
+msgstr ""
 
 msgid "SINGLE COVER-SEARCH"
 msgstr ""
 
 msgid "SKIN-SETTINGS"
 msgstr "USTAWIENIA SKÓRY"
+
+msgid "Samoan"
+msgstr ""
+
+msgid "Sango"
+msgstr ""
+
+msgid "Sanskrit"
+msgstr ""
+
+msgid "Sardinian"
+msgstr ""
 
 msgid "Save"
 msgstr "Zapisz"
@@ -1777,6 +1979,11 @@ msgstr "Zapisz bieżącą listę odtwarzania"
 
 msgid "Save description to movie.txt file:"
 msgstr "Zapisz opis w pliku movie.txt:"
+
+msgid ""
+"Save title, description and length of the recordings in a file on the receiver.\n"
+"This way large directories, especially on network shares, open quickly even after a restart."
+msgstr ""
 
 msgid "Scan for DVD structures"
 msgstr "Wyszukaj struktury dla DVD"
@@ -1793,14 +2000,39 @@ msgstr "Wyszukaj struktury dla filmów"
 msgid "Scan linked folders"
 msgstr "Skanuj połączone foldery"
 
+msgid "Scottish Gaelic"
+msgstr ""
+
 msgid "Search"
 msgstr "Szukaj"
+
+msgid ""
+"Search .iso files for Blu-ray structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr "Szukaj struktur Bluray w .iso"
 
 msgid "Search Results per Search Site (without counting cover range):"
 msgstr "Wyniki wyszukiwania na stronę wyszukiwania (bez liczenia zakresu pokrycia):"
 
 msgid "Search Results per Search Site:"
 msgstr "Wyniki wyszukiwania według witryny wyszukiwania:"
+
+msgid ""
+"Search directories for Blu-ray structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr "Wyszukaj struktury dla Bluray"
+
+msgid ""
+"Search directories for DVD structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr ""
+"Wyłącz parsowanie struktur DVD we wszystkich katalogach.\n"
+"Pozwala to uniknąć niechcianego wznawiania dysków (sieciowych)."
+
+msgid ""
+"Search directories for movie structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr "Wyszukaj struktury dla filmów"
 
 msgid "Search filter for matching existing terms in the title:"
 msgstr "Filtr wyszukiwania pasujący do istniejących terminów w tytule:"
@@ -1814,6 +2046,12 @@ msgstr "Wyszukiwanie dla %s"
 
 msgid "Searching..."
 msgstr "Wyszukiwanie..."
+
+msgid "Second audio language to be selected, if available."
+msgstr "Drugi kanał audio, który należy wybrać, jeśli jest dostępny."
+
+msgid "Second subtitle language to be selected, if available."
+msgstr "Drugi język, który należy wybrać, jeśli jest dostępny, dla napisów."
 
 msgid "Secondary playback audio language"
 msgstr "Drugi język odtwarzania audio"
@@ -1830,11 +2068,94 @@ msgstr "Szukaj do przodu"
 msgid "Select Location"
 msgstr "Wybierz lokalizację"
 
+msgid "Select in which situations the MiniTV is hidden."
+msgstr "Ukryj MiniTV"
+
+msgid "Select the audio track automatically by the languages set below."
+msgstr "Aktywuj automatyczny wybór kanału audio."
+
+msgid "Select the background of the cover."
+msgstr "Tło okładki"
+
+msgid "Select the button that opens EMC."
+msgstr "Ustaw przycisk bezpośredni, aby otworzyć EMC."
+
+msgid "Select the directory for the debug log file."
+msgstr "Wybierz katalog wyjściowy dla pliku dziennika."
+
+msgid "Select the format of the date shown for each recording in the movie list, or hide the date."
+msgstr "Wybierz format daty i godziny, który będzie wyświetlany za plikami."
+
+msgid ""
+"Select the layout of the original EMC skin.\n"
+"EMC has to be reopened afterwards."
+msgstr "Styl dla oryginalnej skórki EMC (wymaga ponownego otwarcia)"
+
+msgid "Select the sort order of the movie list when EMC is started."
+msgstr "Tryb sortowania podczas uruchamiania"
+
+msgid "Select the subtitles automatically by the languages set below."
+msgstr "Aktywuj automatyczny wybór języków napisów."
+
+msgid "Select what the bouquet buttons do in the movie list: jump to the beginning or end of the list, skip a number of entries or change the folder."
+msgstr "Zachowanie przycisków bukietu"
+
+msgid "Select what the receiver does automatically once a day."
+msgstr "Codzienny automatyczny start"
+
+msgid ""
+"Select when EMC checks for dead links.\n"
+"Fewer checks help to keep external disks in standby, but files that no longer exist may still be shown."
+msgstr "Sprawdź, czy nie ma niedziałających linków"
+
+msgid "Select where the picons are shown."
+msgstr "Pozycjonuj pikiny filmowe"
+
+msgid "Select whether number, size or description of the directories and the trashcan are aligned left, centered or right."
+msgstr "Wyrównanie w poziomie dla liczby / rozmiaru"
+
+msgid "Select whether the date is aligned left, centered or right."
+msgstr "Wyrównanie w poziomie dla daty"
+
+msgid "Select which bookmarks are shown in the movie list."
+msgstr "Pokaż zakładki w liście odtwarzania"
+
+msgid "Serbian"
+msgstr ""
+
 msgid "Set path to save the folder Cover:"
 msgstr "Ustaw ścieżkę, aby zapisać folder Okładki:"
 
 msgid "Set permanent sort"
 msgstr "Ustaw sortowanie trwałe"
+
+msgid ""
+"Set the path of the trashcan.\n"
+"If the trashcan is enabled, deleted files are moved to this directory."
+msgstr ""
+"Ustaw ścieżkę kosza.\n"
+"Naciśnięcie [usuń] spowoduje przeniesienie nagrań do aktywowanego kosza na śmieci zamiast natychmiastowego usuwania plików naiśnij OK lub TXT-TTX."
+
+msgid "Set the path of your 'Movie home' directory."
+msgstr "Ustaw ścieżkę \"Strona główna filmu\" naiśnij OK lu TXT-TTX."
+
+msgid "Set the path where the picons are stored."
+msgstr "Ścieżka do pikonów filmowych"
+
+msgid "Sets the default color for partially watched movies."
+msgstr "Domyślny kolor dla częściowo oglądanego filmu"
+
+msgid "Sets the default color for running recordings."
+msgstr "Domyślny kolor do nagrywania filmu"
+
+msgid "Sets the default color for the highlighted movie."
+msgstr "Domyślny kolor podświetlonego filmu"
+
+msgid "Sets the default color for unwatched movies."
+msgstr "Domyślny kolor dla nieoglądanego filmu"
+
+msgid "Sets the default color for watched movies."
+msgstr "Domyślny kolor oglądanego filmu"
 
 msgid "Settings have been Saved."
 msgstr "Ustawienia zostały zapisane."
@@ -1844,6 +2165,9 @@ msgstr "Ustawienia"
 
 msgid "Setup open"
 msgstr "Otwórz ustawienia"
+
+msgid "Shona"
+msgstr ""
 
 msgid "Short watching percent"
 msgstr "Początek oglądania w procentach"
@@ -1875,8 +2199,36 @@ msgstr "Pokaż ścieżkę, jeśli nie jest dostępny rozszerzony opis"
 msgid "Show VLC directory"
 msgstr "Pokaż katalog VLC"
 
+msgid "Show a VLC directory if the VLC player plugin is installed."
+msgstr "Pokaż lub ukryj katalog VLC, jeśli zainstalowana jest wtyczka VlcPlayerExtended."
+
+msgid "Show a default cover if no cover is available."
+msgstr "Pokaż okładkę rezerwową"
+
+msgid "Show a matching icon in front of each recording in the movie list."
+msgstr "Odpowiednia ikona jest wyświetlana na liście filmów."
+
+msgid "Show a message whether a file could be added to the playlist or not."
+msgstr "Pokaż wiadomość, jeśli plik został dodany do listy odtwarzania"
+
+msgid ""
+"Show a virtual directory with the latest recordings in 'Movie home'.\n"
+"It also contains the recordings from the subdirectories of 'Movie home'."
+msgstr ""
+"Wyświetl wirtualny folder w swoim \"Domu filmowym\" z listą najnowszych nagrań. Również z podkatalogów w twoim \"Domu filmowym\".\n"
+"(Tylko jedna strona)"
+
+msgid "Show an arrow for symlinks."
+msgstr "Pokaż strzałkę łącza"
+
+msgid "Show an icon instead of the text as long as the number of files and/or the used disk space of a directory are not known yet."
+msgstr "Pokaż Ikone dla początkowo nieznanej liczby / rozmiaru"
+
 msgid "Show audio metadata"
 msgstr "Pokaż metadane audio"
+
+msgid "Show covers if available."
+msgstr "Pokaż okładkę"
 
 msgid "Show current Playlist"
 msgstr "Pokaż aktualną listę odtwarzania"
@@ -1899,8 +2251,16 @@ msgstr "Pokaż informacje o wydarzeniu"
 msgid "Show experimental options"
 msgstr "Pokaż opcje eksperymentalne"
 
+msgid "Show experimental options that prevent devices (hard disks, NAS) from being woken up."
+msgstr "Pokaż opcje eksperymentalne"
+
 msgid "Show fallback cover"
 msgstr "Pokaż okładkę rezerwową"
+
+msgid ""
+"Show how much of a recording was watched, as a progress bar or in percent.\n"
+"With 'Movie Color' the progress is only shown by the color of the icon and the text."
+msgstr "Pasek postępu przed filmami jest wyświetlany na liście filmów."
 
 msgid "Show info at the bottom"
 msgstr "Pokaż informacje na dole"
@@ -1932,6 +2292,29 @@ msgstr "Pokaż podgląd filmu"
 msgid "Show movie progress"
 msgstr "Pasek postępu filmu"
 
+msgid ""
+"Show or hide EMC in the extensions menu.\n"
+"The extensions menu is normally opened with the blue button."
+msgstr ""
+"Pokaż lub ukryj wtyczkę EMC w menu rozszerzeń.\n"
+"Menu rozszerzeń jest zwykle dostępne za pomocą klawisza [niebieski]."
+
+msgid "Show or hide EMC in the main menu."
+msgstr "Pokaż EMC w menu głównym"
+
+msgid "Show or hide directories in the movie list."
+msgstr "Pokaż lub ukryj katalogi w liście odtwarzania"
+
+msgid "Show or hide symlinks in the movie list."
+msgstr "Pokaż symlinki"
+
+msgid ""
+"Show or hide the EMC setup in the extensions menu.\n"
+"The extensions menu is normally opened with the blue button."
+msgstr ""
+"Pokaż lub ukryj konfigurację EMC w menu rozszerzeń.\n"
+"Menu rozszerzeń jest zwykle dostępne za pomocą klawisza [niebieski]."
+
 msgid "Show plugin config in extensions menu"
 msgstr "Pokaż konfigurację wtyczki EMC w rozszerzonym menu"
 
@@ -1940,6 +2323,37 @@ msgstr "Pokaż rzeczywistą długość uruchomionych nagrań"
 
 msgid "Show symlinks"
 msgstr "Pokaż symlinki"
+
+msgid "Show the actual length of recordings that are still running."
+msgstr "Pokaż rzeczywistą długość uruchomionych nagrań"
+
+msgid "Show the message 'Reading directory...' while a directory is being read."
+msgstr "Wyświetl komunikat \"Czytanie katalogu ... \" podczas czytania katalogu."
+
+msgid "Show the metadata (tags) of audio files in the movie list."
+msgstr "Pokaż metadane audio"
+
+msgid "Show the number of recordings and/or the used disk space of the directories."
+msgstr "Wyświetl ilość nagrań i / lub ile miejsca na dysku używają."
+
+msgid "Show the number of recordings and/or the used disk space of the trashcan."
+msgstr "Wyświetl ilość nagrań i / lub ile miejsca na dysku zużyją w koszu."
+
+msgid "Show the path if no extended description is available."
+msgstr "Pokaż ścieżkę, jeśli nie jest dostępny rozszerzony opis"
+
+msgid "Show the picon of the channel next to the movie title."
+msgstr "Odpowiednia ikona jest wyświetlana na liście filmów."
+
+msgid "Show the size of the selected directory in the info area of the skin."
+msgstr "Pokaż rozmiar katalogu w skórze"
+
+msgid ""
+"Show the trashcan directory in the movie list.\n"
+"(The trashcan can always be opened with the EMC menu, even if it is hidden.)"
+msgstr ""
+"Wyświetl katalog kosza na śmieci w EMC.\n"
+"(Gdy jest ukryty, można jednak uzyskać dostęp do kosza na śmieci przez EMC [MENU])"
 
 msgid "Show trashcan directory"
 msgstr "Pokaż katalog kosza"
@@ -1953,11 +2367,20 @@ msgstr "Przetasować wszystko"
 msgid "Shuffle All starting"
 msgstr "Przetasować wszystko odtwarzane"
 
+msgid "Sichuan Yi"
+msgstr ""
+
+msgid "Sindhi"
+msgstr ""
+
 msgid "Single Search:"
 msgstr "Pojedyncze wyszukiwanie:"
 
 msgid "Single search"
 msgstr "Pojedyncze wyszukiwanie"
+
+msgid "Sinhalese"
+msgstr ""
 
 msgid "Skip"
 msgstr "Pomiń"
@@ -1965,6 +2388,15 @@ msgstr "Pomiń"
 msgid ""
 "Skipping movie, the file does not exist.\n"
 "\n"
+msgstr ""
+
+msgid "Slovak"
+msgstr ""
+
+msgid "Slovenian"
+msgstr ""
+
+msgid "Somali"
 msgstr ""
 
 msgid "Some settings changes require GUI restart to take effect."
@@ -1978,6 +2410,12 @@ msgstr "Opcje sortowania"
 
 msgid "Sort Order"
 msgstr "Kolejność sortowania"
+
+msgid "Sotho, Southern"
+msgstr ""
+
+msgid "South Ndebele"
+msgstr ""
 
 msgid "Spanish"
 msgstr "Hiszpański"
@@ -2003,8 +2441,20 @@ msgstr "Zatrzymaj odtwarzanie"
 msgid "Style for original EMC-skin (needs reopen)"
 msgstr "Stylowa oryginalna skóra EMC"
 
+msgid "Sundanese"
+msgstr ""
+
 msgid "Suppress scan in selected folders"
 msgstr "Pomiń skanowanie w wybranych folderach"
+
+msgid "Swahili"
+msgstr ""
+
+msgid "Swati"
+msgstr ""
+
+msgid "Swedish"
+msgstr ""
 
 msgid "TMBD Info"
 msgstr ""
@@ -2024,11 +2474,38 @@ msgstr ""
 msgid "TV-button"
 msgstr "Przycisk TV"
 
+msgid "Tagalog"
+msgstr ""
+
+msgid "Tahitian"
+msgstr ""
+
+msgid "Tajik"
+msgstr ""
+
+msgid "Tamil"
+msgstr ""
+
+msgid "Tatar"
+msgstr ""
+
+msgid "Telugu"
+msgstr ""
+
 msgid "Tertiary playback audio language"
 msgstr "Trzeci język odtwarzania audio"
 
 msgid "Tertiary playback subtitle language"
 msgstr "Trzeci język odtwarzania napisów"
+
+msgid "Text shown for a directory as long as the number of files and the used disk space are not known yet."
+msgstr "Tekst wyświetlany dla początkowo nieznanej liczby i rozmiaru"
+
+msgid "Text shown for a directory as long as the number of files is not known yet."
+msgstr "Tekst wyświetlany dla początkowo nieznanej liczby plików"
+
+msgid "Text shown for a directory as long as the used disk space is not known yet."
+msgstr "Tekst wyświetlany dla początkowo nieznanego rozmiaru katalogu"
 
 msgid "Text shown for initially unknown count and size"
 msgstr "Tekst wyświetlany dla początkowo nieznanej liczby i rozmiaru"
@@ -2039,9 +2516,32 @@ msgstr "Tekst wyświetlany dla początkowo nieznanego rozmiaru katalogu"
 msgid "Text shown for initially unknown file count"
 msgstr "Tekst wyświetlany dla początkowo nieznanej liczby plików"
 
+msgid "Thai"
+msgstr ""
+
+msgid ""
+"The current position is saved as a marker every time playback is stopped.\n"
+"Later you can jump to these markers with the < and > buttons, independent of the resume function."
+msgstr ""
+"Dzięki tej opcji znacznik pozycji jest ustawiany za każdym razem, gdy odtwarzanie zostanie zatrzymane.\n"
+"Po ponownym uruchomieniu odtwarzania można użyć przycisków <>, aby przejść do tej pozycji (niezależnie od funkcji wznowienia)."
+
+msgid "The directories listed in '/etc/enigma2/emc-topdir.cfg' are shown at the beginning of the movie list."
+msgstr "Skonfiguruj w etc/enigma2/emc-topdir.cfg"
+
 #, python-format
 msgid "The directory %s is already locked. Do you want to unlock it and all its subfolders?"
 msgstr ""
+
+msgid ""
+"The directory is read again every time EMC is opened.\n"
+"(Otherwise the list from the last time is shown.)"
+msgstr ""
+"Katalog jest odczytywany przy każdym uruchomieniu EMC.\n"
+"(W przeciwnym razie katalog zostanie odczytany z pamięci podręcznej od drugiego startu.)"
+
+msgid "The file extension (file format) is appended to the title."
+msgstr "Rozszerzenie pliku (format pliku) zostanie dołączone do tytułu."
 
 #, python-format
 msgid ""
@@ -2052,11 +2552,71 @@ msgid ""
 "%s"
 msgstr ""
 
+msgid "The movie preview starts this number of seconds before the last playback position."
+msgstr "Opóźnienie podglądu filmu w ms"
+
+msgid "The receiver is put into standby after an automatic restart."
+msgstr "Przejdź w tryb Standby po auto restarcie"
+
+msgid ""
+"The recording is hidden from the movie list while it is being deleted.\n"
+"(It is deleted in the background in any case.)"
+msgstr ""
+"Podczas usuwania nagranie zostanie ukryte przed listą filmów.\n"
+"(W każdym razie akcja usuwania zostanie wykonana w tle)."
+
+msgid ""
+"The recording is hidden from the movie list while it is being moved.\n"
+"(It is moved in the background in any case.)"
+msgstr ""
+"Podczas przenoszenia nagranie zostanie ukryte przed listą filmów.\n"
+"(W każdym razie akcja przesuwania zostanie wykonana w tle)."
+
+msgid "The size of the directories listed in '/etc/enigma2/emc-noscan.cfg' is not determined automatically."
+msgstr "Nie skanuj automatycznie rozmiarów katalogów z emc-noscan.cfg"
+
+msgid ""
+"The title is loaded from the .eit file if available, otherwise it is taken from the file name.\n"
+"(If .meta and .eit are enabled, the .meta file is read first.)"
+msgstr ""
+"Tytuły zostaną załadowane z .eit, jeśli są dostępne.\n"
+"W przeciwnym razie tytuł zostanie wyodrębniony z nazwy pliku.\n"
+"(Czy .meta i .eit activatetd, .meta zostanie przeczytany jako pierwszy.)"
+
+msgid ""
+"The title is loaded from the .meta file if available, otherwise it is taken from the file name.\n"
+"(If .meta and .eit are enabled, the .meta file is read first.)"
+msgstr ""
+"Tytuły zostaną załadowane z .meta, jeśli są dostępne.\n"
+"W przeciwnym razie tytuł zostanie wyodrębniony z nazwy pliku.\n"
+"(Czy .meta i .eit activatetd, .meta zostanie przeczytany jako pierwszy.)"
+
+msgid "Third audio language to be selected, if available."
+msgstr "Trzeci kanał audio, który należy wybrać, jeśli jest dostępny."
+
+msgid "Third subtitle language to be selected, if available."
+msgstr "Trzeci język, który należy wybrać, jeśli jest dostępny, dla napisów."
+
 msgid "This element belongs to a locked folder and cannot be deleted!"
 msgstr ""
 
 msgid "This folder is locked or contains a locked subfolder, unlock it first!"
 msgstr ""
+
+msgid "Tibetan"
+msgstr ""
+
+msgid "Tigrinya"
+msgstr ""
+
+msgid "Time between two repetitions while a button is held down."
+msgstr "Szybkość ponownego wysyłania przycisku po przytrzymaniu przycisku."
+
+msgid "Time of day when the old files in the trashcan are deleted."
+msgstr "Czas, w którym EMC usuwa wszystkie pliki w koszu poza limitem ważności."
+
+msgid "Time until the repetition starts when a button is held down."
+msgstr "Czas do ponownego wysłania przycisku przy wciśniętym przycisku."
 
 msgid "Title"
 msgstr ""
@@ -2069,6 +2629,9 @@ msgstr "Przełącz wybór kanału"
 
 msgid "Toggle viewed / not viewed"
 msgstr "Przełącz oglądane / nie oglądane"
+
+msgid "Tonga (Tonga Islands)"
+msgstr ""
 
 msgid "Total"
 msgstr "Wszystkich"
@@ -2094,11 +2657,46 @@ msgstr "Spróbuj załadować tytuły z plików .eit"
 msgid "Try to load titles from .meta files"
 msgstr "Próba załadowania tytułów z plików .meta"
 
+msgid "Tsonga"
+msgstr ""
+
+msgid "Tswana"
+msgstr ""
+
+msgid "Turkish"
+msgstr ""
+
+msgid "Turkmen"
+msgstr ""
+
+msgid "Twi"
+msgstr ""
+
 msgid "UNKNOWN"
+msgstr ""
+
+msgid "Uighur"
+msgstr ""
+
+msgid "Ukrainian"
+msgstr ""
+
+msgid "Unable to load movie information. Please try again later."
+msgstr ""
+
+msgid "Undetermined"
 msgstr ""
 
 msgid "Up"
 msgstr ""
+
+msgid "Urdu"
+msgstr ""
+
+msgid ""
+"Use a trashcan. Deleted files are moved to the trashcan directory first.\n"
+"Without the trashcan files are deleted immediately after a confirmation."
+msgstr "Włącz funkcję kosza na śmieci. Po usunięciu wszystkie pliki zostaną najpierw przeniesione do katalogu kosza."
 
 msgid "Use cache for files and directories"
 msgstr "Użyj pamięci podręcznej dla plików i katalogów"
@@ -2106,10 +2704,31 @@ msgstr "Użyj pamięci podręcznej dla plików i katalogów"
 msgid "Use original EMC-skin (needs reopen)"
 msgstr "Użyj oryginalnej skóry EMC (wymaga ponownego otwarcia)"
 
+msgid ""
+"Use the look of the movie list from the active skin if available (only <widget name=\"list\">).\n"
+"Otherwise the settings of the EMC setup are used."
+msgstr ""
+"Zostanie użyty wizualny wyświetlacz MovieList ze skórki (jeśli jest dostępny) (tylko <nazwa widżetu = \"lista\").\n"
+"W przeciwnym razie zostanie zastosowana konfiguracja EMC."
+
+msgid ""
+"Use the original EMC skin instead of the active skin.\n"
+"EMC has to be reopened afterwards."
+msgstr "Użyj oryginalnej skóry EMC (wymaga ponownego otwarcia)"
+
+msgid "Use your own path for the picons."
+msgstr "Własna ścieżka do pikonów filmowych"
+
+msgid "Uzbek"
+msgstr ""
+
 msgid "VLC"
 msgstr ""
 
 msgid "VLC Server not reachable"
+msgstr ""
+
+msgid "VLC servers"
 msgstr ""
 
 msgid "VLC-Dir"
@@ -2118,8 +2737,17 @@ msgstr ""
 msgid "VLC-Server"
 msgstr ""
 
+msgid "Venda"
+msgstr ""
+
 msgid "Video-button"
 msgstr "Przycisk VIDEO"
+
+msgid "Vietnamese"
+msgstr ""
+
+msgid "Volapük"
+msgstr ""
 
 msgid "Vote:"
 msgstr "Ocena:"
@@ -2145,14 +2773,46 @@ msgstr ""
 msgid "Wake device when entering dir from emc-noscan.cfg"
 msgstr "Obudź urządzenie przy wprowadzaniu katalogu z emc-noscan.cfg"
 
+msgid "Wake up the device when a directory listed in '/etc/enigma2/emc-noscan.cfg' is entered."
+msgstr "Obudź urządzenie przy wprowadzaniu katalogu z emc-noscan.cfg"
+
+msgid "Walloon"
+msgstr ""
+
 msgid "Week"
 msgstr "Tydzien"
 
 msgid "Weeks"
 msgstr "Tygodnie"
 
+msgid "Welsh"
+msgstr ""
+
+msgid "Western Frisian"
+msgstr ""
+
+msgid ""
+"When a recording has been played to the end, the EMC movie list is shown again.\n"
+"(Otherwise you return to live TV.)"
+msgstr ""
+"Jeśli odtwarzanie osiągnie koniec, lista filmów EMC zostanie ponownie wyświetlona.\n"
+"(W przeciwnym razie moduł TV ponownie się uaktywni.)"
+
+msgid ""
+"When playback is stopped, the EMC movie list is shown again.\n"
+"(Otherwise you return to live TV.)"
+msgstr ""
+"Jeśli odtwarzanie zostanie zatrzymane, lista filmów EMC zostanie ponownie wyświetlona.\n"
+"(W przeciwnym razie moduł TV ponownie się uaktywni.)"
+
 msgid "White"
 msgstr "Biały"
+
+msgid "Wolof"
+msgstr ""
+
+msgid "Xhosa"
+msgstr ""
 
 msgid "YYYY/MM/DD"
 msgstr ""
@@ -2178,6 +2838,12 @@ msgstr "Tak, z wiadomością"
 msgid "Yes, without Message"
 msgstr "Tak, bez wiadomości"
 
+msgid "Yiddish"
+msgstr ""
+
+msgid "Yoruba"
+msgstr ""
+
 msgid ""
 "Your Box is about to go into DeepStandby, continue?\n"
 " Select no to delay one hour"
@@ -2200,6 +2866,12 @@ msgstr ""
 
 msgid "Zap to channel after record EOF"
 msgstr "Przełącz do kanału po nagraniu EOF"
+
+msgid "Zhuang"
+msgstr ""
+
+msgid "Zulu"
+msgstr ""
 
 msgid "after reload list"
 msgstr "po przeładowaniu listy"
@@ -2224,6 +2896,11 @@ msgstr "rozpocznie się"
 
 msgid "auto-start window end"
 msgstr "zakończy"
+
+msgid ""
+"by\n"
+"Coolman, betonme, Swiss-MAD & the many other volunteers."
+msgstr ""
 
 msgid "center"
 msgstr "środek"
@@ -2299,6 +2976,9 @@ msgstr "Wyłącz"
 
 msgid "only initially"
 msgstr "tylko początkowo"
+
+msgid "or"
+msgstr ""
 
 msgid "overall"
 msgstr "ogólny"

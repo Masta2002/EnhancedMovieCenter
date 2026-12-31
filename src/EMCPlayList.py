@@ -126,7 +126,7 @@ class EMCPlaylistScreen(Screen):
 		pass
 
 	def __layoutFinished(self):
-		self.setTitle(_("EMC Playlist" + " - " + "current playlist"))
+		self.setTitle(_("EMC Playlist - current playlist"))
 
 	def keyOk(self):
 		self.close()

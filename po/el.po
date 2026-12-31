@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-03-12 09:04+0100\n"
+"POT-Creation-Date: 2026-12-31 15:31+0100\n"
 "PO-Revision-Date: 2018-02-09 01:09+0200\n"
 "Last-Translator: MCelliot_g <mcelliot_g@hotmail.com>\n"
 "Language-Team: \n"
@@ -16,8 +16,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Poedit-Basepath: ..\n"
 "X-Generator: Poedit 2.0.6\n"
+"X-Poedit-Basepath: ..\n"
 "X-Poedit-SearchPath-0: src\n"
 
 msgid " Deleting remotely recorded and it will display an rec-error dialog on the other DB."
@@ -70,6 +70,15 @@ msgstr "(εμφάνιση προαιρετικού μενού ήχου DVD)"
 msgid "*** Multiselection active ***"
 msgstr "*** Πολλαπλή επιλογή ενεργή ***"
 
+msgid "-- CUT --"
+msgstr ""
+
+msgid "-- REC --"
+msgstr ""
+
+msgid "-- rec --"
+msgstr ""
+
 msgid ".../foldername.jpg"
 msgstr ".../foldername.jpg"
 
@@ -78,6 +87,38 @@ msgstr ".../foldername/folder.jpg"
 
 msgid ".../foldername/foldername.jpg"
 msgstr ".../foldername/foldername.jpg"
+
+#, fuzzy
+msgid "A recording that was already watched to the end is played from the beginning the next time."
+msgstr "Προώθηση προς τα πίσω των ολοκληρωμένων ταινιών πριν την αναπαραγωγή"
+
+#, fuzzy
+msgid "A selection of functions can be assigned to the blue button (long press)."
+msgstr "Λειτουργία παρατεταμένου μπλε πλήκτρου"
+
+#, fuzzy
+msgid "A selection of functions can be assigned to the blue button."
+msgstr "Λειτουργία μπλε πλήκτρου"
+
+#, fuzzy
+msgid "A selection of functions can be assigned to the info button (long press)."
+msgstr "Παρατεταμένο πλήκτρο πληροφοριών"
+
+#, fuzzy
+msgid "A selection of functions can be assigned to the red button (long press)."
+msgstr "Λειτουργία παρατεταμένου κόκκινου πλήκτρου"
+
+#, fuzzy
+msgid "A selection of functions can be assigned to the red button."
+msgstr "Λειτουργία κόκκινου πλήκτρου"
+
+#, fuzzy
+msgid "A selection of functions can be assigned to the yellow button (long press)."
+msgstr "Λειτουργία παρατεταμένου κίτρινου πλήκτρου"
+
+#, fuzzy
+msgid "A selection of functions can be assigned to the yellow button."
+msgstr "Λειτουργία κίτρινου πλήκτρου"
 
 msgid ""
 "ATTENTION\n"
@@ -100,6 +141,9 @@ msgstr ""
 msgid "AUTOSTART"
 msgstr ""
 
+msgid "Abkhazian"
+msgstr ""
+
 msgid "About"
 msgstr "Περί"
 
@@ -115,11 +159,33 @@ msgstr "Προσθήκη στη Λίστα Αναπαραγωγής"
 msgid "Add to current Playlist"
 msgstr "Προσθήκη στην τρέχουσα Λίστα Αναπαραγωγής"
 
+msgid "Afar"
+msgstr ""
+
+msgid "Afrikaans"
+msgstr ""
+
 msgid "After file OPs only re-scan affected dirs"
 msgstr "Μετά τις ενέργειες των αρχείων, επανασάρωση  μόνο των σχετικών φακέλων"
 
+#, fuzzy
+msgid "After file operations only the directories that were affected are scanned again."
+msgstr "Μετά τις ενέργειες των αρχείων, επανασάρωση  μόνο των σχετικών φακέλων"
+
+#, fuzzy
+msgid ""
+"After selecting an entry with the VIDEO/PVR button the cursor moves in the direction specified here.\n"
+"With 'up/down' the cursor follows the last direction used."
+msgstr "Προβλεπόμενη κίνηση κέρσορα μετά την επιλογή"
+
 msgid "Age of finished movies in movie folder (days)"
 msgstr "Χρονικό διάστημα των ολοκληρωμένων ταινιών στο φάκελο ταινιών (ημέρες)"
+
+msgid "Akan"
+msgstr ""
+
+msgid "Albanian"
+msgstr ""
 
 msgid "Album:"
 msgstr "Άλμπουμ:"
@@ -160,20 +226,88 @@ msgstr "Αλφαβητική ταξινόμηση μεταδεδομένων"
 msgid "Alpha sort meta date newest"
 msgstr "Αλφαβητική ταξινόμηση μεταδ. νεότερη ημερομηνία"
 
+#, fuzzy
+msgid ""
+"Also search linked directories (symlinks) for media structures (e.g. DVD).\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr "ανίχνευση_συνδεδεμένων"
+
 msgid "Always save current Playlist"
 msgstr "Πάντα αποθήκευση της τρέχουσας Λίστας Αναπαραγωγής"
 
 msgid "Always save last played progress as marker"
 msgstr "Πάντα αποθήκευση της τελευταίας αναπαραγώμενης προόδου ως σημειωτής"
 
+msgid "Amharic"
+msgstr ""
+
+msgid "Arabic"
+msgstr ""
+
+msgid "Aragonese"
+msgstr ""
+
+msgid "Armenian"
+msgstr ""
+
 msgid "Artist:"
 msgstr "Καλλιτέχνης:"
+
+#, fuzzy
+msgid ""
+"Ask for confirmation before files are moved to the trashcan.\n"
+"Deleting files permanently always requires a confirmation."
+msgstr "Επιβεβαίωση διαγραφής"
+
+msgid "Assamese"
+msgstr ""
 
 msgid "Automatic timers list cleaning"
 msgstr "Εκκαθάριση λίστας αυτόματων χρονοδιακοπτών"
 
 msgid "Available plugins menu"
 msgstr "Διαθέσιμο μενού προσθέτων"
+
+msgid "Avaric"
+msgstr ""
+
+msgid "Avestan"
+msgstr ""
+
+#, fuzzy
+msgid "Avoid file operations in the directories listed in '/etc/enigma2/emc-noscan.cfg' while the device is in standby."
+msgstr "Περιορισμός ενεργειών αρχείου σε φακέλους του emc-noscan.cfg"
+
+msgid "Aymara"
+msgstr ""
+
+msgid "Azerbaijani"
+msgstr ""
+
+msgid "Bambara"
+msgstr ""
+
+msgid "Bashkir"
+msgstr ""
+
+msgid "Basque"
+msgstr ""
+
+#, fuzzy
+msgid "Begin of the time window for the automatic restart."
+msgstr "εκκίνηση παραθύρου αυτόματης έναρξης"
+
+msgid "Belarusian"
+msgstr ""
+
+msgid "Bengali"
+msgstr ""
+
+msgid "Bihari"
+msgstr ""
+
+msgid "Bislama"
+msgstr ""
 
 msgid "Black"
 msgstr ""
@@ -184,11 +318,23 @@ msgstr "Λειτουργία μπλε πλήκτρου"
 msgid "Bookmark"
 msgstr "Σελιδοδείκτης"
 
+msgid "Bosnian"
+msgstr ""
+
 msgid "Both"
 msgstr "Και τα δύο"
 
 msgid "Bouquet buttons behaviour"
 msgstr "Συμπεριφορά πλήκτρου Μπουκέτων"
+
+msgid "Breton"
+msgstr ""
+
+msgid "Bulgarian"
+msgstr ""
+
+msgid "Burmese"
+msgstr ""
 
 msgid "Button disabled"
 msgstr "Πλήκτρο ανενεργό"
@@ -202,11 +348,21 @@ msgstr "CSFD"
 msgid "CSFD Info"
 msgstr "Πληροφορίες CSFD"
 
-msgid "Can not save "
-msgstr "Αδυναμία αποθήκευσης"
+msgid "Cache recording information (useful for network shares)"
+msgstr ""
 
-msgid "Can not save Cover in "
-msgstr " Αδυναμία αποθήκευσης Εξωφύλλου στο "
+#, python-format
+msgid ""
+"Can not save %(file)s !\n"
+" Save Cover now in %(path)s ?"
+msgstr ""
+
+#, python-format
+msgid ""
+"Can not save Cover in %s !\n"
+"\n"
+" Now you can select another folder to save the Cover."
+msgstr ""
 
 msgid "Can not save current Playlist!"
 msgstr "Αδυναμία αποθήκευσης της τρέχουσας Λίστας!"
@@ -239,6 +395,12 @@ msgstr "Ακύρωση"
 msgid "Cannot delete the parent directory."
 msgstr "Αδυναμία διαγραφής του γονικού φακέλου."
 
+msgid "Catalan"
+msgstr ""
+
+msgid "Chamorro"
+msgstr ""
+
 msgid "Change File/Moviename and/or Description"
 msgstr "Αλλαγή Αρχείου/Ονόματος Ταινίας και/ή Περιγραφής"
 
@@ -257,8 +419,17 @@ msgstr "Κεφ."
 msgid "Chapter"
 msgstr "Κεφάλαιο"
 
+msgid "Chechen"
+msgstr ""
+
 msgid "Check for dead links"
 msgstr "Έλεγχος για ανενεργούς συνδέσμους"
+
+msgid "Chichewa; Nyanja"
+msgstr ""
+
+msgid "Chinese"
+msgstr ""
 
 msgid "Choose Directory:"
 msgstr "Επιλογή Φακέλου:"
@@ -277,6 +448,12 @@ msgstr "Επιλογή πρόσθετου"
 
 msgid "Choose script"
 msgstr "Επιλογή script"
+
+msgid "Church Slavic"
+msgstr ""
+
+msgid "Chuvash"
+msgstr ""
 
 msgid "Close EMC"
 msgstr "Κλείσιμο του EMC"
@@ -301,6 +478,12 @@ msgstr "Αντιγραφή Αρχείων"
 
 msgid "Copy file(s):"
 msgstr "Αντιγραφή αρχείου(ων):"
+
+msgid "Cornish"
+msgstr ""
+
+msgid "Corsican"
+msgstr ""
 
 #, python-format
 msgid ""
@@ -351,6 +534,12 @@ msgstr "Δημιουργία συντόμευσης"
 msgid "Creating Search List.."
 msgstr "Δημιουργία Λίστας Αναζήτησης..."
 
+msgid "Cree"
+msgstr ""
+
+msgid "Croatian"
+msgstr ""
+
 msgid "Current Playlist saved successfully!"
 msgstr "Η τρέχουσα Λίστα Αναπαραγωγής αποθηκεύτηκε με επιτυχία!"
 
@@ -384,8 +573,14 @@ msgstr ""
 msgid "DVD / BLU-RAY / FOLDERS"
 msgstr ""
 
+msgid "DVD Menu"
+msgstr ""
+
 msgid "Daily cleanup time"
 msgstr "Ώρα καθημερινής εκκαθάρισης"
+
+msgid "Danish"
+msgstr ""
 
 msgid "Dark green"
 msgstr ""
@@ -461,6 +656,24 @@ msgstr "Προεπιλεγμένη λειτουργία ταξινόμησης"
 msgid "Default sort mode"
 msgstr "Προεπιλεγμένη λειτουργία ταξινόμησης"
 
+#, fuzzy
+msgid ""
+"Delay before the cover is shown.\n"
+"This way covers are not loaded while you are scrolling through the movie list."
+msgstr "Καθυστέρηση εξωφύλλου σε ms"
+
+#, fuzzy
+msgid ""
+"Delay before the description is shown in the movie list.\n"
+"(Speeds up scrolling with the up/down buttons, because the description is only loaded after this delay.)"
+msgstr "Καθυστέρηση ενημέρωσης πλαισίου περιγραφής"
+
+#, fuzzy
+msgid ""
+"Delay before the movie preview starts.\n"
+"This way the preview does not start while you are scrolling through the movie list, and a cover can be shown first."
+msgstr "Καθυστέρηση προεπισκόπησης ταινίας σε ms"
+
 msgid "Delete"
 msgstr "Διαγραφή"
 
@@ -500,6 +713,16 @@ msgstr "Καθυστέρηση ενημέρωσης πλαισίου περιγ�
 msgid "Description:"
 msgstr "Περιγραφή:"
 
+#, fuzzy
+msgid ""
+"Detect recordings another receiver is making on a shared volume.\n"
+"These recordings are shown with their own icon."
+msgstr "Ενεργοποίηση απομακρυσμένων εγγραφών"
+
+#, fuzzy
+msgid "Directories are sorted in between the movies instead of being shown at the beginning of the movie list."
+msgstr "Εμφάνιση φακέλων εντός της λίστας ταινιών"
+
 msgid "Directory"
 msgstr "Φάκελος"
 
@@ -525,8 +748,23 @@ msgstr "Αναζήτηση Εξωφύλλου Φακέλου"
 msgid "Disable EMC"
 msgstr "Απενεργοποίηση του EMC"
 
+#, fuzzy
+msgid ""
+"Disable EMC (the movie list) completely.\n"
+"Some functions like timer list cleaning, trashcan cleanup and auto-restart remain active in the background."
+msgstr "Απενεργοποίηση του EMC"
+
 msgid "Display directory reading text"
 msgstr "Εμφάνιση κειμένου ανάγνωσης φακέλου"
+
+msgid "Divehi"
+msgstr ""
+
+#, fuzzy
+msgid ""
+"Do not search the directories listed in '/etc/enigma2/emc-noscan.cfg' for media structures (e.g. DVD).\n"
+"This can avoid an unwanted wake-up of hard disks or network drives. Changing this setting requires a GUI restart!"
+msgstr "καταστολή_ανίχνευσης_cfg"
 
 msgid ""
 "Do you really want to delete the cut file?\n"
@@ -578,12 +816,22 @@ msgstr "Λήψη Πληροφοριών Ταινίας"
 msgid "Download Movie Information"
 msgstr "Λήψη Πληροφοριών Ταινίας"
 
+#, fuzzy
+msgid "Download a cut list for the recording from Cutlist.at."
+msgstr "Λήψη λίστας αποκοπών από το Cutlist.at"
+
 msgid "Download cutlist from Cutlist.at"
 msgstr "Λήψη λίστας αποκοπών από το Cutlist.at"
 
 #, python-format
 msgid "Download: %s"
 msgstr "Λήψη: %s"
+
+msgid "Dutch"
+msgstr ""
+
+msgid "Dzongkha"
+msgstr ""
 
 msgid "E2 Bookmark"
 msgstr "Σελιδοδείκτης Ε2"
@@ -638,6 +886,12 @@ msgstr "Αποτυχία Εκκαθάρισης Κάδου Αχρήστων EMC!
 msgid "EMC always reload after open"
 msgstr "Πάντα επαναφόρτωση του EMC μετά το άνοιγμα"
 
+#, fuzzy
+msgid ""
+"EMC always starts in the 'Movie home' directory.\n"
+"Otherwise EMC opens the last used directory."
+msgstr "Κεντρικός φάκελος ταινιών στην αρχή"
+
 msgid "EMC output directory"
 msgstr "EMC φάκελος εξόδου"
 
@@ -684,14 +938,30 @@ msgstr "Ενεργοποίηση αυτόματων υποτίτλων κατά 
 msgid "Enable remote recordings"
 msgstr "Ενεργοποίηση απομακρυσμένων εγγραφών"
 
+#, fuzzy
+msgid ""
+"Enable the debug output of EMC. The log file is saved in the 'EMC output directory'.\n"
+"ONLY ENABLE THIS FOR TROUBLESHOOTING!"
+msgstr "Ενεργοποίηση εξόδου εκσφαλμάτωσης EMC"
+
+#, fuzzy
+msgid "End of the time window for the automatic restart."
+msgstr "τέλος παραθύρου αυτόματης έναρξης"
+
 msgid "English"
 msgstr "Αγγλικά"
 
-msgid "Enter Name for Playlist"
-msgstr "Εισαγωγή Ονόματος για τη Λίστα Αναπαραγωγής"
-
 msgid "Enter name for new directory:"
 msgstr "Εισαγωγή ονόματος για το νέο φάκελο:"
+
+msgid "Esperanto"
+msgstr ""
+
+msgid "Estonian"
+msgstr ""
+
+msgid "Ewe"
+msgstr ""
 
 msgid "Exist"
 msgstr "Υπάρχει"
@@ -704,11 +974,25 @@ msgstr "Υπάρχει: %s"
 msgid "F1-button"
 msgstr "Πλήκτρο TV"
 
+msgid "Faroese"
+msgstr ""
+
+msgid "Fijian"
+msgstr ""
+
+#, python-format
+msgid "File %s already exists!"
+msgstr ""
+
 msgid "File added to current Playlist."
 msgstr "Το αρχείο προστέθηκε στην τρέχουσα Λίστα Αναπαραγωγής."
 
 msgid "File exists in current Playlist."
 msgstr "Το αρχείο υπάρχει στην τρέχουσα Λίστα Αναπαραγωγής."
+
+#, fuzzy
+msgid "File name of the debug log file."
+msgstr "Όνομα αρχείου εξόδου εκσφαλμάτωσης"
 
 msgid "File not available."
 msgstr "Το αρχείο δεν είναι διαθέσιμο."
@@ -741,8 +1025,23 @@ msgstr ""
 "Τα αρχεία υπάρχουν στην τρέχουσα Λίστα Αναπαραγωγής:\n"
 "%s"
 
+#, fuzzy
+msgid "Finished timers are removed from the timer list automatically."
+msgstr "Εκκαθάριση λίστας αυτόματων χρονοδιακοπτών"
+
 msgid "Finished watching percent"
 msgstr "Ποσοστό ολοκλήρωσης παρακολούθησης"
+
+msgid "Finnish"
+msgstr ""
+
+#, fuzzy
+msgid "First audio language to be selected, if available."
+msgstr "Κύρια γλώσσα ήχου αναπαραγωγής"
+
+#, fuzzy
+msgid "First subtitle language to be selected, if available."
+msgstr "Κύρια γλώσσα υπότιτλου αναπαραγωγής"
 
 msgid "Foldername:"
 msgstr "Όνομα φακέλου:"
@@ -766,11 +1065,23 @@ msgstr ""
 msgid "French"
 msgstr ""
 
+msgid "Fulah"
+msgstr ""
+
 msgid "GENERAL"
+msgstr ""
+
+msgid "Galician"
+msgstr ""
+
+msgid "Ganda"
 msgstr ""
 
 msgid "Genre:"
 msgstr "Είδος:"
+
+msgid "Georgian"
+msgstr ""
 
 msgid "German"
 msgstr "Γερμανικά"
@@ -782,429 +1093,32 @@ msgstr "Η διαδρομή %s δεν υπάρχει. Παρακαλώ αλλά�
 msgid "Go to trashcan"
 msgstr "Μετάβαση στον κάδο αχρήστων"
 
+msgid "Greek, Modern (1453-)"
+msgstr ""
+
 msgid "Green"
 msgstr ""
 
 msgid "Grey"
 msgstr ""
 
-msgid "HELP_About"
-msgstr "ΒΟΗΘΕΙΑ_Περί"
-
-msgid "HELP_After file OPs only re-scan affected dirs"
-msgstr "ΒΟΗΘΕΙΑ_Μετά τις ενέργειες των αρχείων, επανασάρωση  μόνο των σχετικών φακέλων"
-
-msgid "HELP_Age of finished movies in movie folder (days)"
-msgstr "ΒΟΗΘΕΙΑ_Χρονικό διάστημα των ολοκληρωμένων ταινιών στο φάκελο ταινιών (ημέρες)"
-
-msgid "HELP_Always save last played progress as marker"
-msgstr "ΒΟΗΘΕΙΑ_Πάντα αποθήκευση της τελευταίας αναπαραγώμενης προόδου ως σημειωτής"
-
-msgid "HELP_Automatic timers list cleaning"
-msgstr "ΒΟΗΘΕΙΑ_Εκκαθάριση λίστας αυτόματων χρονοδιακοπτών"
-
-msgid "HELP_Blue button function"
-msgstr "ΒΟΗΘΕΙΑ_Λειτουργία μπλε πλήκτρου"
-
-msgid "HELP_Bouquet buttons behaviour"
-msgstr "ΒΟΗΘΕΙΑ_Συμπεριφορά πλήκτρου Μπουκέτων"
-
-msgid "HELP_Check for dead links"
-msgstr "ΒΟΗΘΕΙΑ_Έλεγχος για ανενεργούς συνδέσμους"
-
-msgid "HELP_Configure in etc/enigma2/emc-topdir.cfg"
-msgstr "ΒΟΗΘΕΙΑ_Ρυθμίσεις στο etc/enigma2/emc-topdir.cfg"
-
-msgid "HELP_Cover background"
-msgstr "ΒΟΗΘΕΙΑ_Φόντο εξωφύλλου"
-
-msgid "HELP_Cover delay in ms"
-msgstr "ΒΟΗΘΕΙΑ_Καθυστέρηση εξωφύλλου σε ms"
-
-msgid "HELP_Cursor predictive move after selection"
-msgstr "ΒΟΗΘΕΙΑ_Προβλεπόμενη κίνηση κέρσορα μετά την επιλογή"
-
-msgid "HELP_Daily auto-start"
-msgstr "ΒΟΗΘΕΙΑ_Καθημερινή αυτόματη εκκίνηση"
-
-msgid "HELP_Daily cleanup time"
-msgstr "ΒΟΗΘΕΙΑ_Ώρα καθημερινής εκκαθάρισης"
-
-msgid "HELP_Date format"
-msgstr "ΒΟΗΘΕΙΑ_Μορφή ημερομηνίας"
-
-msgid "HELP_Debug output file name"
-msgstr "ΒΟΗΘΕΙΑ_Όνομα αρχείου εξόδου εκσφαλμάτωσης"
-
-msgid "HELP_Default color highlighted"
+msgid "Guarani"
 msgstr ""
 
-msgid "HELP_Default color partially watched"
+msgid "Gujarati"
 msgstr ""
 
-#, fuzzy
-msgid "HELP_Default color recording"
-msgstr "ΒΟΗΘΕΙΑ_Ενεργοποίηση απομακρυσμένων εγγραφών"
-
-msgid "HELP_Default color unwatched"
+msgid "Haitian Creole"
 msgstr ""
 
-#, fuzzy
-msgid "HELP_Default color watched"
-msgstr "ΒΟΗΘΕΙΑ_Μορφή ημερομηνίας"
+msgid "Hausa"
+msgstr ""
 
-msgid "HELP_Delete validation"
-msgstr "ΒΟΗΘΕΙΑ_Επιβεβαίωση διαγραφής"
+msgid "Hebrew"
+msgstr ""
 
-msgid "HELP_Description field update delay"
-msgstr "ΒΟΗΘΕΙΑ_Καθυστέρηση ενημέρωσης πλαισίου περιγραφής"
-
-msgid "HELP_Disable EMC"
-msgstr "ΒΟΗΘΕΙΑ_Απενεργοποίηση του EMC"
-
-msgid "HELP_Display directory reading text"
-msgstr "ΒΟΗΘΕΙΑ_Εμφάνιση κειμένου ανάγνωσης φακέλου"
-
-msgid "HELP_Don't auto scan size of dirs from emc-noscan.cfg"
-msgstr "ΒΟΗΘΕΙΑ_Να μη γίνεται αυτόματη ανίχνευση του μεγέθους των φακέλων από το emc-noscan.cfg"
-
-msgid "HELP_Download cutlist from Cutlist.at"
-msgstr "ΒΟΗΘΕΙΑ_Λήψη λίστας αποκοπών από το Cutlist.at"
-
-msgid "HELP_Dynamic trashcan"
-msgstr "ΒΟΗΘΕΙΑ_Δυναμικός κάδος αχρήστων"
-
-msgid "HELP_EMC always reload after open"
-msgstr "ΒΟΗΘΕΙΑ_Πάντα επαναφόρτωση του EMC μετά το άνοιγμα"
-
-msgid "HELP_EMC output directory"
-msgstr "ΒΟΗΘΕΙΑ_EMC φάκελος εξόδου"
-
-msgid "HELP_EMC path access limit"
-msgstr "ΒΟΗΘΕΙΑ_Όριο πρόσβασης διαδρομής EMC"
-
-msgid "HELP_EMC re-open list after Movie end"
-msgstr "ΒΟΗΘΕΙΑ_EMC άνοιγμα ξανά της λίστας μετά το τέλος της Ταινίας"
-
-msgid "HELP_EMC re-open list after STOP-press"
-msgstr "ΒΟΗΘΕΙΑ_EMC άνοιγμα ξανά της λίστας μετά την πίεση του STOP"
-
-msgid "HELP_Enable EMC debug output"
-msgstr "ΒΟΗΘΕΙΑ_Ενεργοποίηση εξόδου εκσφαλμάτωσης EMC"
-
-msgid "HELP_Enable daily trashcan cleanup"
-msgstr "ΒΟΗΘΕΙΑ_Ενεργοποίηση καθημερινής εκκαθάρισης του κάδου αχρήστων"
-
-msgid "HELP_Enable playback AC3-track first"
-msgstr "ΒΟΗΘΕΙΑ_Ενεργοποίηση πρώτα της φέρουσας AC3"
-
-msgid "HELP_Enable playback auto-language selection"
-msgstr "ΒΟΗΘΕΙΑ_Ενεργοποίηση αυτόματης επιλογής γλώσσας αναπαραγωγής"
-
-msgid "HELP_Enable playback auto-subtitling"
-msgstr "ΒΟΗΘΕΙΑ_Ενεργοποίηση αυτόματων υποτίτλων κατά την αναπαραγωγή"
-
-msgid "HELP_Enable remote recordings"
-msgstr "ΒΟΗΘΕΙΑ_Ενεργοποίηση απομακρυσμένων εγγραφών"
-
-msgid "HELP_Fallback Cover"
-msgstr "ΒΟΗΘΕΙΑ_Εναλλακτικό Εξώφυλλο"
-
-msgid "HELP_Finished watching percent"
-msgstr "ΒΟΗΘΕΙΑ_Ποσοστό ολοκλήρωσης παρακολούθησης"
-
-msgid "HELP_Force standby after auto-start"
-msgstr "ΒΟΗΘΕΙΑ_Αναγκαστική αναμονή μετά την αυτόματη έναρξη"
-
-msgid "HELP_Hide movies being deleted"
-msgstr "ΒΟΗΘΕΙΑ_Απόκρυψη ταινιών που διαγράφονται"
-
-msgid "HELP_Hide movies being moved"
-msgstr "ΒΟΗΘΕΙΑ_Απόκρυψη ταινιών που μετακινούνται"
-
-msgid "HELP_Horizontal alignment for count / size"
-msgstr "ΒΟΗΘΕΙΑ_Οριζόντια στοίχιση για αριθμό / μέγεθος"
-
-msgid "HELP_Horizontal alignment for date"
-msgstr "ΒΟΗΘΕΙΑ_Οριζόντια στοίχιση για ημερομηνία"
-
-msgid "HELP_How many days files may remain in trashcan"
-msgstr "ΒΟΗΘΕΙΑ_Πόσες ημέρες τα αρχεία θα παραμένουν στον κάδο αχρήστων"
-
-msgid "HELP_Icon shown for initially unknown count / size"
-msgstr "ΒΟΗΘΕΙΑ_Εμφανιζόμενο εικονίδιο για αρχικά άγνωστο αριθμό / μέγεθος"
-
-msgid "HELP_Jump to first mark when playing movie"
-msgstr "ΒΟΗΘΕΙΑ_Μετάβαση στον πρώτο σημειωτή κατά την αναπαραγωγή της ταινίας"
-
-msgid "HELP_Key period value (50-900)"
-msgstr "ΒΟΗΘΕΙΑ_Τιμή περιόδου πλήκτρου (50-900)"
-
-msgid "HELP_Key repeat value (250-900)"
-msgstr "ΒΟΗΘΕΙΑ_Τιμή επανάληψης πλήκτρου (250-900)"
-
-msgid "HELP_Latest Recordings directory limit"
-msgstr "ΒΟΗΘΕΙΑ_Όριο φακέλου Τελευταίων Εγγραφών"
-
-msgid "HELP_Latest Recordings directory use emc-noscan.cfg"
-msgstr "ΒΟΗΘΕΙΑ_Χρήση του emc-noscan.cfg για το φάκελο Τελευταίων Εγγραφών"
-
-msgid "HELP_Leave Movie with Exit"
-msgstr "ΒΟΗΘΕΙΑ_Έξοδος από την Ταινία με το Exit"
-
-msgid "HELP_Limit file operations in dirs from emc-noscan.cfg"
-msgstr "ΒΟΗΘΕΙΑ_Περιορισμός ενεργειών αρχείου σε φακέλους του emc-noscan.cfg"
-
-msgid "HELP_List entries to skip"
-msgstr "ΒΟΗΘΕΙΑ_Λίστα στοιχείων προς παράκαμψη"
-
-msgid "HELP_Listbox is skin able"
-msgstr "ΒΟΗΘΕΙΑ_Η λίστα μπορεί να θεματοποιηθεί"
-
-msgid "HELP_Long Blue button function"
-msgstr "ΒΟΗΘΕΙΑ_Λειτουργία παρατεταμένου μπλε πλήκτρου"
-
-msgid "HELP_Long Red button function"
-msgstr "ΒΟΗΘΕΙΑ_Λειτουργία παρατεταμένου κόκκινου πλήκτρου"
-
-msgid "HELP_Long Yellow button function"
-msgstr "ΒΟΗΘΕΙΑ_Λειτουργία παρατεταμένου κίτρινου πλήκτρου"
-
-msgid "HELP_LongInfo Button"
-msgstr "ΒΟΗΘΕΙΑ_Παρατεταμένο πλήκτρο πληροφοριών"
-
-msgid "HELP_Mark new recordings with a star"
-msgstr "ΒΟΗΘΕΙΑ_Μαρκάρισμα νέων εγγραφών με αστέρι"
-
-msgid "HELP_Minimum file cache limit"
-msgstr "ΒΟΗΘΕΙΑ_Ελάχιστο όριο προφόρτωσης αρχείου"
-
-msgid "HELP_Move finished movies in trashcan"
-msgstr "ΒΟΗΘΕΙΑ_Μετακίνηση των ολοκληρωμένων ταινιών στον κάδο αχρήστων"
-
-msgid "HELP_Movie home at start"
-msgstr "ΒΟΗΘΕΙΑ_Κεντρικός φάκελος ταινιών στην αρχή"
-
-msgid "HELP_Movie home home path"
-msgstr "ΒΟΗΘΕΙΑ_Διαδρομή κεντρικού φακέλου ταινιών"
-
-msgid "HELP_Movie preview delay in ms"
-msgstr "ΒΟΗΘΕΙΑ_Καθυστέρηση προεπισκόπησης ταινίας σε ms"
-
-msgid "HELP_Movie preview offset in seconds"
-msgstr "ΒΟΗΘΕΙΑ_Καθυστέρηση προεπισκόπησης ταινίας σε δευτερόλεπτα"
-
-msgid "HELP_No resume below 10 seconds"
-msgstr "ΒΟΗΘΕΙΑ_Χωρίς επανασυνέχιση κάτω των 10 δευτερολέπτων"
-
-msgid "HELP_Own Path to movie picons"
-msgstr "ΒΟΗΘΕΙΑ_Διαδρομή Χρήστη λογότυπων ταινιών"
-
-msgid "HELP_Path to movie picons"
-msgstr "ΒΟΗΘΕΙΑ_Διαδρομή λογότυπων ταινιών"
-
-msgid "HELP_Position movie picons"
-msgstr "ΒΟΗΘΕΙΑ_Θέση λογοτύπων ταινιών"
-
-msgid "HELP_Preferred EPG language"
-msgstr "ΒΟΗΘΕΙΑ_Προτιμώμενη γλώσσα EPG"
-
-msgid "HELP_Primary playback audio language"
-msgstr "ΒΟΗΘΕΙΑ_Κύρια γλώσσα ήχου αναπαραγωγής"
-
-msgid "HELP_Primary playback subtitle language"
-msgstr "ΒΟΗΘΕΙΑ_Κύρια γλώσσα υπότιτλου αναπαραγωγής"
-
-msgid "HELP_Red button function"
-msgstr "ΒΟΗΘΕΙΑ_Λειτουργία κόκκινου πλήκτρου"
-
-msgid "HELP_Replace special chars in title"
-msgstr "ΒΟΗΘΕΙΑ_Αντικατάσταση ειδικών χαρακτήρων στον τίτλο"
-
-msgid "HELP_Resolve links and show real path"
-msgstr "ΒΟΗΘΕΙΑ_Ανάλυση συνδέσμων και εμφάνιση πραγματικής διαδρομής"
-
-msgid "HELP_Rewind finished movies before playing"
-msgstr "ΒΟΗΘΕΙΑ_Προώθηση προς τα πίσω των ολοκληρωμένων ταινιών πριν την αναπαραγωγή"
-
-msgid "HELP_Scan for DVD structures"
-msgstr "ΒΟΗΘΕΙΑ_Ανίχνευση δομών DVD"
-
-msgid "HELP_Scan for bluray structures"
-msgstr "ΒΟΗΘΕΙΑ_Ανίχνευση δομών bluray"
-
-msgid "HELP_Scan for bluray structures in .iso"
-msgstr "ΒΟΗΘΕΙΑ_Ανίχνευση δομών bluray στο .iso"
-
-msgid "HELP_Scan for movie structures"
-msgstr "ΒΟΗΘΕΙΑ_Ανίχνευση δομών ταινιών"
-
-msgid "HELP_Secondary playback audio language"
-msgstr "ΒΟΗΘΕΙΑ_Δεύτερη γλώσσα ήχου αναπαραγωγής"
-
-msgid "HELP_Secondary playback subtitle language"
-msgstr "ΒΟΗΘΕΙΑ_Δεύτερη γλώσσα υπότιτλου αναπαραγωγής"
-
-msgid "HELP_Short watching percent"
-msgstr "ΒΟΗΘΕΙΑ_Σύντομο ποσοστό παρακολούθησης"
-
-msgid "HELP_Show Bookmarks in movielist"
-msgstr "ΒΟΗΘΕΙΑ_Εμφάνιση Σελιδοδεικτών στη λίστα ταινιών"
-
-msgid "HELP_Show Cover"
-msgstr "ΒΟΗΘΕΙΑ_Εμφάνιση Εξωφύλλου"
-
-msgid "HELP_Show Cut-Nr if exist"
-msgstr "ΒΟΗΘΕΙΑ_Εμφάνιση αριθμού Αποκοπής αν υπάρχει"
-
-msgid "HELP_Show EMC in extensions menu"
-msgstr "ΒΟΗΘΕΙΑ_Εμφάνιση του EMC στη λίστα επεκτάσεων"
-
-#, fuzzy
-msgid "HELP_Show EMC in main menu"
-msgstr "ΒΟΗΘΕΙΑ_Εμφάνιση του EMC στη λίστα επεκτάσεων"
-
-msgid "HELP_Show Latest Recordings directory"
-msgstr "ΒΟΗΘΕΙΑ_Εμφάνιση φακέλου Τελευταίων Εγγραφών"
-
-msgid "HELP_Show Movie Format"
-msgstr "ΒΟΗΘΕΙΑ_Εμφάνιση Φορμά Ταινίας"
-
-msgid "HELP_Show Path if no extended description available"
-msgstr "ΒΟΗΘΕΙΑ_Εμφάνιση Διαδρομής αν δεν διατίθεται εκτεταμένη περιγραφή"
-
-msgid "HELP_Show VLC directory"
-msgstr "ΒΟΗΘΕΙΑ_Εμφάνιση φακέλου VLC"
-
-#, fuzzy
-msgid "HELP_Show audio metadata"
-msgstr "ΒΟΗΘΕΙΑ_Εμφάνιση μεταταδεδομένων ήχου (απαιτούνται αλλαγές στο θέμα)"
-
-msgid "HELP_Show directories"
-msgstr "ΒΟΗΘΕΙΑ_Εμφάνιση φακέλων"
-
-msgid "HELP_Show directories information"
-msgstr "ΒΟΗΘΕΙΑ_Εμφάνιση πληροφοριών φακέλων"
-
-msgid "HELP_Show directories within movielist"
-msgstr "ΒΟΗΘΕΙΑ_Εμφάνιση φακέλων εντός της λίστας ταινιών"
-
-msgid "HELP_Show directory size in skin"
-msgstr "ΒΟΗΘΕΙΑ_Εμφάνιση μεγέθους φακέλου στο θέμα"
-
-msgid "HELP_Show experimental options"
-msgstr "ΒΟΗΘΕΙΑ_Εμφάνιση πειραματικών επιλογών"
-
-msgid "HELP_Show link arrow"
-msgstr "ΒΟΗΘΕΙΑ_Εμφάνιση βέλους συντόμευσης"
-
-msgid "HELP_Show message if file added to playlist"
-msgstr "ΒΟΗΘΕΙΑ_Εμφάνιση μηνύματος όταν ένα αρχείο προστίθεται στη λίστα αναπαραγωγής"
-
-msgid "HELP_Show movie icons"
-msgstr "ΒΟΗΘΕΙΑ_Εμφάνιση εικονιδίων ταινιών"
-
-msgid "HELP_Show movie picons"
-msgstr "ΒΟΗΘΕΙΑ_Εμφάνιση λογότυπων ταινιών"
-
-msgid "HELP_Show movie preview"
-msgstr "ΒΟΗΘΕΙΑ_Εμφάνιση προεπισκόπησης ταινίας"
-
-msgid "HELP_Show movie progress"
-msgstr "ΒΟΗΘΕΙΑ_Εμφάνιση προόδου ταινίας"
-
-msgid "HELP_Show plugin config in extensions menu"
-msgstr "ΒΟΗΘΕΙΑ_Εμφάνιση των ρυθμίσεων του πρόσθετου στο μενού επεκτάσεων"
-
-msgid "HELP_Show real length of running records"
-msgstr "ΒΟΗΘΕΙΑ_Εμφάνιση πραγματικής διάρκειας των εκτελούμενων εγγραφών"
-
-msgid "HELP_Show symlinks"
-msgstr "ΒΟΗΘΕΙΑ_Εμφάνιση συντομεύσεων"
-
-msgid "HELP_Show trashcan directory"
-msgstr "ΒΟΗΘΕΙΑ_Εμφάνιση φακέλου κάδου αχρήστων"
-
-msgid "HELP_Sort mode at startup"
-msgstr "ΒΟΗΘΕΙΑ_Λειτουργία Ταξινόμησης στην εκκίνηση"
-
-msgid "HELP_Start EMC with"
-msgstr "ΒΟΗΘΕΙΑ_Εκκίνηση του EMC με"
-
-#, fuzzy
-msgid "HELP_Style for original EMC-skin (needs reopen)"
-msgstr "ΒΟΗΘΕΙΑ_Χρήση του αρχικού θέματος EMC (απαιτείται επανεκκίνηση)"
-
-msgid "HELP_Tertiary playback audio language"
-msgstr "ΒΟΗΘΕΙΑ_Τρίτη γλώσσα υπότιτλου αναπαραγωγής"
-
-msgid "HELP_Tertiary playback subtitle language"
-msgstr "ΒΟΗΘΕΙΑ_Τρίτη γλώσσα υπότιτλου αναπαραγωγής"
-
-msgid "HELP_Text shown for initially unknown count and size"
-msgstr "ΒΟΗΘΕΙΑ_Εμφανιζόμενο κείμενο για αρχικά άγνωστο αριθμό και μέγεθος"
-
-msgid "HELP_Text shown for initially unknown directory size"
-msgstr "ΒΟΗΘΕΙΑ_Εμφανιζόμενο κείμενο για αρχικά άγνωστο μέγεθος φακέλου"
-
-msgid "HELP_Text shown for initially unknown file count"
-msgstr "ΒΟΗΘΕΙΑ_Εμφάνιση κειμένου για αρχικά άγνωστη αρίθμηση αρχείου"
-
-msgid "HELP_Trashcan enable"
-msgstr "ΒΟΗΘΕΙΑ_Ενεργοποίηση κάδου αχρήστων"
-
-msgid "HELP_Trashcan path"
-msgstr "ΒΟΗΘΕΙΑ_Διαδρομή κάδου αχρήστων"
-
-#, fuzzy
-msgid "HELP_Try to load extra title and more from .meta files"
-msgstr "ΒΟΗΘΕΙΑ_Προσπάθεια φόρτωσης τίτλων από αρχεία .meta"
-
-msgid "HELP_Try to load titles from .eit files"
-msgstr "ΒΟΗΘΕΙΑ_Προσπάθεια φόρτωσης τίτλων από αρχεία .eit"
-
-msgid "HELP_Try to load titles from .meta files"
-msgstr "ΒΟΗΘΕΙΑ_Προσπάθεια φόρτωσης τίτλων από αρχεία .meta"
-
-msgid "HELP_Use cache for files and directories"
-msgstr "ΒΟΗΘΕΙΑ_Χρήση προσωρινής μνήμης για αρχεία και φακέλους"
-
-msgid "HELP_Use original EMC-skin (needs reopen)"
-msgstr "ΒΟΗΘΕΙΑ_Χρήση του αρχικού θέματος EMC (απαιτείται επανεκκίνηση)"
-
-msgid "HELP_Wake device when entering dir from emc-noscan.cfg"
-msgstr "ΒΟΗΘΕΙΑ_Αφύπνιση συσκευής κατά την εισαγωγή φακέλου από το emc-noscan.cfg"
-
-msgid "HELP_Yellow button function"
-msgstr "ΒΟΗΘΕΙΑ_Λειτουργία κίτρινου πλήκτρου"
-
-msgid "HELP_Zap to channel after record EOF"
-msgstr "ΒΟΗΘΕΙΑ_Μετάβαση στο κανάλι μετά την εγγραφή του EOF"
-
-msgid "HELP_auto-start window begin"
-msgstr "ΒΟΗΘΕΙΑ_εκκίνηση παραθύρου αυτόματης έναρξης"
-
-msgid "HELP_auto-start window end"
-msgstr "ΒΟΗΘΕΙΑ_τέλος παραθύρου αυτόματης έναρξης"
-
-msgid "HELP_cfghide_enable"
-msgstr "ΒΟΗΘΕΙΑ_ενεργοποίηση_απόκρυψης_cfg"
-
-msgid "HELP_cfgscan_suppress"
-msgstr "ΒΟΗΘΕΙΑ_καταστολή_ανίχνευσης_cfg"
-
-msgid "HELP_hide_MiniTV"
-msgstr "ΒΟΗΘΕΙΑ_απόκρυψη_MiniTV"
-
-#, fuzzy
-msgid "HELP_hide_MiniTV cover"
-msgstr "ΒΟΗΘΕΙΑ_απόκρυψη_MiniTV"
-
-msgid "HELP_hide_MiniTV_method"
-msgstr "ΒΟΗΘΕΙΑ_μέθοδος_απόκρυψης_MiniTV"
-
-msgid "HELP_scan_linked"
-msgstr "ΒΟΗΘΕΙΑ_ανίχνευση_συνδεδεμένων"
+msgid "Herero"
+msgstr ""
 
 msgid "Hide Cover"
 msgstr "Απόκρυψη Εξωφύλλου"
@@ -1223,6 +1137,22 @@ msgstr "Απόκρυψη ταινιών που διαγράφονται"
 
 msgid "Hide movies being moved"
 msgstr "Απόκρυψη ταινιών που μετακινούνται"
+
+#, fuzzy
+msgid "Hide the MiniTV in the background while a cover is shown."
+msgstr "απόκρυψη_MiniTV"
+
+#, fuzzy
+msgid ""
+"Hide the files and directories listed in '/etc/enigma2/emc-hide.cfg'.\n"
+"Changing this setting requires a GUI restart!"
+msgstr "ενεργοποίηση_απόκρυψης_cfg"
+
+msgid "Hindi"
+msgstr ""
+
+msgid "Hiri Motu"
+msgstr ""
 
 msgid "HomeEnd"
 msgstr "Τέλος Κεντρικής"
@@ -1250,6 +1180,9 @@ msgstr ""
 "Τρόπος μετακίνησης αρχείων:\n"
 "Επιλέξτε κάποιες ταινίες με το πλήκτρο VIDEO, μετακινήστε τον κέρσορα στην κορυφή του φακέλου προορισμού και πιέστε το κίτρινο."
 
+msgid "Hungarian"
+msgstr ""
+
 msgid "IMDBSearch / EMC-TMDBInfo / TMDBInfo / TMBDInfo / CSFDInfo"
 msgstr "Αναζήτηση IMDB / Πληροφορίες EMC-TMDB / Πληροφορίες TMDB / Πληροφορίες TMBD / Πληροφορίες CSFD"
 
@@ -1259,14 +1192,73 @@ msgstr "IMDb"
 msgid "IMDb Search"
 msgstr "Αναζήτηση IMDb"
 
+msgid "Icelandic"
+msgstr ""
+
 msgid "Icon shown for initially unknown count / size"
 msgstr "Εμφανιζόμενο εικονίδιο για αρχικά άγνωστο αριθμό / μέγεθος"
+
+msgid "Ido"
+msgstr ""
+
+#, fuzzy
+msgid "If movies are played with a distorted aspect ratio, it can help not to stop live TV but to reduce the MiniTV to a single pixel."
+msgstr "μέθοδος_απόκρυψης_MiniTV"
+
+#, fuzzy
+msgid "If the end of a running recording is reached during playback, e.g. by fast forward or by skipping, EMC is closed and the live channel of the recording is shown."
+msgstr "Μετάβαση στο κανάλι μετά την εγγραφή του EOF"
+
+#, fuzzy
+msgid ""
+"If the receiver restarts during a recording, the recording is continued in a new file with a number at the end of the file name.\n"
+"With this option the number is appended to the title."
+msgstr "Εμφάνιση αριθμού Αποκοπής αν υπάρχει"
+
+msgid "Igbo"
+msgstr ""
+
+#, fuzzy
+msgid ""
+"Ignore a resume position within the first 10 seconds.\n"
+"If playback is stopped during the first 10 seconds, no resume is offered the next time."
+msgstr "Χωρίς επανασυνέχιση κάτω των 10 δευτερολέπτων"
+
+msgid "Indonesian"
+msgstr ""
 
 msgid "Information"
 msgstr "Πληροφορίες"
 
+msgid "Interlingua (International Auxiliary Language Association)"
+msgstr ""
+
+msgid "Interlingue"
+msgstr ""
+
+msgid "Inuktitut"
+msgstr ""
+
+msgid "Inupiaq"
+msgstr ""
+
+msgid "Irish"
+msgstr ""
+
 msgid "Italian"
 msgstr ""
+
+msgid "Japanese"
+msgstr ""
+
+msgid "Javanese"
+msgstr ""
+
+#, fuzzy
+msgid ""
+"Jump automatically to the first marker if it is located at the beginning of the recording.\n"
+"(This can help to skip the lead time automatically.)"
+msgstr "Μετάβαση στον πρώτο σημειωτή κατά την αναπαραγωγή της ταινίας"
 
 msgid "Jump to first mark when playing movie"
 msgstr "Μετάβαση στον πρώτο σημειωτή κατά την αναπαραγωγή της ταινίας"
@@ -1274,17 +1266,68 @@ msgstr "Μετάβαση στον πρώτο σημειωτή κατά την α
 msgid "KEYMAPPING"
 msgstr ""
 
+msgid "Kalaallisut"
+msgstr ""
+
+msgid "Kannada"
+msgstr ""
+
+msgid "Kanuri"
+msgstr ""
+
+msgid "Kashmiri"
+msgstr ""
+
+msgid "Kazakh"
+msgstr ""
+
+#, fuzzy
+msgid ""
+"Keep the content of directories that were already read in memory.\n"
+"The movie list opens faster and sleeping disks are not woken up."
+msgstr "Χρήση προσωρινής μνήμης για αρχεία και φακέλους"
+
 msgid "Key period value (50-900)"
 msgstr "Τιμή περιόδου πλήκτρου (50-900)"
 
 msgid "Key repeat value (250-900)"
 msgstr "Τιμή επανάληψης πλήκτρου (250-900)"
 
+msgid "Khmer"
+msgstr ""
+
+msgid "Kikuyu"
+msgstr ""
+
+msgid "Kinyarwanda"
+msgstr ""
+
+msgid "Kirghiz"
+msgstr ""
+
+msgid "Komi"
+msgstr ""
+
+msgid "Kongo"
+msgstr ""
+
+msgid "Korean"
+msgstr ""
+
+msgid "Kuanyama"
+msgstr ""
+
+msgid "Kurdish"
+msgstr ""
+
 msgid "LANGUAGE"
 msgstr ""
 
 msgid "Language:"
 msgstr "Γλώσσα:"
+
+msgid "Lao"
+msgstr ""
 
 msgid "Last played movie/playlist not available..."
 msgstr "Η τελευταία αναπαραγώμενη ταινία/λίστα αναπαραγωγής δεν είναι διαθέσιμη..."
@@ -1301,8 +1344,18 @@ msgstr "Όριο φακέλου Τελευταίων Εγγραφών"
 msgid "Latest Recordings directory use emc-noscan.cfg"
 msgstr "Χρήση του emc-noscan.cfg για το φάκελο Τελευταίων Εγγραφών"
 
+msgid "Latin"
+msgstr ""
+
+msgid "Latvian"
+msgstr ""
+
 msgid "Leave Movie with Exit"
 msgstr "Έξοδος από την Ταινία με το Exit"
+
+#, fuzzy
+msgid "Leave out the directories listed in '/etc/enigma2/emc-noscan.cfg' when the 'Latest Recordings' directory is created."
+msgstr "Χρήση του emc-noscan.cfg για το φάκελο Τελευταίων Εγγραφών"
 
 msgid "Light green"
 msgstr ""
@@ -1316,17 +1369,38 @@ msgstr ""
 msgid "Light red"
 msgstr ""
 
+msgid "Limburgish"
+msgstr ""
+
 msgid "Limit file operations in dirs from emc-noscan.cfg"
 msgstr "Περιορισμός ενεργειών αρχείου σε φακέλους του emc-noscan.cfg"
 
+#, fuzzy
+msgid ""
+"Limits how far you can navigate up from 'Movie home' in the directory tree.\n"
+"With 'Directory up' in the EMC menu it is still possible to go beyond this limit."
+msgstr "Όριο πρόσβασης διαδρομής EMC"
+
+msgid "Lingala"
+msgstr ""
+
 msgid "Link"
 msgstr "Σύνδεση"
+
+#, fuzzy
+msgid ""
+"Links are resolved and the real path is shown as extended description.\n"
+"Disable this option if you have problems with the spinner or with a NAS being woken up."
+msgstr "Ανάλυση συνδέσμων και εμφάνιση πραγματικής διαδρομής"
 
 msgid "List entries to skip"
 msgstr "Λίστα στοιχείων προς παράκαμψη"
 
 msgid "Listbox is skin able"
 msgstr "Η λίστα μπορεί να θεματοποιηθεί"
+
+msgid "Lithuanian"
+msgstr ""
 
 msgid "Load Genre:"
 msgstr "Φόρτωση Είδους:"
@@ -1342,6 +1416,10 @@ msgstr "Φόρτωση Χρονικής Διάρκειας:"
 
 msgid "Load Vote:"
 msgstr "Φόρτωση Βαθμολογίας:"
+
+#, fuzzy
+msgid "Load additional information for the title, e.g. the episode title, from the .meta file."
+msgstr "Προσπάθεια φόρτωσης τίτλων από αρχεία .meta"
 
 msgid "Load default settings will overwrite all settings, really load them?"
 msgstr "Η φόρτωση των προεπιλεγμένων ρυθμίσεων θα διαγράψει όλες τις ρυθμίσεις, να γίνει σίγουρα φόρτωση;"
@@ -1364,17 +1442,67 @@ msgstr "Λειτουργία παρατεταμένου κίτρινου πλή�
 msgid "LongInfo Button"
 msgstr "Παρατεταμένο πλήκτρο πληροφοριών"
 
+msgid "Luba-Katanga"
+msgstr ""
+
+msgid "Luxembourgish"
+msgstr ""
+
 msgid "MM/DD HH:MM"
 msgstr "ΜΜ/ΗΗ ΩΩ:ΛΛ"
 
+msgid "MOVIE HOME"
+msgstr ""
+
+msgid "MOVIE LIST"
+msgstr ""
+
+msgid "Macedonian"
+msgstr ""
+
+msgid "Malagasy"
+msgstr ""
+
+msgid "Malay"
+msgstr ""
+
+msgid "Malayalam"
+msgstr ""
+
+msgid "Maltese"
+msgstr ""
+
 msgid "Manage Cover"
 msgstr "Διαχείριση Εξωφύλλου"
+
+msgid "Manx"
+msgstr ""
+
+msgid "Maori"
+msgstr ""
+
+msgid "Marathi"
+msgstr ""
 
 msgid "Mark all movies"
 msgstr "Μαρκάρισμα όλων των ταινιών"
 
 msgid "Mark new recordings with a star"
 msgstr "Μαρκάρισμα νέων εγγραφών με αστέρι"
+
+#, fuzzy
+msgid "Mark recordings that are less than one day old and have not been watched yet with a star."
+msgstr "Μαρκάρισμα νέων εγγραφών με αστέρι"
+
+msgid "Marshallese"
+msgstr ""
+
+#, fuzzy
+msgid "Maximum age of the recordings shown in the 'Latest Recordings' directory."
+msgstr "Όριο φακέλου Τελευταίων Εγγραφών"
+
+msgid "Menu"
+msgstr ""
 
 msgid "Method of hiding MiniTV"
 msgstr "Μέθοδος απόκρυψης της MiniTV"
@@ -1384,6 +1512,12 @@ msgstr "Ελάχιστο όριο μεγέθους προσωρινής αποθ
 
 msgid "Minutes"
 msgstr "Λεπτά"
+
+msgid "Miscellaneous languages"
+msgstr ""
+
+msgid "Mongolian"
+msgstr ""
 
 msgid "Month"
 msgstr "Μήνας"
@@ -1402,6 +1536,10 @@ msgstr "Μετακίνηση Αρχείου"
 
 msgid "Move Files"
 msgstr "Μετακίνηση Αρχείων"
+
+#, fuzzy
+msgid "Move all watched recordings in 'Movie home' and its subdirectories to the trashcan when they have reached the age specified below."
+msgstr "Μετακίνηση των ολοκληρωμένων ταινιών στον κάδο αχρήστων"
 
 msgid "Move cursor down"
 msgstr "Μετακίνηση κέρσορα κάτω"
@@ -1497,11 +1635,27 @@ msgstr "Ταινίες"
 msgid "Movietitle:"
 msgstr "Τίτλος ταινίας:"
 
+msgid "Multiple languages"
+msgstr ""
+
 msgid "N/A"
 msgstr "Μ/Δ"
 
-msgid "Next auto-start in "
-msgstr "Επόμενη αυτόματη εκκίνηση σε "
+msgid "Nauru"
+msgstr ""
+
+msgid "Navajo"
+msgstr ""
+
+msgid "Ndonga"
+msgstr ""
+
+msgid "Nepali"
+msgstr ""
+
+#, python-format
+msgid "Next auto-start in %(hours)d h %(minutes)d min"
+msgstr "Επόμενη αυτόματη εκκίνηση σε %(hours)d h %(minutes)d min"
 
 msgid "No"
 msgstr "Όχι"
@@ -1509,9 +1663,6 @@ msgstr "Όχι"
 #, python-format
 msgid "No Cover: %s"
 msgstr "Χωρίς Εξώφυλλο: %s"
-
-msgid "No DVD-Player found!"
-msgstr "Δεν βρέθηκε αναπαραγωγός DVD!"
 
 msgid "No Movies found!"
 msgstr "Δεν βρέθηκαν Ταινίες!"
@@ -1521,6 +1672,9 @@ msgstr "Μη ορισμένη λειτουργικότητα..."
 
 msgid "No limit"
 msgstr "Χωρίς όριο"
+
+msgid "No linguistic content"
+msgstr ""
 
 msgid "No override"
 msgstr "Χωρίς επικάλυψη"
@@ -1534,6 +1688,21 @@ msgstr "Δεν βρέθηκαν περιττά αρχεία."
 msgid "No script operation for VLC streams."
 msgstr "Χωρίς λειτουργία script για τις ροές VLC."
 
+msgid "North Ndebele"
+msgstr ""
+
+msgid "Northern Sami"
+msgstr ""
+
+msgid "Norwegian"
+msgstr ""
+
+msgid "Norwegian Bokmål"
+msgstr ""
+
+msgid "Norwegian Nynorsk"
+msgstr ""
+
 #, fuzzy
 msgid "Not all timers have been stopped. Modify them with the timer editor."
 msgstr "Μη διακοπή κανενός επαναλαμβανόμενου χρονοδιακόπτη. Τροποποιήστε τους με την επεξεργασία χρονοδιακοπτών."
@@ -1541,14 +1710,39 @@ msgstr "Μη διακοπή κανενός επαναλαμβανόμενου χ
 msgid "Nothing was found !"
 msgstr "Δεν βρέθηκε τίποτα !"
 
-msgid "OSError - please reload list (EMC menu)"
-msgstr "Σφάλμα OS - παρακαλώ επαναφορτώστε τη λίστα (μενού EMC)"
+#, fuzzy
+msgid "Number of days files remain in the trashcan before they are deleted permanently."
+msgstr "Πόσες ημέρες τα αρχεία θα παραμένουν στον κάδο αχρήστων"
+
+#, fuzzy
+msgid "Number of days watched recordings remain in 'Movie home' before they are moved to the trashcan."
+msgstr "Χρονικό διάστημα των ολοκληρωμένων ταινιών στο φάκελο ταινιών (ημέρες)"
+
+#, fuzzy
+msgid ""
+"Number of list entries the bouquet buttons jump over at once.\n"
+"Only used when 'Bouquet buttons behaviour' is set to 'Skip'."
+msgstr "Λίστα στοιχείων προς παράκαμψη"
 
 msgid "OTHER"
 msgstr ""
 
+msgid "Occitan (post 1500); Provençal"
+msgstr ""
+
 msgid "Off"
 msgstr "Κλειστό"
+
+msgid "Ojibwa"
+msgstr ""
+
+#, fuzzy
+msgid "Once a day EMC deletes the files that have been in the trashcan longer than specified below."
+msgstr "Ενεργοποίηση καθημερινής εκκαθάρισης του κάδου αχρήστων"
+
+#, fuzzy
+msgid "Only directories with more entries than specified here are kept in the cache."
+msgstr "Ελάχιστο όριο προφόρτωσης αρχείου"
 
 msgid "Open"
 msgstr "Άνοιγμα"
@@ -1568,11 +1762,33 @@ msgstr "Άνοιγμα Λίστας Χρονοδιακοπτών"
 msgid "Open menu"
 msgstr "Άνοιγμα μενού"
 
+#, fuzzy
+msgid "Opens the About dialog box."
+msgstr "Περί"
+
 msgid "Orange"
+msgstr ""
+
+msgid "Oriya"
+msgstr ""
+
+msgid "Oromo"
+msgstr ""
+
+msgid "Ossetian; Ossetic"
 msgstr ""
 
 msgid "Own Path to movie picons"
 msgstr "Διαδρομή Χρήστη λογότυπων ταινιών"
+
+msgid "PLAYBACK"
+msgstr ""
+
+msgid "Pali"
+msgstr ""
+
+msgid "Panjabi"
+msgstr ""
 
 msgid "Path to movie picons"
 msgstr "Διαδρομή λογότυπων ταινιών"
@@ -1580,11 +1796,26 @@ msgstr "Διαδρομή λογότυπων ταινιών"
 msgid "Percent (%)"
 msgstr "Ποσοστό (%)"
 
+#, fuzzy
+msgid ""
+"Percentage from which a movie counts as partially watched.\n"
+"The color of the progress display changes then."
+msgstr "Σύντομο ποσοστό παρακολούθησης"
+
+#, fuzzy
+msgid ""
+"Percentage from which a movie counts as watched.\n"
+"The color of the progress display changes then."
+msgstr "Ποσοστό ολοκλήρωσης παρακολούθησης"
+
 msgid "Performance"
 msgstr "Επιδόσεις"
 
 msgid "Permanently delete all files in trashcan?"
 msgstr "Οριστική διαγραφή όλων των αρχείων του κάδου αχρήστων;"
+
+msgid "Persian"
+msgstr ""
 
 msgid "Play All"
 msgstr "Αναπαραγωγή Όλων"
@@ -1607,6 +1838,14 @@ msgstr "Τυχαία αναπαραγωγή τρέχουσας Λίστας"
 msgid "Play selected movie(s)"
 msgstr "Αναπαραγωγή επιλεγμένης(ων) ταινίας(ων)"
 
+#, fuzzy
+msgid "Play the selected recording in the MiniTV after the delay set below."
+msgstr "Εμφάνιση προεπισκόπησης ταινίας"
+
+#, fuzzy
+msgid "Playback can be stopped with the EXIT button in addition to the STOP button."
+msgstr "Έξοδος από την Ταινία με το Exit"
+
 msgid "Playlist Options"
 msgstr "Επιλογές Λίστας Αναπαραγωγής"
 
@@ -1625,14 +1864,21 @@ msgstr ""
 "\n"
 "Προσπάθεια αποθήκευσης της Λίστας με άλλο όνομα;"
 
+msgid "Plugin not found!"
+msgstr ""
+
+msgid "Polish"
+msgstr ""
+
 msgid "Portuguese"
 msgstr ""
 
 msgid "Position movie picons"
 msgstr "Θέση λογοτύπων ταινιών"
 
-msgid "Preferred EPG language"
-msgstr "Προτιμώμενη γλώσσα EPG"
+#, fuzzy
+msgid "Prefer AC3 tracks when an audio track is selected automatically."
+msgstr "Ενεργοποίηση πρώτα της φέρουσας AC3"
 
 msgid "Preferred cover resolution (if possible):"
 msgstr "Προτιμώμενη ανάλυση εξωφύλλου (αν είναι δυνατό):"
@@ -1660,6 +1906,12 @@ msgstr "Φθίνουσα ταξινόμηση προόδου (P-)"
 
 msgid "ProgressBar"
 msgstr "Μπάρα προόδου"
+
+msgid "Pushto"
+msgstr ""
+
+msgid "Quechua"
+msgstr ""
 
 msgid "REC"
 msgstr ""
@@ -1730,6 +1982,10 @@ msgstr "Μετονομασία επιλεγμένων ταινιών"
 msgid "Replace special chars in title"
 msgstr "Αντικατάσταση ειδικών χαρακτήρων στον τίτλο"
 
+#, fuzzy
+msgid "Replace underscores and dots in titles with spaces."
+msgstr "Αντικατάσταση ειδικών χαρακτήρων στον τίτλο"
+
 msgid "Reset marker from selected movie(s)"
 msgstr "Μηδενισμός σημειωτή από τις επιλεγμένες ταινίες"
 
@@ -1746,13 +2002,37 @@ msgstr "Επανασυνέχιση αναπαραγωγής"
 msgid "Rewind finished movies before playing"
 msgstr "Προώθηση προς τα πίσω των ολοκληρωμένων ταινιών πριν την αναπαραγωγή"
 
+msgid "Romanian"
+msgstr ""
+
+msgid "Romansh"
+msgstr ""
+
+msgid "Rundi"
+msgstr ""
+
 msgid "Runtime:"
 msgstr "Χρονική διάρκεια:"
+
+msgid "Russian"
+msgstr ""
 
 msgid "SINGLE COVER-SEARCH"
 msgstr ""
 
 msgid "SKIN-SETTINGS"
+msgstr ""
+
+msgid "Samoan"
+msgstr ""
+
+msgid "Sango"
+msgstr ""
+
+msgid "Sanskrit"
+msgstr ""
+
+msgid "Sardinian"
 msgstr ""
 
 msgid "Save"
@@ -1766,6 +2046,11 @@ msgstr "Αποθήκευση τρέχουσας Λίστας Αναπαραγω�
 
 msgid "Save description to movie.txt file:"
 msgstr "Αποθήκευση περιγραφής στο αρχείο movie.txt:"
+
+msgid ""
+"Save title, description and length of the recordings in a file on the receiver.\n"
+"This way large directories, especially on network shares, open quickly even after a restart."
+msgstr ""
 
 msgid "Scan for DVD structures"
 msgstr "Ανίχνευση δομών DVD"
@@ -1782,8 +2067,17 @@ msgstr "Ανίχνευση δομών ταινιών"
 msgid "Scan linked folders"
 msgstr "Αναζήτηση σε συνδεδεμένους φακέλους"
 
+msgid "Scottish Gaelic"
+msgstr ""
+
 msgid "Search"
 msgstr "Αναζήτηση"
+
+#, fuzzy
+msgid ""
+"Search .iso files for Blu-ray structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr "Ανίχνευση δομών bluray στο .iso"
 
 #, fuzzy
 msgid "Search Results per Search Site (without counting cover range):"
@@ -1791,6 +2085,24 @@ msgstr " (χωρίς μέτρηση του εύρους εξωφύλλων)"
 
 msgid "Search Results per Search Site:"
 msgstr "Αποτελέσματα Αναζήτησης ανά Ιστότοπο Αναζήτησης :"
+
+#, fuzzy
+msgid ""
+"Search directories for Blu-ray structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr "Ανίχνευση δομών bluray"
+
+#, fuzzy
+msgid ""
+"Search directories for DVD structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr "Ανίχνευση δομών DVD"
+
+#, fuzzy
+msgid ""
+"Search directories for movie structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr "Ανίχνευση δομών ταινιών"
 
 msgid "Search filter for matching existing terms in the title:"
 msgstr "Φίλτρο αναζήτησης για υπάρχοντες όρους που ταιριάζουν στον τίτλο:"
@@ -1804,6 +2116,14 @@ msgstr "Αναζήτηση για %s"
 
 msgid "Searching..."
 msgstr "Αναζήτηση..."
+
+#, fuzzy
+msgid "Second audio language to be selected, if available."
+msgstr "Δεύτερη γλώσσα ήχου αναπαραγωγής"
+
+#, fuzzy
+msgid "Second subtitle language to be selected, if available."
+msgstr "Δεύτερη γλώσσα υπότιτλου αναπαραγωγής"
 
 msgid "Secondary playback audio language"
 msgstr "Δεύτερη γλώσσα ήχου αναπαραγωγής"
@@ -1820,11 +2140,113 @@ msgstr "Αναζήτηση εμπρός"
 msgid "Select Location"
 msgstr "Επιλογή Τοποθεσίας"
 
+#, fuzzy
+msgid "Select in which situations the MiniTV is hidden."
+msgstr "απόκρυψη_MiniTV"
+
+#, fuzzy
+msgid "Select the audio track automatically by the languages set below."
+msgstr "Ενεργοποίηση αυτόματης επιλογής γλώσσας αναπαραγωγής"
+
+#, fuzzy
+msgid "Select the background of the cover."
+msgstr "Φόντο εξωφύλλου"
+
+#, fuzzy
+msgid "Select the button that opens EMC."
+msgstr "Εκκίνηση του EMC με"
+
+#, fuzzy
+msgid "Select the directory for the debug log file."
+msgstr "EMC φάκελος εξόδου"
+
+#, fuzzy
+msgid "Select the format of the date shown for each recording in the movie list, or hide the date."
+msgstr "Μορφή ημερομηνίας"
+
+#, fuzzy
+msgid ""
+"Select the layout of the original EMC skin.\n"
+"EMC has to be reopened afterwards."
+msgstr "Χρήση του αρχικού θέματος EMC (απαιτείται επανεκκίνηση)"
+
+#, fuzzy
+msgid "Select the sort order of the movie list when EMC is started."
+msgstr "Λειτουργία Ταξινόμησης στην εκκίνηση"
+
+#, fuzzy
+msgid "Select the subtitles automatically by the languages set below."
+msgstr "Ενεργοποίηση αυτόματων υποτίτλων κατά την αναπαραγωγή"
+
+#, fuzzy
+msgid "Select what the bouquet buttons do in the movie list: jump to the beginning or end of the list, skip a number of entries or change the folder."
+msgstr "Συμπεριφορά πλήκτρου Μπουκέτων"
+
+#, fuzzy
+msgid "Select what the receiver does automatically once a day."
+msgstr "Καθημερινή αυτόματη εκκίνηση"
+
+#, fuzzy
+msgid ""
+"Select when EMC checks for dead links.\n"
+"Fewer checks help to keep external disks in standby, but files that no longer exist may still be shown."
+msgstr "Έλεγχος για ανενεργούς συνδέσμους"
+
+#, fuzzy
+msgid "Select where the picons are shown."
+msgstr "Θέση λογοτύπων ταινιών"
+
+#, fuzzy
+msgid "Select whether number, size or description of the directories and the trashcan are aligned left, centered or right."
+msgstr "Οριζόντια στοίχιση για αριθμό / μέγεθος"
+
+#, fuzzy
+msgid "Select whether the date is aligned left, centered or right."
+msgstr "Οριζόντια στοίχιση για ημερομηνία"
+
+#, fuzzy
+msgid "Select which bookmarks are shown in the movie list."
+msgstr "Εμφάνιση Σελιδοδεικτών στη λίστα ταινιών"
+
+msgid "Serbian"
+msgstr ""
+
 msgid "Set path to save the folder Cover:"
 msgstr "Ορισμός διαδρομής αποθήκευσης του Εξωφύλλου φακέλου:"
 
 msgid "Set permanent sort"
 msgstr "Ορισμός μόνιμης ταξινόμησης"
+
+#, fuzzy
+msgid ""
+"Set the path of the trashcan.\n"
+"If the trashcan is enabled, deleted files are moved to this directory."
+msgstr "Διαδρομή κάδου αχρήστων"
+
+#, fuzzy
+msgid "Set the path of your 'Movie home' directory."
+msgstr "Διαδρομή κεντρικού φακέλου ταινιών"
+
+#, fuzzy
+msgid "Set the path where the picons are stored."
+msgstr "Διαδρομή λογότυπων ταινιών"
+
+msgid "Sets the default color for partially watched movies."
+msgstr ""
+
+#, fuzzy
+msgid "Sets the default color for running recordings."
+msgstr "Ενεργοποίηση απομακρυσμένων εγγραφών"
+
+msgid "Sets the default color for the highlighted movie."
+msgstr ""
+
+msgid "Sets the default color for unwatched movies."
+msgstr ""
+
+#, fuzzy
+msgid "Sets the default color for watched movies."
+msgstr "Μορφή ημερομηνίας"
 
 msgid "Settings have been Saved."
 msgstr "Οι ρυθμίσεις αποθηκεύτηκαν."
@@ -1834,6 +2256,9 @@ msgstr "Εγκατάσταση"
 
 msgid "Setup open"
 msgstr "Ρυθμίσεις ανοικτές"
+
+msgid "Shona"
+msgstr ""
 
 msgid "Short watching percent"
 msgstr "Σύντομο ποσοστό παρακολούθησης"
@@ -1867,8 +2292,42 @@ msgid "Show VLC directory"
 msgstr "Εμφάνιση φακέλου VLC"
 
 #, fuzzy
+msgid "Show a VLC directory if the VLC player plugin is installed."
+msgstr "Εμφάνιση φακέλου VLC"
+
+#, fuzzy
+msgid "Show a default cover if no cover is available."
+msgstr "Εναλλακτικό Εξώφυλλο"
+
+#, fuzzy
+msgid "Show a matching icon in front of each recording in the movie list."
+msgstr "Εμφάνιση εικονιδίων ταινιών"
+
+#, fuzzy
+msgid "Show a message whether a file could be added to the playlist or not."
+msgstr "Εμφάνιση μηνύματος όταν ένα αρχείο προστίθεται στη λίστα αναπαραγωγής"
+
+#, fuzzy
+msgid ""
+"Show a virtual directory with the latest recordings in 'Movie home'.\n"
+"It also contains the recordings from the subdirectories of 'Movie home'."
+msgstr "Εμφάνιση φακέλου Τελευταίων Εγγραφών"
+
+#, fuzzy
+msgid "Show an arrow for symlinks."
+msgstr "Εμφάνιση βέλους συντόμευσης"
+
+#, fuzzy
+msgid "Show an icon instead of the text as long as the number of files and/or the used disk space of a directory are not known yet."
+msgstr "Εμφανιζόμενο εικονίδιο για αρχικά άγνωστο αριθμό / μέγεθος"
+
+#, fuzzy
 msgid "Show audio metadata"
 msgstr "Εμφάνιση μεταταδεδομένων ήχου (απαιτούνται αλλαγές στο θέμα)"
+
+#, fuzzy
+msgid "Show covers if available."
+msgstr "Εμφάνιση Εξωφύλλου"
 
 msgid "Show current Playlist"
 msgstr "Εμφάνιση τρέχουσας Λίστας Αναπαραγωγής"
@@ -1891,8 +2350,18 @@ msgstr "Εμφάνιση πληροφοριών προγράμματος"
 msgid "Show experimental options"
 msgstr "Εμφάνιση πειραματικών επιλογών"
 
+#, fuzzy
+msgid "Show experimental options that prevent devices (hard disks, NAS) from being woken up."
+msgstr "Εμφάνιση πειραματικών επιλογών"
+
 msgid "Show fallback cover"
 msgstr "Εμφάνιση εναλλακτικού εξωφύλλου"
+
+#, fuzzy
+msgid ""
+"Show how much of a recording was watched, as a progress bar or in percent.\n"
+"With 'Movie Color' the progress is only shown by the color of the icon and the text."
+msgstr "Εμφάνιση προόδου ταινίας"
 
 msgid "Show info at the bottom"
 msgstr ""
@@ -1924,6 +2393,30 @@ msgstr "Εμφάνιση προεπισκόπησης ταινίας"
 msgid "Show movie progress"
 msgstr "Εμφάνιση προόδου ταινίας"
 
+#, fuzzy
+msgid ""
+"Show or hide EMC in the extensions menu.\n"
+"The extensions menu is normally opened with the blue button."
+msgstr "Εμφάνιση του EMC στη λίστα επεκτάσεων"
+
+#, fuzzy
+msgid "Show or hide EMC in the main menu."
+msgstr "Εμφάνιση του EMC στη λίστα επεκτάσεων"
+
+#, fuzzy
+msgid "Show or hide directories in the movie list."
+msgstr "Εμφάνιση φακέλων"
+
+#, fuzzy
+msgid "Show or hide symlinks in the movie list."
+msgstr "Εμφάνιση συντομεύσεων"
+
+#, fuzzy
+msgid ""
+"Show or hide the EMC setup in the extensions menu.\n"
+"The extensions menu is normally opened with the blue button."
+msgstr "Εμφάνιση των ρυθμίσεων του πρόσθετου στο μενού επεκτάσεων"
+
 msgid "Show plugin config in extensions menu"
 msgstr "Εμφάνιση των ρυθμίσεων του πρόσθετου στο μενού επεκτάσεων"
 
@@ -1932,6 +2425,44 @@ msgstr "Εμφάνιση πραγματικής διάρκειας των εκτ
 
 msgid "Show symlinks"
 msgstr "Εμφάνιση συντομεύσεων"
+
+#, fuzzy
+msgid "Show the actual length of recordings that are still running."
+msgstr "Εμφάνιση πραγματικής διάρκειας των εκτελούμενων εγγραφών"
+
+#, fuzzy
+msgid "Show the message 'Reading directory...' while a directory is being read."
+msgstr "Εμφάνιση κειμένου ανάγνωσης φακέλου"
+
+#, fuzzy
+msgid "Show the metadata (tags) of audio files in the movie list."
+msgstr "Εμφάνιση μεταταδεδομένων ήχου (απαιτούνται αλλαγές στο θέμα)"
+
+#, fuzzy
+msgid "Show the number of recordings and/or the used disk space of the directories."
+msgstr "Εμφάνιση πληροφοριών φακέλων"
+
+#, fuzzy
+msgid "Show the number of recordings and/or the used disk space of the trashcan."
+msgstr "Δυναμικός κάδος αχρήστων"
+
+#, fuzzy
+msgid "Show the path if no extended description is available."
+msgstr "Εμφάνιση Διαδρομής αν δεν διατίθεται εκτεταμένη περιγραφή"
+
+#, fuzzy
+msgid "Show the picon of the channel next to the movie title."
+msgstr "Εμφάνιση λογότυπων ταινιών"
+
+#, fuzzy
+msgid "Show the size of the selected directory in the info area of the skin."
+msgstr "Εμφάνιση μεγέθους φακέλου στο θέμα"
+
+#, fuzzy
+msgid ""
+"Show the trashcan directory in the movie list.\n"
+"(The trashcan can always be opened with the EMC menu, even if it is hidden.)"
+msgstr "Εμφάνιση φακέλου κάδου αχρήστων"
 
 msgid "Show trashcan directory"
 msgstr "Εμφάνιση φακέλου κάδου αχρήστων"
@@ -1945,11 +2476,20 @@ msgstr "Τυχαία αναπαραγωγή Όλων"
 msgid "Shuffle All starting"
 msgstr "Εκκίνηση Τυχαίας Αναπαραγωγής Όλων"
 
+msgid "Sichuan Yi"
+msgstr ""
+
+msgid "Sindhi"
+msgstr ""
+
 msgid "Single Search:"
 msgstr "Μονή Αναζήτηση:"
 
 msgid "Single search"
 msgstr "Μονή αναζήτηση"
+
+msgid "Sinhalese"
+msgstr ""
 
 msgid "Skip"
 msgstr "Παράκαμψη"
@@ -1960,6 +2500,15 @@ msgid ""
 msgstr ""
 "Παράκαμψη ταινίας, το αρχείο δεν υπάρχει.\n"
 "\n"
+
+msgid "Slovak"
+msgstr ""
+
+msgid "Slovenian"
+msgstr ""
+
+msgid "Somali"
+msgstr ""
 
 msgid "Some settings changes require GUI restart to take effect."
 msgstr "Μερικές αλλαγές στις ρυθμίσεις απαιτούν επανεκκίνηση της επιφάνειας χρήστη για να εφαρμοστούν."
@@ -1972,6 +2521,12 @@ msgstr "Επιλογές Ταξινόμησης"
 
 msgid "Sort Order"
 msgstr "Σειρά Ταξινόμησης"
+
+msgid "Sotho, Southern"
+msgstr ""
+
+msgid "South Ndebele"
+msgstr ""
 
 msgid "Spanish"
 msgstr ""
@@ -1998,8 +2553,20 @@ msgstr "Διακοπή αναπαραγωγής"
 msgid "Style for original EMC-skin (needs reopen)"
 msgstr "Χρήση του αρχικού θέματος EMC (απαιτείται επανεκκίνηση)"
 
+msgid "Sundanese"
+msgstr ""
+
 msgid "Suppress scan in selected folders"
 msgstr "Παράκαμψη ανίχνευσης σε επιλεγμένους φακέλους"
+
+msgid "Swahili"
+msgstr ""
+
+msgid "Swati"
+msgstr ""
+
+msgid "Swedish"
+msgstr ""
 
 msgid "TMBD Info"
 msgstr "Πληροφορίες TMBD"
@@ -2019,11 +2586,41 @@ msgstr "Τηλεοπτικά Σόου"
 msgid "TV-button"
 msgstr "Πλήκτρο TV"
 
+msgid "Tagalog"
+msgstr ""
+
+msgid "Tahitian"
+msgstr ""
+
+msgid "Tajik"
+msgstr ""
+
+msgid "Tamil"
+msgstr ""
+
+msgid "Tatar"
+msgstr ""
+
+msgid "Telugu"
+msgstr ""
+
 msgid "Tertiary playback audio language"
 msgstr "Τρίτη γλώσσα υπότιτλου αναπαραγωγής"
 
 msgid "Tertiary playback subtitle language"
 msgstr "Τρίτη γλώσσα υπότιτλου αναπαραγωγής"
+
+#, fuzzy
+msgid "Text shown for a directory as long as the number of files and the used disk space are not known yet."
+msgstr "Εμφανιζόμενο κείμενο για αρχικά άγνωστο αριθμό και μέγεθος"
+
+#, fuzzy
+msgid "Text shown for a directory as long as the number of files is not known yet."
+msgstr "Εμφάνιση κειμένου για αρχικά άγνωστη αρίθμηση αρχείου"
+
+#, fuzzy
+msgid "Text shown for a directory as long as the used disk space is not known yet."
+msgstr "Εμφανιζόμενο κείμενο για αρχικά άγνωστο μέγεθος φακέλου"
 
 msgid "Text shown for initially unknown count and size"
 msgstr "Εμφανιζόμενο κείμενο για αρχικά άγνωστο αριθμό και μέγεθος"
@@ -2034,9 +2631,32 @@ msgstr "Εμφανιζόμενο κείμενο για αρχικά άγνωστ
 msgid "Text shown for initially unknown file count"
 msgstr "Εμφάνιση κειμένου για αρχικά άγνωστη αρίθμηση αρχείου"
 
+msgid "Thai"
+msgstr ""
+
+#, fuzzy
+msgid ""
+"The current position is saved as a marker every time playback is stopped.\n"
+"Later you can jump to these markers with the < and > buttons, independent of the resume function."
+msgstr "Πάντα αποθήκευση της τελευταίας αναπαραγώμενης προόδου ως σημειωτής"
+
+#, fuzzy
+msgid "The directories listed in '/etc/enigma2/emc-topdir.cfg' are shown at the beginning of the movie list."
+msgstr "Ρυθμίσεις στο etc/enigma2/emc-topdir.cfg"
+
 #, python-format
 msgid "The directory %s is already locked. Do you want to unlock it and all its subfolders?"
 msgstr "Ο φάκελος %s είναι ήδη κλειδωμένος. Θέλετε να τον ξεκλειδώσετε με όλους τους υποφακέλους του;"
+
+#, fuzzy
+msgid ""
+"The directory is read again every time EMC is opened.\n"
+"(Otherwise the list from the last time is shown.)"
+msgstr "Πάντα επαναφόρτωση του EMC μετά το άνοιγμα"
+
+#, fuzzy
+msgid "The file extension (file format) is appended to the title."
+msgstr "Εμφάνιση Φορμά Ταινίας"
 
 #, python-format
 msgid ""
@@ -2052,11 +2672,73 @@ msgstr ""
 "\n"
 "%s"
 
+#, fuzzy
+msgid "The movie preview starts this number of seconds before the last playback position."
+msgstr "Καθυστέρηση προεπισκόπησης ταινίας σε δευτερόλεπτα"
+
+#, fuzzy
+msgid "The receiver is put into standby after an automatic restart."
+msgstr "Αναγκαστική αναμονή μετά την αυτόματη έναρξη"
+
+#, fuzzy
+msgid ""
+"The recording is hidden from the movie list while it is being deleted.\n"
+"(It is deleted in the background in any case.)"
+msgstr "Απόκρυψη ταινιών που διαγράφονται"
+
+#, fuzzy
+msgid ""
+"The recording is hidden from the movie list while it is being moved.\n"
+"(It is moved in the background in any case.)"
+msgstr "Απόκρυψη ταινιών που μετακινούνται"
+
+#, fuzzy
+msgid "The size of the directories listed in '/etc/enigma2/emc-noscan.cfg' is not determined automatically."
+msgstr "Να μη γίνεται αυτόματη ανίχνευση του μεγέθους των φακέλων από το emc-noscan.cfg"
+
+#, fuzzy
+msgid ""
+"The title is loaded from the .eit file if available, otherwise it is taken from the file name.\n"
+"(If .meta and .eit are enabled, the .meta file is read first.)"
+msgstr "Προσπάθεια φόρτωσης τίτλων από αρχεία .eit"
+
+#, fuzzy
+msgid ""
+"The title is loaded from the .meta file if available, otherwise it is taken from the file name.\n"
+"(If .meta and .eit are enabled, the .meta file is read first.)"
+msgstr "Προσπάθεια φόρτωσης τίτλων από αρχεία .meta"
+
+#, fuzzy
+msgid "Third audio language to be selected, if available."
+msgstr "Τρίτη γλώσσα υπότιτλου αναπαραγωγής"
+
+#, fuzzy
+msgid "Third subtitle language to be selected, if available."
+msgstr "Τρίτη γλώσσα υπότιτλου αναπαραγωγής"
+
 msgid "This element belongs to a locked folder and cannot be deleted!"
 msgstr "Αυτό το στοιχείο ανήκει σε έναν κλειδωμένο φάκελο και δεν μπορεί να διαγραφεί!"
 
 msgid "This folder is locked or contains a locked subfolder, unlock it first!"
 msgstr "Αυτός ο φάκελος είναι κλειδωμένος ή περιέχει έναν κλειδωμένο υποφάκελο, ξεκλειδώστε τον πρώτα!"
+
+msgid "Tibetan"
+msgstr ""
+
+msgid "Tigrinya"
+msgstr ""
+
+#, fuzzy
+msgid "Time between two repetitions while a button is held down."
+msgstr "Τιμή περιόδου πλήκτρου (50-900)"
+
+#, fuzzy
+msgid "Time of day when the old files in the trashcan are deleted."
+msgstr "Ώρα καθημερινής εκκαθάρισης"
+
+#, fuzzy
+msgid "Time until the repetition starts when a button is held down."
+msgstr "Τιμή επανάληψης πλήκτρου (250-900)"
 
 msgid "Title"
 msgstr "Τίτλος"
@@ -2069,6 +2751,9 @@ msgstr "Εναλλαγή επιλογής υπηρεσίας"
 
 msgid "Toggle viewed / not viewed"
 msgstr "Εναλλαγή παρακολούθησης / μη παρακολούθησης"
+
+msgid "Tonga (Tonga Islands)"
+msgstr ""
 
 msgid "Total"
 msgstr "Σύνολο"
@@ -2095,11 +2780,47 @@ msgstr "Προσπάθεια φόρτωσης τίτλων από αρχεία .
 msgid "Try to load titles from .meta files"
 msgstr "Προσπάθεια φόρτωσης τίτλων από αρχεία .meta"
 
+msgid "Tsonga"
+msgstr ""
+
+msgid "Tswana"
+msgstr ""
+
+msgid "Turkish"
+msgstr ""
+
+msgid "Turkmen"
+msgstr ""
+
+msgid "Twi"
+msgstr ""
+
 msgid "UNKNOWN"
 msgstr "ΑΓΝΩΣΤΟ"
 
+msgid "Uighur"
+msgstr ""
+
+msgid "Ukrainian"
+msgstr ""
+
+msgid "Unable to load movie information. Please try again later."
+msgstr ""
+
+msgid "Undetermined"
+msgstr ""
+
 msgid "Up"
 msgstr "Επάνω"
+
+msgid "Urdu"
+msgstr ""
+
+#, fuzzy
+msgid ""
+"Use a trashcan. Deleted files are moved to the trashcan directory first.\n"
+"Without the trashcan files are deleted immediately after a confirmation."
+msgstr "Ενεργοποίηση κάδου αχρήστων"
 
 msgid "Use cache for files and directories"
 msgstr "Χρήση προσωρινής μνήμης για αρχεία και φακέλους"
@@ -2107,11 +2828,33 @@ msgstr "Χρήση προσωρινής μνήμης για αρχεία και 
 msgid "Use original EMC-skin (needs reopen)"
 msgstr "Χρήση του αρχικού θέματος EMC (απαιτείται επανεκκίνηση)"
 
+#, fuzzy
+msgid ""
+"Use the look of the movie list from the active skin if available (only <widget name=\"list\">).\n"
+"Otherwise the settings of the EMC setup are used."
+msgstr "Η λίστα μπορεί να θεματοποιηθεί"
+
+#, fuzzy
+msgid ""
+"Use the original EMC skin instead of the active skin.\n"
+"EMC has to be reopened afterwards."
+msgstr "Χρήση του αρχικού θέματος EMC (απαιτείται επανεκκίνηση)"
+
+#, fuzzy
+msgid "Use your own path for the picons."
+msgstr "Διαδρομή Χρήστη λογότυπων ταινιών"
+
+msgid "Uzbek"
+msgstr ""
+
 msgid "VLC"
 msgstr "VLC"
 
 msgid "VLC Server not reachable"
 msgstr "Αδυναμία σύνδεσης με το Διακομιστή VLC"
+
+msgid "VLC servers"
+msgstr ""
 
 msgid "VLC-Dir"
 msgstr "Φάκελος VLC"
@@ -2119,8 +2862,17 @@ msgstr "Φάκελος VLC"
 msgid "VLC-Server"
 msgstr "Διακομιστής VLC"
 
+msgid "Venda"
+msgstr ""
+
 msgid "Video-button"
 msgstr "Πλήκτρο Video"
+
+msgid "Vietnamese"
+msgstr ""
+
+msgid "Volapük"
+msgstr ""
 
 msgid "Vote:"
 msgstr "Βαθμολογία:"
@@ -2152,13 +2904,44 @@ msgstr "ΕΕΕΕ/ΜΜ/ΗΗ ΩΩ:ΛΛ"
 msgid "Wake device when entering dir from emc-noscan.cfg"
 msgstr "Αφύπνιση συσκευής κατά την εισαγωγή φακέλου από το emc-noscan.cfg"
 
+#, fuzzy
+msgid "Wake up the device when a directory listed in '/etc/enigma2/emc-noscan.cfg' is entered."
+msgstr "Αφύπνιση συσκευής κατά την εισαγωγή φακέλου από το emc-noscan.cfg"
+
+msgid "Walloon"
+msgstr ""
+
 msgid "Week"
 msgstr "Εβδομάδα"
 
 msgid "Weeks"
 msgstr "Εβδομάδες"
 
+msgid "Welsh"
+msgstr ""
+
+msgid "Western Frisian"
+msgstr ""
+
+#, fuzzy
+msgid ""
+"When a recording has been played to the end, the EMC movie list is shown again.\n"
+"(Otherwise you return to live TV.)"
+msgstr "EMC άνοιγμα ξανά της λίστας μετά το τέλος της Ταινίας"
+
+#, fuzzy
+msgid ""
+"When playback is stopped, the EMC movie list is shown again.\n"
+"(Otherwise you return to live TV.)"
+msgstr "EMC άνοιγμα ξανά της λίστας μετά την πίεση του STOP"
+
 msgid "White"
+msgstr ""
+
+msgid "Wolof"
+msgstr ""
+
+msgid "Xhosa"
 msgstr ""
 
 msgid "YYYY/MM/DD"
@@ -2184,6 +2967,12 @@ msgstr "Ναι, με Μήνυμα"
 
 msgid "Yes, without Message"
 msgstr "Ναι, χωρίς Μήνυμα"
+
+msgid "Yiddish"
+msgstr ""
+
+msgid "Yoruba"
+msgstr ""
 
 msgid ""
 "Your Box is about to go into DeepStandby, continue?\n"
@@ -2216,6 +3005,12 @@ msgstr ""
 msgid "Zap to channel after record EOF"
 msgstr "Μετάβαση στο κανάλι μετά την εγγραφή του EOF"
 
+msgid "Zhuang"
+msgstr ""
+
+msgid "Zulu"
+msgstr ""
+
 msgid "after reload list"
 msgstr "μετά τη λίστα επαναφόρτωσης"
 
@@ -2239,6 +3034,11 @@ msgstr "εκκίνηση παραθύρου αυτόματης έναρξης"
 
 msgid "auto-start window end"
 msgstr "τέλος παραθύρου αυτόματης έναρξης"
+
+msgid ""
+"by\n"
+"Coolman, betonme, Swiss-MAD & the many other volunteers."
+msgstr ""
 
 msgid "center"
 msgstr "κέντρο"
@@ -2314,6 +3114,9 @@ msgstr "κλειστό"
 
 msgid "only initially"
 msgstr "μόνο αρχικά"
+
+msgid "or"
+msgstr ""
 
 msgid "overall"
 msgstr "συνολικά"

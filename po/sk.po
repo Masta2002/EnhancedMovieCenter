@@ -1,8 +1,9 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: EMC V.4.0.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-03-12 09:04+0100\n"
+"POT-Creation-Date: 2026-12-31 15:31+0100\n"
 "PO-Revision-Date: 2024-06-11 14:52+0200\n"
 "Last-Translator: Marián Hikaník <https://www.mojepreklady.net>\n"
 "Language-Team: \n"
@@ -11,27 +12,19 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Poedit-SourceCharset: utf-8\n"
 "X-Generator: Poedit 3.4.4\n"
 "X-Poedit-Basepath: ..\n"
 "X-Poedit-SearchPath-0: src\n"
+"X-Poedit-SourceCharset: utf-8\n"
 
-msgid ""
-" Deleting remotely recorded and it will display an rec-error dialog on the "
-"other DB."
-msgstr ""
-" Vymazanie položiek nahraných vzdialene a zobrazenie chyby nahrávania na "
-"druhom DB."
+msgid " Deleting remotely recorded and it will display an rec-error dialog on the other DB."
+msgstr " Vymazanie položiek nahraných vzdialene a zobrazenie chyby nahrávania na druhom DB."
 
 msgid " all selected video files?"
 msgstr " všetky vybrané súbory s videom?"
 
-msgid ""
-" all selected video files? The currently playing movie is also one of the "
-"selections and its playback will be stopped."
-msgstr ""
-" všetky vybrané súbory s videom? Aktuálne prehrávaný súbor je tiež jedným z "
-"vybraných a jeho prehrávanie sa zastaví."
+msgid " all selected video files? The currently playing movie is also one of the selections and its playback will be stopped."
+msgstr " všetky vybrané súbory s videom? Aktuálne prehrávaný súbor je tiež jedným z vybraných a jeho prehrávanie sa zastaví."
 
 msgid " currently played?"
 msgstr " aktuálne prehrávané?"
@@ -75,6 +68,15 @@ msgstr "(zobraziť voliteľné menu pre DVD audio)"
 msgid "*** Multiselection active ***"
 msgstr "*** Viacnásobný výber aktívny ***"
 
+msgid "-- CUT --"
+msgstr ""
+
+msgid "-- REC --"
+msgstr ""
+
+msgid "-- rec --"
+msgstr ""
+
 msgid ".../foldername.jpg"
 msgstr ".../nazov-priecinka.jpg"
 
@@ -84,19 +86,41 @@ msgstr ".../nazov-priecinka/priecinok.jpg"
 msgid ".../foldername/foldername.jpg"
 msgstr ".../nazov-priecinka/nazov-priecinka.jpg"
 
+msgid "A recording that was already watched to the end is played from the beginning the next time."
+msgstr "Pri reštartovaní nahrávky so statusom dopozerané sa bude film prehrávať opäť od začiatku."
+
+msgid "A selection of functions can be assigned to the blue button (long press)."
+msgstr "Dlhému stlačeniu modrého tlačidla možno priradiť niektorú z ponúkaných funkcií."
+
+msgid "A selection of functions can be assigned to the blue button."
+msgstr "Výber funkcií, ktoré možno prideliť modrému tlačidlu."
+
+msgid "A selection of functions can be assigned to the info button (long press)."
+msgstr "Dlhému stlačeniu tlačidla Info možno priradiť niektorú z ponúkaných funkcií."
+
+msgid "A selection of functions can be assigned to the red button (long press)."
+msgstr "Dlhému stlačeniu červeného tlačidla možno priradiť niektorú z ponúkaných funkcií."
+
+msgid "A selection of functions can be assigned to the red button."
+msgstr "Stlačeniu červeného tlačidla možno priradiť niektorú z ponúkaných funkcií."
+
+msgid "A selection of functions can be assigned to the yellow button (long press)."
+msgstr "Dlhému stlačeniu žltého tlačidla možno priradiť niektorú z ponúkaných funkcií."
+
+msgid "A selection of functions can be assigned to the yellow button."
+msgstr "Stlačeniu žltého tlačidla možno priradiť niektorú z ponúkaných funkcií."
+
 msgid ""
 "ATTENTION\n"
 "\n"
-"This option will move all finished movies in Movie Home automatically to "
-"Your trashcan at the given time.\n"
+"This option will move all finished movies in Movie Home automatically to Your trashcan at the given time.\n"
 "At next trashcan cleanup all movies will be deleted.\n"
 "\n"
 "Confirm this with the blue key followed by the green key."
 msgstr ""
 "POZOR\n"
 "\n"
-"Táto voľba automaticky v nastavenom čase presunie všetky dopozerané filmy z "
-"domovského priečinka filmov do koša.\n"
+"Táto voľba automaticky v nastavenom čase presunie všetky dopozerané filmy z domovského priečinka filmov do koša.\n"
 "Pri ďalšom čistení koša budú všetky filmy vymazané.\n"
 "\n"
 "Potvrďte toto hlásenie modrým tlačidlom a následne zeleným tlačidlom."
@@ -106,6 +130,9 @@ msgstr "METADÁTA ZVUKU"
 
 msgid "AUTOSTART"
 msgstr "AUTOMATICKÉ SPUSTENIE"
+
+msgid "Abkhazian"
+msgstr ""
 
 msgid "About"
 msgstr "O doplnku"
@@ -122,11 +149,33 @@ msgstr "Pridať do playlistu"
 msgid "Add to current Playlist"
 msgstr "Pridať do aktuálneho playlistu"
 
+msgid "Afar"
+msgstr ""
+
+msgid "Afrikaans"
+msgstr ""
+
 msgid "After file OPs only re-scan affected dirs"
 msgstr "Po manipulácii so súbormi opätovne prehľadávať iba dotknuté priečinky"
 
+msgid "After file operations only the directories that were affected are scanned again."
+msgstr "Po súborových operáciách sa opätovne preskenujú len dotknuté priečinky."
+
+msgid ""
+"After selecting an entry with the VIDEO/PVR button the cursor moves in the direction specified here.\n"
+"With 'up/down' the cursor follows the last direction used."
+msgstr ""
+"Po výbere tlačidlom [VIDEO/PVR] sa kurzor presunie do určeného smeru.\n"
+"Pri stláčaní tlačidiel \"nahor/nadol\" kurzor sleduje posledný nastavený smer."
+
 msgid "Age of finished movies in movie folder (days)"
 msgstr "Vek dopozeraných filmov v priečinku pre filmy (dni)"
+
+msgid "Akan"
+msgstr ""
+
+msgid "Albanian"
+msgstr ""
 
 msgid "Album:"
 msgstr "Album:"
@@ -167,20 +216,89 @@ msgstr "Zoradiť abecedne, meta"
 msgid "Alpha sort meta date newest"
 msgstr "Zoradiť abecedne, meta, najnovší dátum"
 
+msgid ""
+"Also search linked directories (symlinks) for media structures (e.g. DVD).\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr ""
+"Vypnúť analyzovanie štruktúr DVD v symbolických odkazoch smerujúcich do podpriečinkov.\n"
+"Týmto sa zabráni neželanému prebudeniu diskov alebo sieťových jednotiek."
+
 msgid "Always save current Playlist"
 msgstr "Vždy uložiť aktuálny playlist"
 
 msgid "Always save last played progress as marker"
 msgstr "Vždy uložiť priebeh posledného prehrávania ako značku"
 
+msgid "Amharic"
+msgstr ""
+
+msgid "Arabic"
+msgstr ""
+
+msgid "Aragonese"
+msgstr ""
+
+msgid "Armenian"
+msgstr ""
+
 msgid "Artist:"
 msgstr "Umelec:"
+
+#, fuzzy
+msgid ""
+"Ask for confirmation before files are moved to the trashcan.\n"
+"Deleting files permanently always requires a confirmation."
+msgstr "Pri aktivovaní a použití koša nebude EMC vyžadovať potvrdenie."
+
+msgid "Assamese"
+msgstr ""
 
 msgid "Automatic timers list cleaning"
 msgstr "Automatické čistenie zoznamu časovačov"
 
 msgid "Available plugins menu"
 msgstr "Menu pre dostupné pluginy"
+
+msgid "Avaric"
+msgstr ""
+
+msgid "Avestan"
+msgstr ""
+
+msgid "Avoid file operations in the directories listed in '/etc/enigma2/emc-noscan.cfg' while the device is in standby."
+msgstr ""
+"Ak je táto voľba aktivovaná, prebehne pokus o zabránenie súborovým operáciách v priečinkoch uvedených v súbore\n"
+"'/etc/enigma2/emc-noscan.cfg'."
+
+msgid "Aymara"
+msgstr ""
+
+msgid "Azerbaijani"
+msgstr ""
+
+msgid "Bambara"
+msgstr ""
+
+msgid "Bashkir"
+msgstr ""
+
+msgid "Basque"
+msgstr ""
+
+msgid "Begin of the time window for the automatic restart."
+msgstr "Začiatok časového okna pre automatické nové spustenie systému Enigma2."
+
+msgid "Belarusian"
+msgstr ""
+
+msgid "Bengali"
+msgstr ""
+
+msgid "Bihari"
+msgstr ""
+
+msgid "Bislama"
+msgstr ""
 
 msgid "Black"
 msgstr "Čiernej farby"
@@ -191,11 +309,23 @@ msgstr "Funkcia modrého tlačidla"
 msgid "Bookmark"
 msgstr "Záložka"
 
+msgid "Bosnian"
+msgstr ""
+
 msgid "Both"
 msgstr "Obidvoje"
 
 msgid "Bouquet buttons behaviour"
 msgstr "Správanie sa tlačidiel pre prehľady"
+
+msgid "Breton"
+msgstr ""
+
+msgid "Bulgarian"
+msgstr ""
+
+msgid "Burmese"
+msgstr ""
 
 msgid "Button disabled"
 msgstr "Tlačidlo zablokované"
@@ -209,11 +339,21 @@ msgstr "ČSFD"
 msgid "CSFD Info"
 msgstr "ČSFD Info"
 
-msgid "Can not save "
-msgstr "Nemožno uložiť "
+msgid "Cache recording information (useful for network shares)"
+msgstr ""
 
-msgid "Can not save Cover in "
-msgstr "Obal nemožno uložiť do "
+#, python-format
+msgid ""
+"Can not save %(file)s !\n"
+" Save Cover now in %(path)s ?"
+msgstr ""
+
+#, python-format
+msgid ""
+"Can not save Cover in %s !\n"
+"\n"
+" Now you can select another folder to save the Cover."
+msgstr ""
 
 msgid "Can not save current Playlist!"
 msgstr "Aktuálny playlist nemožno uložiť!"
@@ -246,6 +386,12 @@ msgstr "Zrušiť"
 msgid "Cannot delete the parent directory."
 msgstr "Nemožno vymazať rodičovský priečinok."
 
+msgid "Catalan"
+msgstr ""
+
+msgid "Chamorro"
+msgstr ""
+
 msgid "Change File/Moviename and/or Description"
 msgstr "Zmeniť názov súboru/filmu a/alebo opis"
 
@@ -264,8 +410,17 @@ msgstr "Kap."
 msgid "Chapter"
 msgstr "Kapitola"
 
+msgid "Chechen"
+msgstr ""
+
 msgid "Check for dead links"
 msgstr "Kontrolovať nefunkčné odkazy"
+
+msgid "Chichewa; Nyanja"
+msgstr ""
+
+msgid "Chinese"
+msgstr ""
 
 msgid "Choose Directory:"
 msgstr "Vyberte priečinok:"
@@ -284,6 +439,12 @@ msgstr "Vyberte plugin"
 
 msgid "Choose script"
 msgstr "Vyberte skript"
+
+msgid "Church Slavic"
+msgstr ""
+
+msgid "Chuvash"
+msgstr ""
 
 msgid "Close EMC"
 msgstr "Zavrieť EMC"
@@ -308,6 +469,12 @@ msgstr "Kopírovať súbory"
 
 msgid "Copy file(s):"
 msgstr "Kopírovať súbor(y):"
+
+msgid "Cornish"
+msgstr ""
+
+msgid "Corsican"
+msgstr ""
 
 #, python-format
 msgid ""
@@ -358,6 +525,12 @@ msgstr "Vytvoriť odkaz"
 msgid "Creating Search List.."
 msgstr "Vytváranie zoznamu vyhľadávania."
 
+msgid "Cree"
+msgstr ""
+
+msgid "Croatian"
+msgstr ""
+
 msgid "Current Playlist saved successfully!"
 msgstr "Aktuálny playlist bol úspešne uložený!"
 
@@ -391,8 +564,14 @@ msgstr "NASTAVENIA ZOBRAZOVANIA"
 msgid "DVD / BLU-RAY / FOLDERS"
 msgstr "PRIEČINKY DVD/BLU-RAY"
 
+msgid "DVD Menu"
+msgstr ""
+
 msgid "Daily cleanup time"
 msgstr "Čas denného čistenia"
+
+msgid "Danish"
+msgstr ""
 
 msgid "Dark green"
 msgstr "Tmavá zelená"
@@ -466,6 +645,23 @@ msgstr "Predvolená farba pre dopozeraný film"
 msgid "Default sort mode"
 msgstr "Predvolený režim zoraďovania"
 
+msgid ""
+"Delay before the cover is shown.\n"
+"This way covers are not loaded while you are scrolling through the movie list."
+msgstr "Ak je nastavené zobrazenie obalu, tu môžete nastaviť oneskorenie zobrazenia obalu. Tak sa zabráni tomu, aby sa načítavali obaly aj pri rýchlom prepínaní v zozname filmov."
+
+msgid ""
+"Delay before the description is shown in the movie list.\n"
+"(Speeds up scrolling with the up/down buttons, because the description is only loaded after this delay.)"
+msgstr ""
+"Oneskorenie pre zobrazovanie opisu v zozname filmov.\n"
+"(Zlepší rýchlosť navigovania pri viacnásobnom stlačení tlačidla nahor/nadol. Opis sa totiž načíta až po zadanej dobe oneskorenia.)"
+
+msgid ""
+"Delay before the movie preview starts.\n"
+"This way the preview does not start while you are scrolling through the movie list, and a cover can be shown first."
+msgstr "Ak je nastavené zobrazovanie náhľadu na film, je tu možné určiť oneskorenie zobrazenia náhľadu. Zabránite tak spúšťaniu náhľadu filmu pri rýchlom prechádzaní zoznamu filmov."
+
 msgid "Delete"
 msgstr "Vymazať"
 
@@ -484,12 +680,8 @@ msgstr "Vymazať súbor(y) so strihom"
 msgid "Delete error:\n"
 msgstr "Chyba pri vymazávaní:\n"
 
-msgid ""
-"Delete failed because the trashcan directory does not exist. Attempt to "
-"create it now?"
-msgstr ""
-"Vymazávanie bolo neúspešné, pretože neexistuje priečinok pre kôš. Chcete sa "
-"pokúsiť o jeho vytvorenie?"
+msgid "Delete failed because the trashcan directory does not exist. Attempt to create it now?"
+msgstr "Vymazávanie bolo neúspešné, pretože neexistuje priečinok pre kôš. Chcete sa pokúsiť o jeho vytvorenie?"
 
 msgid "Delete failed!"
 msgstr "Vymazávanie sa nepodarilo!"
@@ -508,6 +700,16 @@ msgstr "Oneskorenie aktualizácie poľa opisu"
 
 msgid "Description:"
 msgstr "Opis:"
+
+msgid ""
+"Detect recordings another receiver is making on a shared volume.\n"
+"These recordings are shown with their own icon."
+msgstr ""
+"Detegovať nahrávky z iného zariadenia na spoločnú jednotku.\n"
+"Táto nahrávka bude mať špeciálnu ikonu."
+
+msgid "Directories are sorted in between the movies instead of being shown at the beginning of the movie list."
+msgstr "Ak je táto možnosť aktívna, nezobrazia sa priečinky na začiatku zoznamu filmov, alebo zaradia sa do zoznamu filmov ako bežné položky."
 
 msgid "Directory"
 msgstr "Priečinok"
@@ -534,17 +736,33 @@ msgstr "Priečinok pre vyhľadávanie obalov"
 msgid "Disable EMC"
 msgstr "Deaktivovať EMC"
 
+msgid ""
+"Disable EMC (the movie list) completely.\n"
+"Some functions like timer list cleaning, trashcan cleanup and auto-restart remain active in the background."
+msgstr ""
+"Úplné deaktivovanie EMC (zoznam filmov). Niektoré špeciálne funkcie, ako je napríklad\n"
+"[čistenie zoznamu časovačov], [čistenie koša] a [automatické reštartovanie] budú naďalej aktívne\n"
+"na pozadí."
+
 msgid "Display directory reading text"
 msgstr "Pri čítaní priečinka zobraziť text"
 
+msgid "Divehi"
+msgstr ""
+
+msgid ""
+"Do not search the directories listed in '/etc/enigma2/emc-noscan.cfg' for media structures (e.g. DVD).\n"
+"This can avoid an unwanted wake-up of hard disks or network drives. Changing this setting requires a GUI restart!"
+msgstr ""
+"Neanalyzovať štruktúry DVD v podpriečinkoch z ciest uvedených v súbore '/etc/enigma2/emc-noscan.cfg'. Týmto sa zabráni neželanému prebudeniu (sieťových) diskov.\n"
+"Po zmene týchto nastavení sa vyžaduje reštart systému Enigma2!"
+
 msgid ""
 "Do you really want to delete the cut file?\n"
-"If you have selected a directory, all cut files within the folder and its "
-"subfolders will be deleted!"
+"If you have selected a directory, all cut files within the folder and its subfolders will be deleted!"
 msgstr ""
 "Naozaj chcete vymazať súbor so strihom?\n"
-"Ak ste vybrali priečinok, vymažú sa všetky súbory so strihom v danom "
-"priečinku a jeho podpriečinkoch!"
+"Ak ste vybrali priečinok, vymažú sa všetky súbory so strihom v danom priečinku a jeho podpriečinkoch!"
 
 #, python-format
 msgid "Do you really want to lock the directory %s and all its subfolders?"
@@ -589,12 +807,21 @@ msgstr "Stiahnuť informácie o filme"
 msgid "Download Movie Information"
 msgstr "Stiahnuť informáciu o filme"
 
+msgid "Download a cut list for the recording from Cutlist.at."
+msgstr ""
+
 msgid "Download cutlist from Cutlist.at"
 msgstr "Stiahnuť zoznam strihov z Cutlist.at"
 
 #, python-format
 msgid "Download: %s"
 msgstr "Stiahnutie: %s"
+
+msgid "Dutch"
+msgstr ""
+
+msgid "Dzongkha"
+msgstr ""
 
 msgid "E2 Bookmark"
 msgstr "Záložka E2"
@@ -648,6 +875,13 @@ msgstr "Čistenie koša EMC sa nepodarilo!"
 msgid "EMC always reload after open"
 msgstr "Po otvorení EMC vždy vykonať opätovné načítanie"
 
+msgid ""
+"EMC always starts in the 'Movie home' directory.\n"
+"Otherwise EMC opens the last used directory."
+msgstr ""
+"EMC sa vždy spustí v domovskom priečinku filmov.\n"
+"(Domovský priečinok filmov môžete nastaviť v ďalšej položke)."
+
 msgid "EMC output directory"
 msgstr "Výstupný priečinok EMC"
 
@@ -668,8 +902,7 @@ msgid ""
 "Movie Home Path is equal to or a subfolder of the Trashcan"
 msgstr ""
 "EMC: Preskakuje sa čistenie koša\n"
-"Cesta k domovskému priečinku filmov je totožná ako cesta ku košu či "
-"podpriečinku koša"
+"Cesta k domovskému priečinku filmov je totožná ako cesta ku košu či podpriečinku koša"
 
 msgid "Edit Tags"
 msgstr "Upraviť značky"
@@ -695,14 +928,30 @@ msgstr "Povoliť automatické zobrazenie titulkov pri prehrávaní"
 msgid "Enable remote recordings"
 msgstr "Zapnúť vzdialené nahrávky"
 
+msgid ""
+"Enable the debug output of EMC. The log file is saved in the 'EMC output directory'.\n"
+"ONLY ENABLE THIS FOR TROUBLESHOOTING!"
+msgstr ""
+"Aktivovanie ladenia EMC. Súbor so záznamom sa uloží v priečinku pre výstup EMC.\n"
+"TÚTO VOĽBU AKTIVUJTE IBA V PRÍPADE PROBLÉMOV!!!"
+
+msgid "End of the time window for the automatic restart."
+msgstr "Koniec časového okna pre automatické nové spustenie systému Enigma2."
+
 msgid "English"
 msgstr "Anglicky"
 
-msgid "Enter Name for Playlist"
-msgstr "Zadajte názov playlistu"
-
 msgid "Enter name for new directory:"
 msgstr "Zadajte názov nového priečinka:"
+
+msgid "Esperanto"
+msgstr ""
+
+msgid "Estonian"
+msgstr ""
+
+msgid "Ewe"
+msgstr ""
 
 msgid "Exist"
 msgstr "Existujúce"
@@ -714,11 +963,24 @@ msgstr "Existujúce: %s"
 msgid "F1-button"
 msgstr "Tlačidlo F1"
 
+msgid "Faroese"
+msgstr ""
+
+msgid "Fijian"
+msgstr ""
+
+#, python-format
+msgid "File %s already exists!"
+msgstr ""
+
 msgid "File added to current Playlist."
 msgstr "Súbor bol pridaný do aktuálneho playlistu."
 
 msgid "File exists in current Playlist."
 msgstr "Súbor už existuje v aktuálnom playliste."
+
+msgid "File name of the debug log file."
+msgstr "Názov súboru so záznamom informácií pre ladenie."
 
 msgid "File not available."
 msgstr "Súbor nie je dostupný."
@@ -751,8 +1013,20 @@ msgstr ""
 "Súbory existujúce v aktuálnom playliste:\n"
 "%s"
 
+msgid "Finished timers are removed from the timer list automatically."
+msgstr "Dokončené časovače sa automaticky odstránia zo zoznamu časovačov."
+
 msgid "Finished watching percent"
 msgstr "Percento prehratia pre označenie položiek ako dopozeraných"
+
+msgid "Finnish"
+msgstr ""
+
+msgid "First audio language to be selected, if available."
+msgstr "Prvý zvukový kanál, ktorý by sa mal zvoliť (ak je dostupný)."
+
+msgid "First subtitle language to be selected, if available."
+msgstr "Prvý jazyk, ktorý by sa mal zvoliť pre titulky (ak je dostupný)."
 
 msgid "Foldername:"
 msgstr "Názov priečinka:"
@@ -776,11 +1050,23 @@ msgstr "Voľné"
 msgid "French"
 msgstr "Francúzsky"
 
+msgid "Fulah"
+msgstr ""
+
 msgid "GENERAL"
 msgstr "VŠEOBECNÉ"
 
+msgid "Galician"
+msgstr ""
+
+msgid "Ganda"
+msgstr ""
+
 msgid "Genre:"
 msgstr "Žáner:"
+
+msgid "Georgian"
+msgstr ""
 
 msgid "German"
 msgstr "Nemecky"
@@ -792,637 +1078,32 @@ msgstr "Zadaná cesta %s neexistuje. Prosím, zmeňte ju."
 msgid "Go to trashcan"
 msgstr "Prejsť na kôš"
 
+msgid "Greek, Modern (1453-)"
+msgstr ""
+
 msgid "Green"
 msgstr "Zelená"
 
 msgid "Grey"
 msgstr "Sivá"
 
-msgid "HELP_About"
-msgstr "Otvorí sa dialógové okno s informáciami o EMC."
-
-msgid "HELP_After file OPs only re-scan affected dirs"
-msgstr ""
-"Po súborových operáciách sa opätovne preskenujú len dotknuté priečinky."
-
-msgid "HELP_Age of finished movies in movie folder (days)"
-msgstr ""
-"Tu môžete nastaviť, koľko dní po skončení (sledovaní) nahrávky môže zostať v "
-"domovskom priečinku filmov."
-
-msgid "HELP_Always save last played progress as marker"
-msgstr ""
-"Tu môžete nastaviť značku pre pozíciu zakaždým, keď je zastavené "
-"prehrávanie.\n"
-"Pri reštartovaní je možné použiť tlačidlá < > na preskočenie na túto pozíciu "
-"(nezávisle od funkcie Pokračovať)."
-
-msgid "HELP_Automatic timers list cleaning"
-msgstr "Dokončené časovače sa automaticky odstránia zo zoznamu časovačov."
-
-msgid "HELP_Blue button function"
-msgstr "Výber funkcií, ktoré možno prideliť modrému tlačidlu."
-
-msgid "HELP_Bouquet buttons behaviour"
-msgstr ""
-"Preskočenie na začiatok alebo koniec zoznamu, alebo preskočenie určitého "
-"počtu položiek."
-
-msgid "HELP_Check for dead links"
-msgstr ""
-"Vyhľadať nefunkčné odkazy iba jedenkrát. Pomôže udržať externé jednotky v "
-"pohotovostnom režime, ale budú sa naďalej zobrazovať aj súbory z odpojených "
-"jednotiek."
-
-msgid "HELP_Configure in etc/enigma2/emc-topdir.cfg"
-msgstr ""
-"Ak je aktivované, zobrazia sa priečinky uvedené v súbore '/etc/enigma2/emc-"
-"topdir.cfg' na začiatku zoznamu filmov."
-
-msgid "HELP_Cover background"
-msgstr "Tu je možné upraviť pozadie obalu."
-
-msgid "HELP_Cover delay in ms"
-msgstr ""
-"Ak je nastavené zobrazenie obalu, tu môžete nastaviť oneskorenie zobrazenia "
-"obalu. Tak sa zabráni tomu, aby sa načítavali obaly aj pri rýchlom prepínaní "
-"v zozname filmov."
-
-msgid "HELP_Cursor predictive move after selection"
-msgstr ""
-"Po výbere tlačidlom [VIDEO/PVR] sa kurzor presunie do určeného smeru.\n"
-"Pri stláčaní tlačidiel \"nahor/nadol\" kurzor sleduje posledný nastavený "
-"smer."
-
-msgid "HELP_Daily auto-start"
-msgstr "Denné automatické spustenie."
-
-msgid "HELP_Daily cleanup time"
-msgstr "Čas, kedy EMC vymaže všetky súbory v koši, ktorých platnosť vypršala."
-
-msgid "HELP_Date format"
-msgstr "Vyberte formát dátumu a času, ktoré sa zobrazia za súbormi."
-
-msgid "HELP_Debug output file name"
-msgstr "Názov súboru so záznamom informácií pre ladenie."
-
-msgid "HELP_Default color highlighted"
-msgstr "Určuje štandardnú farbu pre označený film."
-
-msgid "HELP_Default color partially watched"
-msgstr "Určuje štandardnú farbu pre čiastočne videný film."
-
-msgid "HELP_Default color recording"
-msgstr ""
-"Deteguje nahrávky z iného prijímača na spoločnej jednotke.\n"
-"Takáto nahrávka získa špeciálnu ikonu."
-
-msgid "HELP_Default color unwatched"
-msgstr "Určuje pre štandardnú farbu pre filmy, ktoré ste nevideli."
-
-msgid "HELP_Default color watched"
-msgstr "Určuje štandardnú farbu pre dopozerané filmy."
-
-msgid "HELP_Delete validation"
-msgstr "Pri aktivovaní a použití koša nebude EMC vyžadovať potvrdenie."
-
-msgid "HELP_Description field update delay"
-msgstr ""
-"Oneskorenie pre zobrazovanie opisu v zozname filmov.\n"
-"(Zlepší rýchlosť navigovania pri viacnásobnom stlačení tlačidla nahor/nadol. "
-"Opis sa totiž načíta až po zadanej dobe oneskorenia.)"
-
-msgid "HELP_Disable EMC"
-msgstr ""
-"Úplné deaktivovanie EMC (zoznam filmov). Niektoré špeciálne funkcie, ako je "
-"napríklad\n"
-"[čistenie zoznamu časovačov], [čistenie koša] a [automatické reštartovanie] "
-"budú naďalej aktívne\n"
-"na pozadí."
-
-msgid "HELP_Display directory reading text"
-msgstr "Zobrazenie správy o čítaní priečinka počas čítania obsahu priečinka."
-
-msgid "HELP_Don't auto scan size of dirs from emc-noscan.cfg"
-msgstr ""
-"Ak je táto voľba aktívna, budú priečinky uvedené v súbore\n"
-"'/etc/enigma2/emc-noscan.cfg'\n"
-"vylúčené zo skenovania veľkosti priečinkov."
-
-msgid "HELP_Download cutlist from Cutlist.at"
-msgstr ""
-"Názov sa načíta zo súboru .eit, ak je dostupný.\n"
-"V opačnom prípade sa názov extrahuje z názvu súboru.\n"
-"(Ak je aktivované .meta aj .eit, najskôr sa číta súbor .meta.)"
-
-msgid "HELP_Dynamic trashcan"
-msgstr "Zobrazenie počtu nahrávok a/alebo toho, koľko miesta zaberajú v koši."
-
-msgid "HELP_EMC always reload after open"
-msgstr ""
-"Pri každom spustení EMC sa znovu prečíta obsah priečinka.\n"
-"(V opačnom prípade sa od druhého spustenia bude priečinok načítavať z "
-"vyrovnávacej pamäte.)"
-
-msgid "HELP_EMC output directory"
-msgstr "Výber výstupného priečinka pre súbor so záznamom."
-
-msgid "HELP_EMC path access limit"
-msgstr ""
-"Obmedzenie prístupovej cesty smerom von z domovského priečinka filmov.\n"
-"Tlačidlami [<] a [>] (vedľa tlačidla 0) je možné toto obmedzenie potlačiť."
-
-msgid "HELP_EMC re-open list after Movie end"
-msgstr ""
-"Po skončení prehrávania sa opäť zobrazí zoznam filmov v EMC.\n"
-"(V opačnom prípade sa opäť aktivuje režim TV.)"
-
-msgid "HELP_EMC re-open list after STOP-press"
-msgstr ""
-"Po zastavení prehrávania sa znovu zobrazí zoznam filmov v EMC.\n"
-"(V opačnom prípade sa opäť aktivuje režim TV.)"
-
-msgid "HELP_Enable EMC debug output"
-msgstr ""
-"Aktivovanie ladenia EMC. Súbor so záznamom sa uloží v priečinku pre výstup "
-"EMC.\n"
-"TÚTO VOĽBU AKTIVUJTE IBA V PRÍPADE PROBLÉMOV!!!"
-
-msgid "HELP_Enable daily trashcan cleanup"
-msgstr ""
-"EMC vymaže staré súbory v koši vtedy, keď dosiahnu exspiráciu nastavovanú v "
-"ďalšej položke."
-
-msgid "HELP_Enable playback AC3-track first"
-msgstr ""
-"Pri výbere sa uprednostnia tie zvukové stopy, ktoré obsahujú formát AC3"
-
-msgid "HELP_Enable playback auto-language selection"
-msgstr "Aktivovanie automatického výberu zvukového kanála."
-
-msgid "HELP_Enable playback auto-subtitling"
-msgstr "Aktivovanie automatického výberu jazyka titulkov."
-
-msgid "HELP_Enable remote recordings"
-msgstr ""
-"Detegovať nahrávky z iného zariadenia na spoločnú jednotku.\n"
-"Táto nahrávka bude mať špeciálnu ikonu."
-
-msgid "HELP_Fallback Cover"
-msgstr ""
-"Ak je zvolená možnosť \"NIE\", zobrazí sa pozadie obalu iba vtedy, keď je "
-"dostupný aj obal."
-
-msgid "HELP_Finished watching percent"
-msgstr ""
-"Určuje, koľko percent je považovaných za \"dopozeranie\". \n"
-"Ukazovateľ sa zafarbí nazeleno."
-
-msgid "HELP_Force standby after auto-start"
-msgstr ""
-"Po automatickom reštartovaní systému Enigma2 prejde prijímač do "
-"pohotovostného režimu (standby)."
-
-msgid "HELP_Hide movies being deleted"
-msgstr ""
-"Nahrávka bude počas vymazávania skrytá zo zoznamu filmov.\n"
-"(Vymazanie však prebieha na pozadí.)"
-
-msgid "HELP_Hide movies being moved"
-msgstr ""
-"Nahrávka bude počas presúvania skrytá zo zoznamu filmov.\n"
-"(Presun však prebieha na pozadí.)"
-
-msgid "HELP_Horizontal alignment for count / size"
-msgstr ""
-"Tu je možné určiť horizontálne zarovnanie textov udávajúcich počet, veľkosť "
-"či opis informácií o priečinku alebo koši.\n"
-"Udáva, či sa text zobrazí so zarovnaním doľava, na stred alebo doprava."
-
-msgid "HELP_Horizontal alignment for date"
-msgstr ""
-"Tu je možné určiť horizontálne zarovnanie\n"
-"textu pre dátum.\n"
-"Udáva, či sa text zobrazí so zarovnaním doľava, na stred alebo doprava."
-
-msgid "HELP_How many days files may remain in trashcan"
-msgstr ""
-"Nastavenie toho, koľko dní môžu byť súbory v koši predtým, než ich EMC "
-"natrvalo vymaže.\n"
-"(Ak je nastavená hodnota [0], súbory sa vymažú okamžite)."
-
-msgid "HELP_Icon shown for initially unknown count / size"
-msgstr ""
-"Tu je možné nastaviť, či sa pri priečinkoch zobrazí symbol,\n"
-"ak nie je spočiatku známy počet súborov a/alebo\n"
-"veľkosť miesta, ktoré zaberajú."
-
-msgid "HELP_Jump to first mark when playing movie"
-msgstr ""
-"Automaticky preskočiť na prvú značku, ak je dostupná na začiatku nahrávky.\n"
-"(Môže pomôcť pri automatickom preskočení úvodu.)"
-
-msgid "HELP_Key period value (50-900)"
-msgstr ""
-"Čas do opakovaného odoslania príkazu tlačidla, keď držíte tlačidlo stlačené."
-
-msgid "HELP_Key repeat value (250-900)"
-msgstr ""
-"Rýchlosť opakovaného odoslania príkazu, pokiaľ držíte tlačidlo stlačené."
-
-msgid "HELP_Latest Recordings directory limit"
-msgstr ""
-"Tu môžete zadať časový limit pre nahrávky,\n"
-"ktoré sa majú zobraziť v priečinku\n"
-"\"Posledné nahrávky\".\n"
-"V image pre VTI-Image treba hodnoty nastavovať v dňoch."
-
-msgid "HELP_Latest Recordings directory use emc-noscan.cfg"
-msgstr ""
-"V priečinku \"Posledné nahrávky\"\n"
-"využívať emc-noscan.cfg."
-
-msgid "HELP_Leave Movie with Exit"
-msgstr ""
-"Prehrávanie nahrávky je možné zastaviť aj tlačidlom EXIT, nielen tlačidlom "
-"Stop."
-
-msgid "HELP_Limit file operations in dirs from emc-noscan.cfg"
-msgstr ""
-"Ak je táto voľba aktivovaná, prebehne pokus o zabránenie súborovým "
-"operáciách v priečinkoch uvedených v súbore\n"
-"'/etc/enigma2/emc-noscan.cfg'."
-
-msgid "HELP_List entries to skip"
-msgstr ""
-"Počet položiek v zozname, ktoré sa preskočia pri stlačení tlačidla pre "
-"prehľady"
-
-msgid "HELP_Listbox is skin able"
-msgstr ""
-"Použije sa vizuálne zobrazenie zoznamu filmov podľa skinu, ak je dostupný "
-"(len <widget name=\"list\").\n"
-"V ostatných prípadoch sa aplikuje nastavenie EMC."
-
-msgid "HELP_Long Blue button function"
-msgstr ""
-"Dlhému stlačeniu modrého tlačidla možno priradiť niektorú z ponúkaných "
-"funkcií."
-
-msgid "HELP_Long Red button function"
-msgstr ""
-"Dlhému stlačeniu červeného tlačidla možno priradiť niektorú z ponúkaných "
-"funkcií."
-
-msgid "HELP_Long Yellow button function"
-msgstr ""
-"Dlhému stlačeniu žltého tlačidla možno priradiť niektorú z ponúkaných "
-"funkcií."
-
-msgid "HELP_LongInfo Button"
-msgstr ""
-"Dlhému stlačeniu tlačidla Info možno priradiť niektorú z ponúkaných funkcií."
-
-msgid "HELP_Mark new recordings with a star"
-msgstr "Označovať nové nahrávky hviezdičkou."
-
-msgid "HELP_Minimum file cache limit"
-msgstr ""
-
-msgid "HELP_Move finished movies in trashcan"
-msgstr ""
-"Presunutie všetkých dokončených (dopozeraných) nahrávok z domovského "
-"priečinka filmov do koša, ak dosiahli exspiráciu nastavovanú v ďalšej "
-"položke."
-
-msgid "HELP_Movie home at start"
-msgstr ""
-"EMC sa vždy spustí v domovskom priečinku filmov.\n"
-"(Domovský priečinok filmov môžete nastaviť v ďalšej položke)."
-
-msgid "HELP_Movie home home path"
-msgstr "Nastavte cestu k domovskému priečinku filmov."
-
-msgid "HELP_Movie preview delay in ms"
-msgstr ""
-"Ak je nastavené zobrazovanie náhľadu na film, je tu možné určiť oneskorenie "
-"zobrazenia náhľadu. Zabránite tak spúšťaniu náhľadu filmu pri rýchlom "
-"prechádzaní zoznamu filmov."
-
-msgid "HELP_Movie preview offset in seconds"
-msgstr ""
-"Náhľad filmu sa spustí o uvedený počet sekúnd pred poslednou pozíciou "
-"prehrávania."
-
-msgid "HELP_No resume below 10 seconds"
-msgstr ""
-"Ignorovanie značky spustenia pod 10 sekúnd.\n"
-"Ak sa prehrávanie zastaví počas prvých 10 sekúnd, nebude sa pri ďalšom "
-"prehrávaní navrhovať pokračovanie sledovania."
-
-msgid "HELP_Own Path to movie picons"
-msgstr ""
-"Ak je zvolená možnosť Áno, je možné určiť vlastnú cestu, kde sa nachádzajú "
-"ikony pre film."
-
-msgid "HELP_Path to movie picons"
-msgstr "Sem zadajte cestu, kde sa nachádzajú ikony pre film."
-
-msgid "HELP_Position movie picons"
-msgstr "Určite pozíciu, kde sa majú zobraziť ikony pre film."
-
-msgid "HELP_Preferred EPG language"
-msgstr "Tu môžete určiť preferovaný jazyk pre EPG."
-
-msgid "HELP_Primary playback audio language"
-msgstr "Prvý zvukový kanál, ktorý by sa mal zvoliť (ak je dostupný)."
-
-msgid "HELP_Primary playback subtitle language"
-msgstr "Prvý jazyk, ktorý by sa mal zvoliť pre titulky (ak je dostupný)."
-
-msgid "HELP_Red button function"
-msgstr ""
-"Stlačeniu červeného tlačidla možno priradiť niektorú z ponúkaných funkcií."
-
-msgid "HELP_Replace special chars in title"
-msgstr "Nahradenie symbolov podčiarknutia a bodky v názvoch, medzerami."
-
-msgid "HELP_Resolve links and show real path"
-msgstr ""
-"Cesta odkazov bude rozlišovaná.\n"
-"Túto voľbu deaktivujte v prípade problémov spojených s čakaním alebo "
-"prebúdzaním NAS. (Cesta sa zobrazuje ako rozšírený opis.)"
-
-msgid "HELP_Rewind finished movies before playing"
-msgstr ""
-"Pri reštartovaní nahrávky so statusom dopozerané sa bude film prehrávať opäť "
-"od začiatku."
-
-msgid "HELP_Scan for DVD structures"
-msgstr ""
-"Vypnutie analyzovania štruktúr DVD vo všetkých priečinkoch.\n"
-"Týmto sa zabráni nechcenému prebudeniu (sieťových) diskov."
-
-msgid "HELP_Scan for bluray structures"
-msgstr ""
-"Tu môžete celkovo zakázať vyhľadávanie štruktúr Blu-ray v priečinkoch.\n"
-"Môžete tak zabrániť nechcenému prebúdzaniu pevných diskov alebo sieťových "
-"jednotiek."
-
-msgid "HELP_Scan for bluray structures in .iso"
-msgstr ""
-"Tu môžete celkovo zakázať vyhľadávanie štruktúr Blu-ray v súboroch .iso, v "
-"priečinkoch.\n"
-"Môžete tak zabrániť nechcenému prebúdzaniu pevných diskov alebo sieťových "
-"jednotiek."
-
-msgid "HELP_Scan for movie structures"
-msgstr ""
-"Tu môžete celkovo zakázať vyhľadávanie filmových štruktúr v priečinkoch.\n"
-"Môžete tak zabrániť nechcenému prebúdzaniu pevných diskov alebo sieťových "
-"jednotiek."
-
-msgid "HELP_Secondary playback audio language"
-msgstr "Druhý zvukový kanál, ktorý by sa mal vybrať (ak je dostupný)."
-
-msgid "HELP_Secondary playback subtitle language"
-msgstr "Druhý jazyk, ktorý by sa mal vybrať pre titulky, ak je dostupný."
-
-msgid "HELP_Short watching percent"
-msgstr ""
-"Určuje, koľko percent je považovaných za pozeranie filmu.\n"
-"Ukazovateľ sa zafarbí namodro."
-
-msgid "HELP_Show Bookmarks in movielist"
-msgstr "Zobrazovať záložky v zozname filmov."
-
-msgid "HELP_Show Cover"
-msgstr "Zobrazenie obal, ak je dostupný."
-
-msgid "HELP_Show Cut-Nr if exist"
-msgstr ""
-"Ak bude systém Enigma2 reštartovaný počas nahrávania, nahrávka bude "
-"automaticky pokračovať a na koniec názvu súboru sa pridá indexovacie číslo.\n"
-"Pomocou tejto voľby pridáte k názvu aj index."
-
-msgid "HELP_Show EMC in extensions menu"
-msgstr ""
-"Zobrazenie alebo skrytie možnosti spustenia pluginu EMC v menu pre "
-"rozšírenia.\n"
-"Menu pre rozšírenia je za normálnych okolností dostupné stlačením [modrého] "
-"tlačidla."
-
-msgid "HELP_Show EMC in main menu"
-msgstr "Zobrazenie prídavného modulu EMC v hlavnom menu"
-
-msgid "HELP_Show Latest Recordings directory"
-msgstr ""
-"Zobrazí sa virtuálny priečinok vo vašom domovskom priečinku filmov so "
-"zoznamom posledných nahrávok. Rovnako aj zo všetkých podpriečinkov vo vašom "
-"domovskom priečinku filmov.\n"
-"(Iba jedna strana)"
-
-msgid "HELP_Show Movie Format"
-msgstr "K názvu bude pripojená koncovka (formát súboru)."
-
-msgid "HELP_Show Path if no extended description available"
-msgstr "Ak nie je dostupný podrobnejší opis, zobrazovať cestu."
-
-msgid "HELP_Show VLC directory"
-msgstr ""
-"Zobrazí sa alebo sa skryje priečinok VLC v prípade, ak je nainštalovaný "
-"plugin VlcPlayerExtended."
-
-msgid "HELP_Show audio metadata"
-msgstr "V zozname filmov zobrazovať metadáta zvuku."
-
-msgid "HELP_Show directories"
-msgstr "Zobrazia sa alebo sa skryjú priečinky v zozname filmov."
-
-msgid "HELP_Show directories information"
-msgstr "Zobrazí sa počet nahrávok a/alebo koľko miesta zaberajú na disku."
-
-msgid "HELP_Show directories within movielist"
-msgstr ""
-"Ak je táto možnosť aktívna, nezobrazia sa priečinky na začiatku zoznamu "
-"filmov, alebo zaradia sa do zoznamu filmov ako bežné položky."
-
-msgid "HELP_Show directory size in skin"
-msgstr ""
-"Keď prejdete cez priečinok, zobrazí sa v informačnej oblasti jeho veľkosť v "
-"MB."
-
-msgid "HELP_Show experimental options"
-msgstr ""
-"Zobraziť experimentálne možnosti pre zabránenie prebúdzaniu zariadení "
-"(pevných diskov, NAS atď.)"
-
-msgid "HELP_Show link arrow"
-msgstr "Pri odkazoch zobrazovať šípku."
-
-msgid "HELP_Show message if file added to playlist"
-msgstr ""
-"Zobraziť správu, či sa podarilo pridať súbor\n"
-"do playlistu, alebo nie."
-
-msgid "HELP_Show movie icons"
-msgstr "V zozname filmov sa zobrazí zodpovedajúca ikona."
-
-msgid "HELP_Show movie picons"
-msgstr ""
-"Ak je zvolená možnosť Áno, zobrazia sa ikony pre film vedľa jeho názvu."
-
-msgid "HELP_Show movie preview"
-msgstr ""
-"Po určenej dobe zastavenia kurzora sa v MiniTV začne prehrávať nahrávka."
-
-msgid "HELP_Show movie progress"
-msgstr "V zozname filmov sa pred filmami zobrazí postup sledovania."
-
-msgid "HELP_Show plugin config in extensions menu"
-msgstr ""
-"V menu pre rozšírenia sa zobrazí alebo skryje konfigurácia pluginu.\n"
-"Do menu pre rozšírenia sa za normálnych okolností dostanete pomocou "
-"[modrého] tlačidla."
-
-msgid "HELP_Show real length of running records"
-msgstr "Zobrazí sa skutočná dĺžka nahrávok"
-
-msgid "HELP_Show symlinks"
-msgstr "Zobrazia sa symbolické odkazy."
-
-msgid "HELP_Show trashcan directory"
-msgstr ""
-"Zobraziť priečinok pre kôš v EMC.\n"
-"(Ak je skrytý, môžete získať prístup ku košu cez EMC [MENU])."
-
-msgid "HELP_Sort mode at startup"
-msgstr ""
-"Tu je možné nastaviť spôsob zoraďovania v zozname filmov, pri spustení EMC."
-
-msgid "HELP_Start EMC with"
-msgstr "Nastavenie priameho tlačidla pre spustenie EMC."
-
-msgid "HELP_Style for original EMC-skin (needs reopen)"
-msgstr "Tu môžete vybrať štýl EMC (vyžaduje sa však opätovné otvorenie)."
-
-msgid "HELP_Tertiary playback audio language"
-msgstr "Tretí zvukový kanál, ktorý by sa mal zvoliť (ak je dostupný)."
-
-msgid "HELP_Tertiary playback subtitle language"
-msgstr "Tretí jazyk, ktorý by sa mal zvoliť pre titulky, ak je dostupný."
-
-msgid "HELP_Text shown for initially unknown count and size"
-msgstr ""
-"Tu môžete určiť ako má vyzerať text pri priečinkoch,\n"
-"ak nie je spočiatku známy počet súborov\n"
-"a obsadené miesto."
-
-msgid "HELP_Text shown for initially unknown directory size"
-msgstr ""
-"Tu môžete určiť ako má vyzerať text pri priečinkoch,\n"
-"ak nie je spočiatku známe\n"
-"obsadené miesto."
-
-msgid "HELP_Text shown for initially unknown file count"
-msgstr ""
-"Tu môžete určiť ako má vyzerať text pri priečinkoch,\n"
-"ak nie je spočiatku známy\n"
-"počet súborov."
-
-msgid "HELP_Trashcan enable"
-msgstr ""
-"Aktivovanie koša. Pri vymazávaní všetkých súborov sa tieto súbory najskôr "
-"presunú do koša."
-
-msgid "HELP_Trashcan path"
-msgstr ""
-"Nastavenie cesty ku košu.\n"
-"Po výbere voľby [Vymazať] sa nahrávky presunú do aktivovaného koša, "
-"neprebehne priamo vymazanie súborov."
-
-msgid "HELP_Try to load extra title and more from .meta files"
-msgstr ""
-"Extra-názvy a iné informácie sa načítajú zo súborov .meta, ak sú dostupné.\n"
-"V opačnom prípade sa názov extrahuje z názvu súboru.\n"
-"(Ak sú aktivované súbory .meta a .eit, najskôr sa číta súbor .meta.)"
-
-msgid "HELP_Try to load titles from .eit files"
-msgstr ""
-"Názvy sa načítajú zo súborov .eit, ak sú dostupné.\n"
-"V opačnom prípade sa názov extrahuje z názvu súboru.\n"
-"(Ak sú aktivované súbory .meta a .eit, najskôr sa číta súbor .meta.)"
-
-msgid "HELP_Try to load titles from .meta files"
-msgstr ""
-"Názvy sa načítajú zo súborov .meta, ak sú dostupné.\n"
-"V opačnom prípade sa názov extrahuje z názvu súboru.\n"
-"(Ak sú aktivované súbory .meta a .eit, najskôr sa číta súbor .meta.)"
-
-msgid "HELP_Use cache for files and directories"
-msgstr "Používať vyrovnávaciu pamäť pre súbory a priečinky."
-
-msgid "HELP_Use original EMC-skin (needs reopen)"
-msgstr ""
-"Tu môžete určiť, či sa má používať originálny skin pre EMC. Vyžaduje sa "
-"opätovné spustenie EMC."
-
-msgid "HELP_Wake device when entering dir from emc-noscan.cfg"
-msgstr ""
-"Ak je táto voľba aktívna, dôjde k prebudeniu zariadení z pohotovostného "
-"režimu,\n"
-"ak prejdete do priečinka uvedeného v súbore\n"
-"'/etc/enigma2/emc-noscan.cfg'."
-
-msgid "HELP_Yellow button function"
-msgstr ""
-"Stlačeniu žltého tlačidla možno priradiť niektorú z ponúkaných funkcií."
-
-msgid "HELP_Zap to channel after record EOF"
-msgstr ""
-"Keď prehrávač dosiahne koniec prebiehajúcej nahrávky kvôli rýchlym "
-"preskočeniam dopredu alebo dozadu, zatvorí sa EMC a z nahrávky sa prepne "
-"priamo na live TV."
-
-msgid "HELP_auto-start window begin"
-msgstr "Začiatok časového okna pre automatické nové spustenie systému Enigma2."
-
-msgid "HELP_auto-start window end"
-msgstr "Koniec časového okna pre automatické nové spustenie systému Enigma2."
-
-msgid "HELP_cfghide_enable"
+msgid "Guarani"
 msgstr ""
-"Skryť súbory a priečinky uvedené v '/etc/enigma2/emc-hide.cfg'.\n"
-"Po zmene týchto nastavení sa vyžaduje reštart systému Enigma2!"
 
-msgid "HELP_cfgscan_suppress"
+msgid "Gujarati"
 msgstr ""
-"Neanalyzovať štruktúry DVD v podpriečinkoch z ciest uvedených v súbore '/etc/"
-"enigma2/emc-noscan.cfg'. Týmto sa zabráni neželanému prebudeniu (sieťových) "
-"diskov.\n"
-"Po zmene týchto nastavení sa vyžaduje reštart systému Enigma2!"
 
-msgid "HELP_hide_MiniTV"
+msgid "Haitian Creole"
 msgstr ""
-"Skryť súbory a priečinky uvedené v '/etc/enigma2/emc-hide.cfg'.\n"
-"Po zmene týchto nastavení sa vyžaduje reštart systému Enigma2!"
 
-msgid "HELP_hide_MiniTV cover"
+msgid "Hausa"
 msgstr ""
-"Určuje, či sa má vypnúť MiniTV na pozadí v prípade, že je dostupný obal."
 
-msgid "HELP_hide_MiniTV_method"
+msgid "Hebrew"
 msgstr ""
-"Proti prehrávaniu filmov so skresleným pomerom strán (napr. pri zariadení "
-"Gigablue Quad) môže pomôcť,\n"
-"keď sa Live-TV nezastaví, ale namiesto toho sa Mini-TV zmenší na veľkosť 1 "
-"pix."
 
-msgid "HELP_scan_linked"
+msgid "Herero"
 msgstr ""
-"Vypnúť analyzovanie štruktúr DVD v symbolických odkazoch smerujúcich do "
-"podpriečinkov.\n"
-"Týmto sa zabráni neželanému prebudeniu diskov alebo sieťových jednotiek."
 
 msgid "Hide Cover"
 msgstr "Skryť obal"
@@ -1442,6 +1123,22 @@ msgstr "Skryť vymazané filmy"
 msgid "Hide movies being moved"
 msgstr "Skryť presúvané filmy"
 
+msgid "Hide the MiniTV in the background while a cover is shown."
+msgstr "Určuje, či sa má vypnúť MiniTV na pozadí v prípade, že je dostupný obal."
+
+msgid ""
+"Hide the files and directories listed in '/etc/enigma2/emc-hide.cfg'.\n"
+"Changing this setting requires a GUI restart!"
+msgstr ""
+"Skryť súbory a priečinky uvedené v '/etc/enigma2/emc-hide.cfg'.\n"
+"Po zmene týchto nastavení sa vyžaduje reštart systému Enigma2!"
+
+msgid "Hindi"
+msgstr ""
+
+msgid "Hiri Motu"
+msgstr ""
+
 msgid "HomeEnd"
 msgstr "HomeEnd"
 
@@ -1456,21 +1153,20 @@ msgstr "Koľko dní majú filmy zostať v koši"
 
 msgid ""
 "How to copy files:\n"
-"Select some movies with the VIDEO-button, move the cursor on top of the "
-"destination directory and press yellow long."
+"Select some movies with the VIDEO-button, move the cursor on top of the destination directory and press yellow long."
 msgstr ""
 "Ako kopírovať súbory:\n"
-"Vyberte filmy tlačidlom VIDEO, premiestnite kurzor nad cieľový priečinok a "
-"dlhšie podržte žlté tlačidlo."
+"Vyberte filmy tlačidlom VIDEO, premiestnite kurzor nad cieľový priečinok a dlhšie podržte žlté tlačidlo."
 
 msgid ""
 "How to move files:\n"
-"Select some movies with the VIDEO-button, move the cursor on top of the "
-"destination directory and press yellow."
+"Select some movies with the VIDEO-button, move the cursor on top of the destination directory and press yellow."
 msgstr ""
 "Ako presúvať súbory:\n"
-"Vyberte filmy tlačidlom VIDEO, premiestnite kurzor nad cieľový priečinok a "
-"stlačte žlté tlačidlo."
+"Vyberte filmy tlačidlom VIDEO, premiestnite kurzor nad cieľový priečinok a stlačte žlté tlačidlo."
+
+msgid "Hungarian"
+msgstr ""
 
 msgid "IMDBSearch / EMC-TMDBInfo / TMDBInfo / TMBDInfo / CSFDInfo"
 msgstr "IMDBSearch / EMC-TMDBInfo / TMDBInfo / TMBDInfo / ČSFDInfo"
@@ -1481,14 +1177,76 @@ msgstr "IMDb"
 msgid "IMDb Search"
 msgstr "Vyhľadávanie IMDb"
 
+msgid "Icelandic"
+msgstr ""
+
 msgid "Icon shown for initially unknown count / size"
 msgstr "Ikona zobrazovaná pre spočiatku neznámy počet/veľkosť položiek"
+
+msgid "Ido"
+msgstr ""
+
+msgid "If movies are played with a distorted aspect ratio, it can help not to stop live TV but to reduce the MiniTV to a single pixel."
+msgstr ""
+"Proti prehrávaniu filmov so skresleným pomerom strán (napr. pri zariadení Gigablue Quad) môže pomôcť,\n"
+"keď sa Live-TV nezastaví, ale namiesto toho sa Mini-TV zmenší na veľkosť 1 pix."
+
+msgid "If the end of a running recording is reached during playback, e.g. by fast forward or by skipping, EMC is closed and the live channel of the recording is shown."
+msgstr "Keď prehrávač dosiahne koniec prebiehajúcej nahrávky kvôli rýchlym preskočeniam dopredu alebo dozadu, zatvorí sa EMC a z nahrávky sa prepne priamo na live TV."
+
+msgid ""
+"If the receiver restarts during a recording, the recording is continued in a new file with a number at the end of the file name.\n"
+"With this option the number is appended to the title."
+msgstr ""
+"Ak bude systém Enigma2 reštartovaný počas nahrávania, nahrávka bude automaticky pokračovať a na koniec názvu súboru sa pridá indexovacie číslo.\n"
+"Pomocou tejto voľby pridáte k názvu aj index."
+
+msgid "Igbo"
+msgstr ""
+
+msgid ""
+"Ignore a resume position within the first 10 seconds.\n"
+"If playback is stopped during the first 10 seconds, no resume is offered the next time."
+msgstr ""
+"Ignorovanie značky spustenia pod 10 sekúnd.\n"
+"Ak sa prehrávanie zastaví počas prvých 10 sekúnd, nebude sa pri ďalšom prehrávaní navrhovať pokračovanie sledovania."
+
+msgid "Indonesian"
+msgstr ""
 
 msgid "Information"
 msgstr "Informácia"
 
+msgid "Interlingua (International Auxiliary Language Association)"
+msgstr ""
+
+msgid "Interlingue"
+msgstr ""
+
+msgid "Inuktitut"
+msgstr ""
+
+msgid "Inupiaq"
+msgstr ""
+
+msgid "Irish"
+msgstr ""
+
 msgid "Italian"
 msgstr "Taliansky"
+
+msgid "Japanese"
+msgstr ""
+
+msgid "Javanese"
+msgstr ""
+
+msgid ""
+"Jump automatically to the first marker if it is located at the beginning of the recording.\n"
+"(This can help to skip the lead time automatically.)"
+msgstr ""
+"Automaticky preskočiť na prvú značku, ak je dostupná na začiatku nahrávky.\n"
+"(Môže pomôcť pri automatickom preskočení úvodu.)"
 
 msgid "Jump to first mark when playing movie"
 msgstr "Preskočiť na prvú značku pri prehrávaní filmu"
@@ -1496,17 +1254,67 @@ msgstr "Preskočiť na prvú značku pri prehrávaní filmu"
 msgid "KEYMAPPING"
 msgstr "MAPOVANIE TLAČIDIEL"
 
+msgid "Kalaallisut"
+msgstr ""
+
+msgid "Kannada"
+msgstr ""
+
+msgid "Kanuri"
+msgstr ""
+
+msgid "Kashmiri"
+msgstr ""
+
+msgid "Kazakh"
+msgstr ""
+
+msgid ""
+"Keep the content of directories that were already read in memory.\n"
+"The movie list opens faster and sleeping disks are not woken up."
+msgstr "Používať vyrovnávaciu pamäť pre súbory a priečinky."
+
 msgid "Key period value (50-900)"
 msgstr "Interval opakovania príkazu tlačidla (50-900)"
 
 msgid "Key repeat value (250-900)"
 msgstr "Hodnota opakovania príkazu tlačidla (250-900)"
 
+msgid "Khmer"
+msgstr ""
+
+msgid "Kikuyu"
+msgstr ""
+
+msgid "Kinyarwanda"
+msgstr ""
+
+msgid "Kirghiz"
+msgstr ""
+
+msgid "Komi"
+msgstr ""
+
+msgid "Kongo"
+msgstr ""
+
+msgid "Korean"
+msgstr ""
+
+msgid "Kuanyama"
+msgstr ""
+
+msgid "Kurdish"
+msgstr ""
+
 msgid "LANGUAGE"
 msgstr "JAZYK"
 
 msgid "Language:"
 msgstr "Jazyk:"
+
+msgid "Lao"
+msgstr ""
 
 msgid "Last played movie/playlist not available..."
 msgstr "Naposledy prehrávaný film/playlist nie je dostupný..."
@@ -1523,8 +1331,19 @@ msgstr "Obmedzenie priečinka s poslednými nahrávkami"
 msgid "Latest Recordings directory use emc-noscan.cfg"
 msgstr "Priečinok pre najnovšie nahrávky využíva súbor emc-noscan.cfg"
 
+msgid "Latin"
+msgstr ""
+
+msgid "Latvian"
+msgstr ""
+
 msgid "Leave Movie with Exit"
 msgstr "Opustiť film tlačidlom Exit"
+
+msgid "Leave out the directories listed in '/etc/enigma2/emc-noscan.cfg' when the 'Latest Recordings' directory is created."
+msgstr ""
+"V priečinku \"Posledné nahrávky\"\n"
+"využívať emc-noscan.cfg."
 
 msgid "Light green"
 msgstr "Bledá zelená"
@@ -1538,17 +1357,40 @@ msgstr "Bledá oranžová"
 msgid "Light red"
 msgstr "Bledá červená"
 
+msgid "Limburgish"
+msgstr ""
+
 msgid "Limit file operations in dirs from emc-noscan.cfg"
 msgstr "Obmedziť operácie so súbormi v priečinkoch z emc-noscan.cfg"
 
+msgid ""
+"Limits how far you can navigate up from 'Movie home' in the directory tree.\n"
+"With 'Directory up' in the EMC menu it is still possible to go beyond this limit."
+msgstr ""
+"Obmedzenie prístupovej cesty smerom von z domovského priečinka filmov.\n"
+"Tlačidlami [<] a [>] (vedľa tlačidla 0) je možné toto obmedzenie potlačiť."
+
+msgid "Lingala"
+msgstr ""
+
 msgid "Link"
 msgstr "Odkaz"
+
+msgid ""
+"Links are resolved and the real path is shown as extended description.\n"
+"Disable this option if you have problems with the spinner or with a NAS being woken up."
+msgstr ""
+"Cesta odkazov bude rozlišovaná.\n"
+"Túto voľbu deaktivujte v prípade problémov spojených s čakaním alebo prebúdzaním NAS. (Cesta sa zobrazuje ako rozšírený opis.)"
 
 msgid "List entries to skip"
 msgstr "Zoznam záznamov na preskočenie"
 
 msgid "Listbox is skin able"
 msgstr "Oblasť zoznamu podporuje súbory so vzhľadom (skiny)"
+
+msgid "Lithuanian"
+msgstr ""
 
 msgid "Load Genre:"
 msgstr "Načítať žáner:"
@@ -1565,17 +1407,17 @@ msgstr "Načítať čas behu:"
 msgid "Load Vote:"
 msgstr "Načítať hlasovanie:"
 
-msgid "Load default settings will overwrite all settings, really load them?"
+msgid "Load additional information for the title, e.g. the episode title, from the .meta file."
 msgstr ""
-"Načítaním predvolených nastavení sa prepíšu všetky nastavenia, naozaj ich "
-"chcete načítať?"
+"Extra-názvy a iné informácie sa načítajú zo súborov .meta, ak sú dostupné.\n"
+"V opačnom prípade sa názov extrahuje z názvu súboru.\n"
+"(Ak sú aktivované súbory .meta a .eit, najskôr sa číta súbor .meta.)"
 
-msgid ""
-"Locate rogue files and remove them? (permanently if no trashcan available, "
-"may take a minute or so)"
-msgstr ""
-"Lokalizovať osamotené súbory a odstrániť ich? (natrvalo, ak nie je k "
-"dispozícii kôš, bude to trvať asi minútu)"
+msgid "Load default settings will overwrite all settings, really load them?"
+msgstr "Načítaním predvolených nastavení sa prepíšu všetky nastavenia, naozaj ich chcete načítať?"
+
+msgid "Locate rogue files and remove them? (permanently if no trashcan available, may take a minute or so)"
+msgstr "Lokalizovať osamotené súbory a odstrániť ich? (natrvalo, ak nie je k dispozícii kôš, bude to trvať asi minútu)"
 
 msgid "Location:"
 msgstr "Umiestnenie:"
@@ -1592,17 +1434,69 @@ msgstr "Funkcia dlhého stlačenia žltého tlačidla"
 msgid "LongInfo Button"
 msgstr "Dlhé stlačenie tlačidla Info"
 
+msgid "Luba-Katanga"
+msgstr ""
+
+msgid "Luxembourgish"
+msgstr ""
+
 msgid "MM/DD HH:MM"
 msgstr "MM/DD HH:MM"
 
+msgid "MOVIE HOME"
+msgstr ""
+
+msgid "MOVIE LIST"
+msgstr ""
+
+msgid "Macedonian"
+msgstr ""
+
+msgid "Malagasy"
+msgstr ""
+
+msgid "Malay"
+msgstr ""
+
+msgid "Malayalam"
+msgstr ""
+
+msgid "Maltese"
+msgstr ""
+
 msgid "Manage Cover"
 msgstr "Spravovať obal"
+
+msgid "Manx"
+msgstr ""
+
+msgid "Maori"
+msgstr ""
+
+msgid "Marathi"
+msgstr ""
 
 msgid "Mark all movies"
 msgstr "Označiť všetky filmy"
 
 msgid "Mark new recordings with a star"
 msgstr "Označiť nové nahrávky hviezdičkou"
+
+msgid "Mark recordings that are less than one day old and have not been watched yet with a star."
+msgstr "Označovať nové nahrávky hviezdičkou."
+
+msgid "Marshallese"
+msgstr ""
+
+msgid "Maximum age of the recordings shown in the 'Latest Recordings' directory."
+msgstr ""
+"Tu môžete zadať časový limit pre nahrávky,\n"
+"ktoré sa majú zobraziť v priečinku\n"
+"\"Posledné nahrávky\".\n"
+"V image pre VTI-Image treba hodnoty nastavovať v dňoch."
+
+msgid "Menu"
+msgstr ""
 
 msgid "Method of hiding MiniTV"
 msgstr "Metóda skrývania MiniTV"
@@ -1612,6 +1506,12 @@ msgstr "Limit minimálnej vyrov. pamäte (0 = ukladať do nej všetko)"
 
 msgid "Minutes"
 msgstr "Minúty"
+
+msgid "Miscellaneous languages"
+msgstr ""
+
+msgid "Mongolian"
+msgstr ""
 
 msgid "Month"
 msgstr "Mesiac"
@@ -1631,6 +1531,9 @@ msgstr "Presunúť súbor"
 msgid "Move Files"
 msgstr "Presunúť súbory"
 
+msgid "Move all watched recordings in 'Movie home' and its subdirectories to the trashcan when they have reached the age specified below."
+msgstr "Presunutie všetkých dokončených (dopozeraných) nahrávok z domovského priečinka filmov do koša, ak dosiahli exspiráciu nastavovanú v ďalšej položke."
+
 msgid "Move cursor down"
 msgstr "Presunúť kurzor nadol"
 
@@ -1640,19 +1543,11 @@ msgstr "Presunúť kurzor o stranu nadol"
 msgid "Move cursor page up"
 msgstr "Presunúť kurzor o stranu nahor"
 
-msgid ""
-"Move cursor to the end / Move cursor x entries down / Switch Folders in "
-"Movie Home (down)"
-msgstr ""
-"Presunúť kurzor na koniec/presunúť kurzor o x záznamov nadol/prepnúť "
-"priečinky v domovskom priečinku filmov (nadol)"
+msgid "Move cursor to the end / Move cursor x entries down / Switch Folders in Movie Home (down)"
+msgstr "Presunúť kurzor na koniec/presunúť kurzor o x záznamov nadol/prepnúť priečinky v domovskom priečinku filmov (nadol)"
 
-msgid ""
-"Move cursor to the top / Move cursor x entries up / Switch Folders in Movie "
-"Home (up)"
-msgstr ""
-"Presunúť kurzor úplne nahor/presunúť kurzor o x záznamov nahor/prepnúť "
-"priečinky v domovskom priečinku filmov (nahor)"
+msgid "Move cursor to the top / Move cursor x entries up / Switch Folders in Movie Home (up)"
+msgstr "Presunúť kurzor úplne nahor/presunúť kurzor o x záznamov nahor/prepnúť priečinky v domovskom priečinku filmov (nahor)"
 
 msgid "Move cursor up"
 msgstr "Presunúť kurzor nahor"
@@ -1733,11 +1628,27 @@ msgstr "Filmy"
 msgid "Movietitle:"
 msgstr "Názov filmu:"
 
+msgid "Multiple languages"
+msgstr ""
+
 msgid "N/A"
 msgstr "Nedostupné"
 
-msgid "Next auto-start in "
-msgstr "Ďalšie automatické spustenie o "
+msgid "Nauru"
+msgstr ""
+
+msgid "Navajo"
+msgstr ""
+
+msgid "Ndonga"
+msgstr ""
+
+msgid "Nepali"
+msgstr ""
+
+#, python-format
+msgid "Next auto-start in %(hours)d h %(minutes)d min"
+msgstr "Ďalšie automatické spustenie o %(hours)d h %(minutes)d min"
 
 msgid "No"
 msgstr "Nie"
@@ -1745,9 +1656,6 @@ msgstr "Nie"
 #, python-format
 msgid "No Cover: %s"
 msgstr "Žiadny obal: %s"
-
-msgid "No DVD-Player found!"
-msgstr "Nenašiel sa žiadny DVD prehrávač!"
 
 msgid "No Movies found!"
 msgstr "Nenašli sa žiadne filmy!"
@@ -1757,6 +1665,9 @@ msgstr "Nie je nastavená funkcia..."
 
 msgid "No limit"
 msgstr "Bez obmedzenia"
+
+msgid "No linguistic content"
+msgstr ""
 
 msgid "No override"
 msgstr "Neprepisovať"
@@ -1770,20 +1681,57 @@ msgstr "Nenašli žiadne osamotené súbory."
 msgid "No script operation for VLC streams."
 msgstr "Žiadna skriptová operácia pre VLC streamy."
 
+msgid "North Ndebele"
+msgstr ""
+
+msgid "Northern Sami"
+msgstr ""
+
+msgid "Norwegian"
+msgstr ""
+
+msgid "Norwegian Bokmål"
+msgstr ""
+
+msgid "Norwegian Nynorsk"
+msgstr ""
+
 msgid "Not all timers have been stopped. Modify them with the timer editor."
 msgstr "Nie sú zastavené všetky časovače. Upravte ich v editore časovačov."
 
 msgid "Nothing was found !"
 msgstr "Nič sa nenašlo!"
 
-msgid "OSError - please reload list (EMC menu)"
-msgstr "Chyba OS - prosím načítajte zoznam ešte raz (menu EMC)"
+msgid "Number of days files remain in the trashcan before they are deleted permanently."
+msgstr ""
+"Nastavenie toho, koľko dní môžu byť súbory v koši predtým, než ich EMC natrvalo vymaže.\n"
+"(Ak je nastavená hodnota [0], súbory sa vymažú okamžite)."
+
+msgid "Number of days watched recordings remain in 'Movie home' before they are moved to the trashcan."
+msgstr "Tu môžete nastaviť, koľko dní po skončení (sledovaní) nahrávky môže zostať v domovskom priečinku filmov."
+
+msgid ""
+"Number of list entries the bouquet buttons jump over at once.\n"
+"Only used when 'Bouquet buttons behaviour' is set to 'Skip'."
+msgstr "Počet položiek v zozname, ktoré sa preskočia pri stlačení tlačidla pre prehľady"
 
 msgid "OTHER"
 msgstr "INÉ"
 
+msgid "Occitan (post 1500); Provençal"
+msgstr ""
+
 msgid "Off"
 msgstr "Vyp."
+
+msgid "Ojibwa"
+msgstr ""
+
+msgid "Once a day EMC deletes the files that have been in the trashcan longer than specified below."
+msgstr "EMC vymaže staré súbory v koši vtedy, keď dosiahnu exspiráciu nastavovanú v ďalšej položke."
+
+msgid "Only directories with more entries than specified here are kept in the cache."
+msgstr ""
 
 msgid "Open"
 msgstr "Otvoriť"
@@ -1803,11 +1751,32 @@ msgstr "Otvoriť zoznam časovačov"
 msgid "Open menu"
 msgstr "Otvoriť menu"
 
+msgid "Opens the About dialog box."
+msgstr "Otvorí sa dialógové okno s informáciami o EMC."
+
 msgid "Orange"
 msgstr "Oranžová"
 
+msgid "Oriya"
+msgstr ""
+
+msgid "Oromo"
+msgstr ""
+
+msgid "Ossetian; Ossetic"
+msgstr ""
+
 msgid "Own Path to movie picons"
 msgstr "Vlastná cesta k ikonám pre film"
+
+msgid "PLAYBACK"
+msgstr ""
+
+msgid "Pali"
+msgstr ""
+
+msgid "Panjabi"
+msgstr ""
 
 msgid "Path to movie picons"
 msgstr "Cesta k ikonám pre film"
@@ -1815,11 +1784,28 @@ msgstr "Cesta k ikonám pre film"
 msgid "Percent (%)"
 msgstr "V percentách (%)"
 
+msgid ""
+"Percentage from which a movie counts as partially watched.\n"
+"The color of the progress display changes then."
+msgstr ""
+"Určuje, koľko percent je považovaných za pozeranie filmu.\n"
+"Ukazovateľ sa zafarbí namodro."
+
+msgid ""
+"Percentage from which a movie counts as watched.\n"
+"The color of the progress display changes then."
+msgstr ""
+"Určuje, koľko percent je považovaných za \"dopozeranie\". \n"
+"Ukazovateľ sa zafarbí nazeleno."
+
 msgid "Performance"
 msgstr "Výkon"
 
 msgid "Permanently delete all files in trashcan?"
 msgstr "Chcete natrvalo vymazať všetky súbory v koši?"
+
+msgid "Persian"
+msgstr ""
 
 msgid "Play All"
 msgstr "Prehrať všetko"
@@ -1842,6 +1828,12 @@ msgstr "Náhodne prehrávať aktuálny playlist"
 msgid "Play selected movie(s)"
 msgstr "Prehrať vybrané filmy"
 
+msgid "Play the selected recording in the MiniTV after the delay set below."
+msgstr "Po určenej dobe zastavenia kurzora sa v MiniTV začne prehrávať nahrávka."
+
+msgid "Playback can be stopped with the EXIT button in addition to the STOP button."
+msgstr "Prehrávanie nahrávky je možné zastaviť aj tlačidlom EXIT, nielen tlačidlom Stop."
+
 msgid "Playlist Options"
 msgstr "Vlastnosti playlistu"
 
@@ -1860,14 +1852,20 @@ msgstr ""
 "\n"
 "Chcete skúsiť uložiť playlist pod iným názvom?"
 
+msgid "Plugin not found!"
+msgstr ""
+
+msgid "Polish"
+msgstr ""
+
 msgid "Portuguese"
 msgstr "Portugalsky"
 
 msgid "Position movie picons"
 msgstr "Pozícia ikon pre film"
 
-msgid "Preferred EPG language"
-msgstr "Preferovaný jazyk EPG"
+msgid "Prefer AC3 tracks when an audio track is selected automatically."
+msgstr "Pri výbere sa uprednostnia tie zvukové stopy, ktoré obsahujú formát AC3"
 
 msgid "Preferred cover resolution (if possible):"
 msgstr "Preferované rozlíšenie obalu (ak je možné):"
@@ -1895,6 +1893,12 @@ msgstr "Zoradiť podľa postupu, zostupne (P-)"
 
 msgid "ProgressBar"
 msgstr "Panel s postupom"
+
+msgid "Pushto"
+msgstr ""
+
+msgid "Quechua"
+msgstr ""
 
 msgid "REC"
 msgstr "NAHRÁVANIE"
@@ -1965,6 +1969,9 @@ msgstr "Premenovať vybraný film/vybrané filmy"
 msgid "Replace special chars in title"
 msgstr "Nahradiť špeciálne znaky v názve"
 
+msgid "Replace underscores and dots in titles with spaces."
+msgstr "Nahradenie symbolov podčiarknutia a bodky v názvoch, medzerami."
+
 msgid "Reset marker from selected movie(s)"
 msgstr "Vykonať reset značky vo vybraných filmoch"
 
@@ -1981,14 +1988,38 @@ msgstr "Pokračovanie v prehrávaní"
 msgid "Rewind finished movies before playing"
 msgstr "Pred prehrávaním pretočiť dopozerané filmy na začiatok"
 
+msgid "Romanian"
+msgstr ""
+
+msgid "Romansh"
+msgstr ""
+
+msgid "Rundi"
+msgstr ""
+
 msgid "Runtime:"
 msgstr "Doba behu:"
+
+msgid "Russian"
+msgstr ""
 
 msgid "SINGLE COVER-SEARCH"
 msgstr "VYHĽADÁVANIE JEDNÉHO OBALU"
 
 msgid "SKIN-SETTINGS"
 msgstr "NASTAVENIA SÚBORU SO VZHĽADOM"
+
+msgid "Samoan"
+msgstr ""
+
+msgid "Sango"
+msgstr ""
+
+msgid "Sanskrit"
+msgstr ""
+
+msgid "Sardinian"
+msgstr ""
 
 msgid "Save"
 msgstr "Uložiť"
@@ -2001,6 +2032,11 @@ msgstr "Uložiť aktuálny playlist"
 
 msgid "Save description to movie.txt file:"
 msgstr "Uložiť opis do súboru movie.txt:"
+
+msgid ""
+"Save title, description and length of the recordings in a file on the receiver.\n"
+"This way large directories, especially on network shares, open quickly even after a restart."
+msgstr ""
 
 msgid "Scan for DVD structures"
 msgstr "Skenovať štruktúry DVD"
@@ -2017,16 +2053,45 @@ msgstr "Skenovať štruktúry filmu"
 msgid "Scan linked folders"
 msgstr "Skenovať odkazované priečinky"
 
+msgid "Scottish Gaelic"
+msgstr ""
+
 msgid "Search"
 msgstr "Vyhľadávanie"
 
-msgid "Search Results per Search Site (without counting cover range):"
+msgid ""
+"Search .iso files for Blu-ray structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
 msgstr ""
-"Výsledky vyhľadávania na jednu stranu vyhľadávania (bez počítania rozsahu "
-"obalov):"
+"Tu môžete celkovo zakázať vyhľadávanie štruktúr Blu-ray v súboroch .iso, v priečinkoch.\n"
+"Môžete tak zabrániť nechcenému prebúdzaniu pevných diskov alebo sieťových jednotiek."
+
+msgid "Search Results per Search Site (without counting cover range):"
+msgstr "Výsledky vyhľadávania na jednu stranu vyhľadávania (bez počítania rozsahu obalov):"
 
 msgid "Search Results per Search Site:"
 msgstr "Výsledky vyhľadávania na jednu stranu vyhľadávania:"
+
+msgid ""
+"Search directories for Blu-ray structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr ""
+"Tu môžete celkovo zakázať vyhľadávanie štruktúr Blu-ray v priečinkoch.\n"
+"Môžete tak zabrániť nechcenému prebúdzaniu pevných diskov alebo sieťových jednotiek."
+
+msgid ""
+"Search directories for DVD structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr ""
+"Vypnutie analyzovania štruktúr DVD vo všetkých priečinkoch.\n"
+"Týmto sa zabráni nechcenému prebudeniu (sieťových) diskov."
+
+msgid ""
+"Search directories for movie structures.\n"
+"Disabling this can avoid an unwanted wake-up of hard disks or network drives."
+msgstr ""
+"Tu môžete celkovo zakázať vyhľadávanie filmových štruktúr v priečinkoch.\n"
+"Môžete tak zabrániť nechcenému prebúdzaniu pevných diskov alebo sieťových jednotiek."
 
 msgid "Search filter for matching existing terms in the title:"
 msgstr "Filter vyhľadávania pre zhodné existujúce výrazy v názve:"
@@ -2040,6 +2105,12 @@ msgstr "Vyhľadávanie %s"
 
 msgid "Searching..."
 msgstr "Vyhľadávanie..."
+
+msgid "Second audio language to be selected, if available."
+msgstr "Druhý zvukový kanál, ktorý by sa mal vybrať (ak je dostupný)."
+
+msgid "Second subtitle language to be selected, if available."
+msgstr "Druhý jazyk, ktorý by sa mal vybrať pre titulky, ak je dostupný."
 
 msgid "Secondary playback audio language"
 msgstr "Druhý jazyk zvukovej stopy pri prehrávaní"
@@ -2056,11 +2127,103 @@ msgstr "Prehľadávanie dopredu"
 msgid "Select Location"
 msgstr "Výber umiestnenia"
 
+msgid "Select in which situations the MiniTV is hidden."
+msgstr ""
+"Skryť súbory a priečinky uvedené v '/etc/enigma2/emc-hide.cfg'.\n"
+"Po zmene týchto nastavení sa vyžaduje reštart systému Enigma2!"
+
+msgid "Select the audio track automatically by the languages set below."
+msgstr "Aktivovanie automatického výberu zvukového kanála."
+
+msgid "Select the background of the cover."
+msgstr "Tu je možné upraviť pozadie obalu."
+
+msgid "Select the button that opens EMC."
+msgstr "Nastavenie priameho tlačidla pre spustenie EMC."
+
+msgid "Select the directory for the debug log file."
+msgstr "Výber výstupného priečinka pre súbor so záznamom."
+
+msgid "Select the format of the date shown for each recording in the movie list, or hide the date."
+msgstr "Vyberte formát dátumu a času, ktoré sa zobrazia za súbormi."
+
+msgid ""
+"Select the layout of the original EMC skin.\n"
+"EMC has to be reopened afterwards."
+msgstr "Tu môžete vybrať štýl EMC (vyžaduje sa však opätovné otvorenie)."
+
+msgid "Select the sort order of the movie list when EMC is started."
+msgstr "Tu je možné nastaviť spôsob zoraďovania v zozname filmov, pri spustení EMC."
+
+msgid "Select the subtitles automatically by the languages set below."
+msgstr "Aktivovanie automatického výberu jazyka titulkov."
+
+msgid "Select what the bouquet buttons do in the movie list: jump to the beginning or end of the list, skip a number of entries or change the folder."
+msgstr "Preskočenie na začiatok alebo koniec zoznamu, alebo preskočenie určitého počtu položiek."
+
+msgid "Select what the receiver does automatically once a day."
+msgstr "Denné automatické spustenie."
+
+msgid ""
+"Select when EMC checks for dead links.\n"
+"Fewer checks help to keep external disks in standby, but files that no longer exist may still be shown."
+msgstr "Vyhľadať nefunkčné odkazy iba jedenkrát. Pomôže udržať externé jednotky v pohotovostnom režime, ale budú sa naďalej zobrazovať aj súbory z odpojených jednotiek."
+
+msgid "Select where the picons are shown."
+msgstr "Určite pozíciu, kde sa majú zobraziť ikony pre film."
+
+msgid "Select whether number, size or description of the directories and the trashcan are aligned left, centered or right."
+msgstr ""
+"Tu je možné určiť horizontálne zarovnanie textov udávajúcich počet, veľkosť či opis informácií o priečinku alebo koši.\n"
+"Udáva, či sa text zobrazí so zarovnaním doľava, na stred alebo doprava."
+
+msgid "Select whether the date is aligned left, centered or right."
+msgstr ""
+"Tu je možné určiť horizontálne zarovnanie\n"
+"textu pre dátum.\n"
+"Udáva, či sa text zobrazí so zarovnaním doľava, na stred alebo doprava."
+
+msgid "Select which bookmarks are shown in the movie list."
+msgstr "Zobrazovať záložky v zozname filmov."
+
+msgid "Serbian"
+msgstr ""
+
 msgid "Set path to save the folder Cover:"
 msgstr "Nastavte cestu pre uloženie priečinka pre obaly:"
 
 msgid "Set permanent sort"
 msgstr "Nastaviť trvalé zoradenie"
+
+msgid ""
+"Set the path of the trashcan.\n"
+"If the trashcan is enabled, deleted files are moved to this directory."
+msgstr ""
+"Nastavenie cesty ku košu.\n"
+"Po výbere voľby [Vymazať] sa nahrávky presunú do aktivovaného koša, neprebehne priamo vymazanie súborov."
+
+msgid "Set the path of your 'Movie home' directory."
+msgstr "Nastavte cestu k domovskému priečinku filmov."
+
+msgid "Set the path where the picons are stored."
+msgstr "Sem zadajte cestu, kde sa nachádzajú ikony pre film."
+
+msgid "Sets the default color for partially watched movies."
+msgstr "Určuje štandardnú farbu pre čiastočne videný film."
+
+msgid "Sets the default color for running recordings."
+msgstr ""
+"Deteguje nahrávky z iného prijímača na spoločnej jednotke.\n"
+"Takáto nahrávka získa špeciálnu ikonu."
+
+msgid "Sets the default color for the highlighted movie."
+msgstr "Určuje štandardnú farbu pre označený film."
+
+msgid "Sets the default color for unwatched movies."
+msgstr "Určuje pre štandardnú farbu pre filmy, ktoré ste nevideli."
+
+msgid "Sets the default color for watched movies."
+msgstr "Určuje štandardnú farbu pre dopozerané filmy."
 
 msgid "Settings have been Saved."
 msgstr "Nastavenia boli uložené."
@@ -2070,6 +2233,9 @@ msgstr "Nastavenie"
 
 msgid "Setup open"
 msgstr "Otvoriť nastavenia"
+
+msgid "Shona"
+msgstr ""
 
 msgid "Short watching percent"
 msgstr "Percento pre krátke sledovanie"
@@ -2101,8 +2267,41 @@ msgstr "Zobraziť cestu, ak nie je dostupný rozšírený opis"
 msgid "Show VLC directory"
 msgstr "Zobraziť priečinok VLC"
 
+msgid "Show a VLC directory if the VLC player plugin is installed."
+msgstr "Zobrazí sa alebo sa skryje priečinok VLC v prípade, ak je nainštalovaný plugin VlcPlayerExtended."
+
+msgid "Show a default cover if no cover is available."
+msgstr "Ak je zvolená možnosť \"NIE\", zobrazí sa pozadie obalu iba vtedy, keď je dostupný aj obal."
+
+msgid "Show a matching icon in front of each recording in the movie list."
+msgstr "V zozname filmov sa zobrazí zodpovedajúca ikona."
+
+msgid "Show a message whether a file could be added to the playlist or not."
+msgstr ""
+"Zobraziť správu, či sa podarilo pridať súbor\n"
+"do playlistu, alebo nie."
+
+msgid ""
+"Show a virtual directory with the latest recordings in 'Movie home'.\n"
+"It also contains the recordings from the subdirectories of 'Movie home'."
+msgstr ""
+"Zobrazí sa virtuálny priečinok vo vašom domovskom priečinku filmov so zoznamom posledných nahrávok. Rovnako aj zo všetkých podpriečinkov vo vašom domovskom priečinku filmov.\n"
+"(Iba jedna strana)"
+
+msgid "Show an arrow for symlinks."
+msgstr "Pri odkazoch zobrazovať šípku."
+
+msgid "Show an icon instead of the text as long as the number of files and/or the used disk space of a directory are not known yet."
+msgstr ""
+"Tu je možné nastaviť, či sa pri priečinkoch zobrazí symbol,\n"
+"ak nie je spočiatku známy počet súborov a/alebo\n"
+"veľkosť miesta, ktoré zaberajú."
+
 msgid "Show audio metadata"
 msgstr "Zobraziť metadáta pre zvuk"
+
+msgid "Show covers if available."
+msgstr "Zobrazenie obal, ak je dostupný."
 
 msgid "Show current Playlist"
 msgstr "Zobraziť aktuálny playlist"
@@ -2125,8 +2324,16 @@ msgstr "Zobraziť informácie o udalosti"
 msgid "Show experimental options"
 msgstr "Zobraziť experimentálne nastavenia"
 
+msgid "Show experimental options that prevent devices (hard disks, NAS) from being woken up."
+msgstr "Zobraziť experimentálne možnosti pre zabránenie prebúdzaniu zariadení (pevných diskov, NAS atď.)"
+
 msgid "Show fallback cover"
 msgstr "Zobraziť pozadie pre obal aj keď nie je dostupný žiadny obal"
+
+msgid ""
+"Show how much of a recording was watched, as a progress bar or in percent.\n"
+"With 'Movie Color' the progress is only shown by the color of the icon and the text."
+msgstr "V zozname filmov sa pred filmami zobrazí postup sledovania."
 
 msgid "Show info at the bottom"
 msgstr "Zobrazovať informáciu dole"
@@ -2158,6 +2365,29 @@ msgstr "Zobraziť náhľad filmu"
 msgid "Show movie progress"
 msgstr "Zobraziť postup vo filme"
 
+msgid ""
+"Show or hide EMC in the extensions menu.\n"
+"The extensions menu is normally opened with the blue button."
+msgstr ""
+"Zobrazenie alebo skrytie možnosti spustenia pluginu EMC v menu pre rozšírenia.\n"
+"Menu pre rozšírenia je za normálnych okolností dostupné stlačením [modrého] tlačidla."
+
+msgid "Show or hide EMC in the main menu."
+msgstr "Zobrazenie prídavného modulu EMC v hlavnom menu"
+
+msgid "Show or hide directories in the movie list."
+msgstr "Zobrazia sa alebo sa skryjú priečinky v zozname filmov."
+
+msgid "Show or hide symlinks in the movie list."
+msgstr "Zobrazia sa symbolické odkazy."
+
+msgid ""
+"Show or hide the EMC setup in the extensions menu.\n"
+"The extensions menu is normally opened with the blue button."
+msgstr ""
+"V menu pre rozšírenia sa zobrazí alebo skryje konfigurácia pluginu.\n"
+"Do menu pre rozšírenia sa za normálnych okolností dostanete pomocou [modrého] tlačidla."
+
 msgid "Show plugin config in extensions menu"
 msgstr "Zobraziť konfiguráciu pluginu v menu pre rozšírenia"
 
@@ -2166,6 +2396,37 @@ msgstr "Zobraziť reálnu dĺžku prebiehajúcich nahrávok"
 
 msgid "Show symlinks"
 msgstr "Zobraziť symbolické odkazy"
+
+msgid "Show the actual length of recordings that are still running."
+msgstr "Zobrazí sa skutočná dĺžka nahrávok"
+
+msgid "Show the message 'Reading directory...' while a directory is being read."
+msgstr "Zobrazenie správy o čítaní priečinka počas čítania obsahu priečinka."
+
+msgid "Show the metadata (tags) of audio files in the movie list."
+msgstr "V zozname filmov zobrazovať metadáta zvuku."
+
+msgid "Show the number of recordings and/or the used disk space of the directories."
+msgstr "Zobrazí sa počet nahrávok a/alebo koľko miesta zaberajú na disku."
+
+msgid "Show the number of recordings and/or the used disk space of the trashcan."
+msgstr "Zobrazenie počtu nahrávok a/alebo toho, koľko miesta zaberajú v koši."
+
+msgid "Show the path if no extended description is available."
+msgstr "Ak nie je dostupný podrobnejší opis, zobrazovať cestu."
+
+msgid "Show the picon of the channel next to the movie title."
+msgstr "Ak je zvolená možnosť Áno, zobrazia sa ikony pre film vedľa jeho názvu."
+
+msgid "Show the size of the selected directory in the info area of the skin."
+msgstr "Keď prejdete cez priečinok, zobrazí sa v informačnej oblasti jeho veľkosť v MB."
+
+msgid ""
+"Show the trashcan directory in the movie list.\n"
+"(The trashcan can always be opened with the EMC menu, even if it is hidden.)"
+msgstr ""
+"Zobraziť priečinok pre kôš v EMC.\n"
+"(Ak je skrytý, môžete získať prístup ku košu cez EMC [MENU])."
 
 msgid "Show trashcan directory"
 msgstr "Zobraziť priečinok koša"
@@ -2179,11 +2440,20 @@ msgstr "Náhodne premiešať všetko"
 msgid "Shuffle All starting"
 msgstr "Náhodné premiešanie začínajúcich"
 
+msgid "Sichuan Yi"
+msgstr ""
+
+msgid "Sindhi"
+msgstr ""
+
 msgid "Single Search:"
 msgstr "Jedno vyhľadanie:"
 
 msgid "Single search"
 msgstr "Jedno vyhľadanie"
+
+msgid "Sinhalese"
+msgstr ""
 
 msgid "Skip"
 msgstr "Preskočiť"
@@ -2194,6 +2464,15 @@ msgid ""
 msgstr ""
 "Preskakovanie filmu, súbor neexistuje.\n"
 "\n"
+
+msgid "Slovak"
+msgstr ""
+
+msgid "Slovenian"
+msgstr ""
+
+msgid "Somali"
+msgstr ""
 
 msgid "Some settings changes require GUI restart to take effect."
 msgstr "Niektoré zmeny nastavenia vyžadujú reštart GUI."
@@ -2206,6 +2485,12 @@ msgstr "Vlastnosti zoraďovania"
 
 msgid "Sort Order"
 msgstr "Poradie zoraďovania"
+
+msgid "Sotho, Southern"
+msgstr ""
+
+msgid "South Ndebele"
+msgstr ""
 
 msgid "Spanish"
 msgstr "Španielsky"
@@ -2231,8 +2516,20 @@ msgstr "Zastaviť prehrávanie"
 msgid "Style for original EMC-skin (needs reopen)"
 msgstr "Štýl pre originálny vzhľad EMC (vyžaduje opätovné otvorenie)"
 
+msgid "Sundanese"
+msgstr ""
+
 msgid "Suppress scan in selected folders"
 msgstr "Potlačiť skenovanie vo vybraných priečinkoch"
+
+msgid "Swahili"
+msgstr ""
+
+msgid "Swati"
+msgstr ""
+
+msgid "Swedish"
+msgstr ""
 
 msgid "TMBD Info"
 msgstr "TMBD Info"
@@ -2252,11 +2549,47 @@ msgstr "TV show"
 msgid "TV-button"
 msgstr "Tlačidlo pre TV"
 
+msgid "Tagalog"
+msgstr ""
+
+msgid "Tahitian"
+msgstr ""
+
+msgid "Tajik"
+msgstr ""
+
+msgid "Tamil"
+msgstr ""
+
+msgid "Tatar"
+msgstr ""
+
+msgid "Telugu"
+msgstr ""
+
 msgid "Tertiary playback audio language"
 msgstr "Tretí jazyk zvukovej stopy pri prehrávaní"
 
 msgid "Tertiary playback subtitle language"
 msgstr "Tretí jazyk titulkov pri prehrávaní"
+
+msgid "Text shown for a directory as long as the number of files and the used disk space are not known yet."
+msgstr ""
+"Tu môžete určiť ako má vyzerať text pri priečinkoch,\n"
+"ak nie je spočiatku známy počet súborov\n"
+"a obsadené miesto."
+
+msgid "Text shown for a directory as long as the number of files is not known yet."
+msgstr ""
+"Tu môžete určiť ako má vyzerať text pri priečinkoch,\n"
+"ak nie je spočiatku známy\n"
+"počet súborov."
+
+msgid "Text shown for a directory as long as the used disk space is not known yet."
+msgstr ""
+"Tu môžete určiť ako má vyzerať text pri priečinkoch,\n"
+"ak nie je spočiatku známe\n"
+"obsadené miesto."
 
 msgid "Text shown for initially unknown count and size"
 msgstr "Text zobrazovaný pre spočiatku neznámy počet a veľkosť"
@@ -2267,13 +2600,32 @@ msgstr "Text zobrazovaný pre spočiatku neznámu veľkosť priečinka"
 msgid "Text shown for initially unknown file count"
 msgstr "Text zobrazovaný pre spočiatku neznámy počet súborov"
 
-#, python-format
-msgid ""
-"The directory %s is already locked. Do you want to unlock it and all its "
-"subfolders?"
+msgid "Thai"
 msgstr ""
-"Priečinok %s je už uzamknutý. Chcete ho odomknúť, spolu so všetkými "
-"podpriečinkami?"
+
+msgid ""
+"The current position is saved as a marker every time playback is stopped.\n"
+"Later you can jump to these markers with the < and > buttons, independent of the resume function."
+msgstr ""
+"Tu môžete nastaviť značku pre pozíciu zakaždým, keď je zastavené prehrávanie.\n"
+"Pri reštartovaní je možné použiť tlačidlá < > na preskočenie na túto pozíciu (nezávisle od funkcie Pokračovať)."
+
+msgid "The directories listed in '/etc/enigma2/emc-topdir.cfg' are shown at the beginning of the movie list."
+msgstr "Ak je aktivované, zobrazia sa priečinky uvedené v súbore '/etc/enigma2/emc-topdir.cfg' na začiatku zoznamu filmov."
+
+#, python-format
+msgid "The directory %s is already locked. Do you want to unlock it and all its subfolders?"
+msgstr "Priečinok %s je už uzamknutý. Chcete ho odomknúť, spolu so všetkými podpriečinkami?"
+
+msgid ""
+"The directory is read again every time EMC is opened.\n"
+"(Otherwise the list from the last time is shown.)"
+msgstr ""
+"Pri každom spustení EMC sa znovu prečíta obsah priečinka.\n"
+"(V opačnom prípade sa od druhého spustenia bude priečinok načítavať z vyrovnávacej pamäte.)"
+
+msgid "The file extension (file format) is appended to the title."
+msgstr "K názvu bude pripojená koncovka (formát súboru)."
 
 #, python-format
 msgid ""
@@ -2289,13 +2641,74 @@ msgstr ""
 "\n"
 "%s"
 
+msgid "The movie preview starts this number of seconds before the last playback position."
+msgstr "Náhľad filmu sa spustí o uvedený počet sekúnd pred poslednou pozíciou prehrávania."
+
+msgid "The receiver is put into standby after an automatic restart."
+msgstr "Po automatickom reštartovaní systému Enigma2 prejde prijímač do pohotovostného režimu (standby)."
+
+msgid ""
+"The recording is hidden from the movie list while it is being deleted.\n"
+"(It is deleted in the background in any case.)"
+msgstr ""
+"Nahrávka bude počas vymazávania skrytá zo zoznamu filmov.\n"
+"(Vymazanie však prebieha na pozadí.)"
+
+msgid ""
+"The recording is hidden from the movie list while it is being moved.\n"
+"(It is moved in the background in any case.)"
+msgstr ""
+"Nahrávka bude počas presúvania skrytá zo zoznamu filmov.\n"
+"(Presun však prebieha na pozadí.)"
+
+msgid "The size of the directories listed in '/etc/enigma2/emc-noscan.cfg' is not determined automatically."
+msgstr ""
+"Ak je táto voľba aktívna, budú priečinky uvedené v súbore\n"
+"'/etc/enigma2/emc-noscan.cfg'\n"
+"vylúčené zo skenovania veľkosti priečinkov."
+
+msgid ""
+"The title is loaded from the .eit file if available, otherwise it is taken from the file name.\n"
+"(If .meta and .eit are enabled, the .meta file is read first.)"
+msgstr ""
+"Názvy sa načítajú zo súborov .eit, ak sú dostupné.\n"
+"V opačnom prípade sa názov extrahuje z názvu súboru.\n"
+"(Ak sú aktivované súbory .meta a .eit, najskôr sa číta súbor .meta.)"
+
+msgid ""
+"The title is loaded from the .meta file if available, otherwise it is taken from the file name.\n"
+"(If .meta and .eit are enabled, the .meta file is read first.)"
+msgstr ""
+"Názvy sa načítajú zo súborov .meta, ak sú dostupné.\n"
+"V opačnom prípade sa názov extrahuje z názvu súboru.\n"
+"(Ak sú aktivované súbory .meta a .eit, najskôr sa číta súbor .meta.)"
+
+msgid "Third audio language to be selected, if available."
+msgstr "Tretí zvukový kanál, ktorý by sa mal zvoliť (ak je dostupný)."
+
+msgid "Third subtitle language to be selected, if available."
+msgstr "Tretí jazyk, ktorý by sa mal zvoliť pre titulky, ak je dostupný."
+
 msgid "This element belongs to a locked folder and cannot be deleted!"
 msgstr "Tento prvok patrí do uzamknutého priečinka a nemožno ho vymazať!"
 
 msgid "This folder is locked or contains a locked subfolder, unlock it first!"
+msgstr "Tento priečinok je uzamknutý alebo obsahuje uzamknutý podpriečinok. Najskôr vykonajte odomknutie!"
+
+msgid "Tibetan"
 msgstr ""
-"Tento priečinok je uzamknutý alebo obsahuje uzamknutý podpriečinok. Najskôr "
-"vykonajte odomknutie!"
+
+msgid "Tigrinya"
+msgstr ""
+
+msgid "Time between two repetitions while a button is held down."
+msgstr "Rýchlosť opakovaného odoslania príkazu, pokiaľ držíte tlačidlo stlačené."
+
+msgid "Time of day when the old files in the trashcan are deleted."
+msgstr "Čas, kedy EMC vymaže všetky súbory v koši, ktorých platnosť vypršala."
+
+msgid "Time until the repetition starts when a button is held down."
+msgstr "Čas do opakovaného odoslania príkazu tlačidla, keď držíte tlačidlo stlačené."
 
 msgid "Title"
 msgstr "Titul"
@@ -2309,6 +2722,9 @@ msgstr "Prepnúť výber služby/stanice"
 msgid "Toggle viewed / not viewed"
 msgstr "Prepnúť videné/nevidené"
 
+msgid "Tonga (Tonga Islands)"
+msgstr ""
+
 msgid "Total"
 msgstr "Celkom"
 
@@ -2316,8 +2732,7 @@ msgid "Trashcan"
 msgstr "Kôš"
 
 msgid "Trashcan create failed. Check mounts and permissions."
-msgstr ""
-"Vytvorenie koša zlyhalo. Skontrolujte oprávnenia a pripojené zariadenia."
+msgstr "Vytvorenie koša zlyhalo. Skontrolujte oprávnenia a pripojené zariadenia."
 
 msgid "Trashcan enable"
 msgstr "Aktivovať kôš"
@@ -2334,11 +2749,46 @@ msgstr "Pokúsiť sa načítať názvy zo súborov .eit"
 msgid "Try to load titles from .meta files"
 msgstr "Pokúsiť sa načítať názvy zo súborov .meta"
 
+msgid "Tsonga"
+msgstr ""
+
+msgid "Tswana"
+msgstr ""
+
+msgid "Turkish"
+msgstr ""
+
+msgid "Turkmen"
+msgstr ""
+
+msgid "Twi"
+msgstr ""
+
 msgid "UNKNOWN"
 msgstr "NEZNÁME"
 
+msgid "Uighur"
+msgstr ""
+
+msgid "Ukrainian"
+msgstr ""
+
+msgid "Unable to load movie information. Please try again later."
+msgstr ""
+
+msgid "Undetermined"
+msgstr ""
+
 msgid "Up"
 msgstr "Hore"
+
+msgid "Urdu"
+msgstr ""
+
+msgid ""
+"Use a trashcan. Deleted files are moved to the trashcan directory first.\n"
+"Without the trashcan files are deleted immediately after a confirmation."
+msgstr "Aktivovanie koša. Pri vymazávaní všetkých súborov sa tieto súbory najskôr presunú do koša."
 
 msgid "Use cache for files and directories"
 msgstr "Používať vyrovnávaciu pamäť pre súbory a priečinky"
@@ -2346,11 +2796,32 @@ msgstr "Používať vyrovnávaciu pamäť pre súbory a priečinky"
 msgid "Use original EMC-skin (needs reopen)"
 msgstr "Použiť originálny skin EMC (vyžaduje opätovné otvorenie)"
 
+msgid ""
+"Use the look of the movie list from the active skin if available (only <widget name=\"list\">).\n"
+"Otherwise the settings of the EMC setup are used."
+msgstr ""
+"Použije sa vizuálne zobrazenie zoznamu filmov podľa skinu, ak je dostupný (len <widget name=\"list\").\n"
+"V ostatných prípadoch sa aplikuje nastavenie EMC."
+
+msgid ""
+"Use the original EMC skin instead of the active skin.\n"
+"EMC has to be reopened afterwards."
+msgstr "Tu môžete určiť, či sa má používať originálny skin pre EMC. Vyžaduje sa opätovné spustenie EMC."
+
+msgid "Use your own path for the picons."
+msgstr "Ak je zvolená možnosť Áno, je možné určiť vlastnú cestu, kde sa nachádzajú ikony pre film."
+
+msgid "Uzbek"
+msgstr ""
+
 msgid "VLC"
 msgstr "VLC"
 
 msgid "VLC Server not reachable"
 msgstr "Server VLC nie je dostupný"
+
+msgid "VLC servers"
+msgstr ""
 
 msgid "VLC-Dir"
 msgstr "Priečinok VLC"
@@ -2358,8 +2829,17 @@ msgstr "Priečinok VLC"
 msgid "VLC-Server"
 msgstr "Server VLC"
 
+msgid "Venda"
+msgstr ""
+
 msgid "Video-button"
 msgstr "Tlačidlo pre video"
+
+msgid "Vietnamese"
+msgstr ""
+
+msgid "Volapük"
+msgstr ""
 
 msgid "Vote:"
 msgstr "Hlas:"
@@ -2385,14 +2865,49 @@ msgstr "WD RRRR/MM/DD HH:MM"
 msgid "Wake device when entering dir from emc-noscan.cfg"
 msgstr "Zobudiť zariadenie pri zadaní priečinka z emc-noscan.cfg"
 
+msgid "Wake up the device when a directory listed in '/etc/enigma2/emc-noscan.cfg' is entered."
+msgstr ""
+"Ak je táto voľba aktívna, dôjde k prebudeniu zariadení z pohotovostného režimu,\n"
+"ak prejdete do priečinka uvedeného v súbore\n"
+"'/etc/enigma2/emc-noscan.cfg'."
+
+msgid "Walloon"
+msgstr ""
+
 msgid "Week"
 msgstr "Týždeň"
 
 msgid "Weeks"
 msgstr "Týždne"
 
+msgid "Welsh"
+msgstr ""
+
+msgid "Western Frisian"
+msgstr ""
+
+msgid ""
+"When a recording has been played to the end, the EMC movie list is shown again.\n"
+"(Otherwise you return to live TV.)"
+msgstr ""
+"Po skončení prehrávania sa opäť zobrazí zoznam filmov v EMC.\n"
+"(V opačnom prípade sa opäť aktivuje režim TV.)"
+
+msgid ""
+"When playback is stopped, the EMC movie list is shown again.\n"
+"(Otherwise you return to live TV.)"
+msgstr ""
+"Po zastavení prehrávania sa znovu zobrazí zoznam filmov v EMC.\n"
+"(V opačnom prípade sa opäť aktivuje režim TV.)"
+
 msgid "White"
 msgstr "Biela"
+
+msgid "Wolof"
+msgstr ""
+
+msgid "Xhosa"
+msgstr ""
 
 msgid "YYYY/MM/DD"
 msgstr "RRRR/MM/DD"
@@ -2417,6 +2932,12 @@ msgstr "Áno, so správou"
 
 msgid "Yes, without Message"
 msgstr "Áno, bez správy"
+
+msgid "Yiddish"
+msgstr ""
+
+msgid "Yoruba"
+msgstr ""
 
 msgid ""
 "Your Box is about to go into DeepStandby, continue?\n"
@@ -2443,12 +2964,17 @@ msgid ""
 "Your Box is about to go into Standby, continue?\n"
 " Select no to delay one hour"
 msgstr ""
-"Vaše zariadenie má naplánovaný prechod do pohotovostného režimu. Chcete "
-"pokračovať?\n"
+"Vaše zariadenie má naplánovaný prechod do pohotovostného režimu. Chcete pokračovať?\n"
 " Ak chcete tento proces odložiť o hodinu, vyberte možnosť Nie"
 
 msgid "Zap to channel after record EOF"
 msgstr "Prepnúť na kanál po skončení nahrávky"
+
+msgid "Zhuang"
+msgstr ""
+
+msgid "Zulu"
+msgstr ""
 
 msgid "after reload list"
 msgstr "po opätovnom načítaní zoznamu"
@@ -2473,6 +2999,11 @@ msgstr "Začiatok okna pre automatické spustenie"
 
 msgid "auto-start window end"
 msgstr "Koniec okna pre automatické spustenie"
+
+msgid ""
+"by\n"
+"Coolman, betonme, Swiss-MAD & the many other volunteers."
+msgstr ""
 
 msgid "center"
 msgstr "v strede"
@@ -2548,6 +3079,9 @@ msgstr "vyp."
 
 msgid "only initially"
 msgstr "len na začiatku"
+
+msgid "or"
+msgstr ""
 
 msgid "overall"
 msgstr "celkom"

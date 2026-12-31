@@ -20,7 +20,7 @@
 		<item level="0" text="Save description to movie.txt file:" description="Save description to movie.txt file:">config.EMC.imdb.savetotxtfile</item>
 		<item level="0" text="SINGLE COVER-SEARCH"/>
 		<item level="0" text="Single Search:" description="Single Search:">config.EMC.imdb.singlesearch</item>
-		<item level="0" text="Search filter for matching existing terms in the title:" description="Language:">config.EMC.imdb.singlesearch_filter</item>
+		<item level="0" text="Search filter for matching existing terms in the title:" description="Search filter for matching existing terms in the title:">config.EMC.imdb.singlesearch_filter</item>
 		<if conditional="config.EMC.imdb.singlesearch.value not in ('0', '4')">
 			<item level="0" text="thetvdb cover range per title:" description="thetvdb cover range per title:">config.EMC.imdb.singlesearch_tvdbcoverrange</item>
 			<item level="0" text="Search Results per Search Site (without counting cover range):" description="Search Results per Search Site (without counting cover range):">config.EMC.imdb.singlesearch_siteresults</item>

@@ -1193,7 +1193,7 @@ class EMCSelection(Screen, HelpableScreen, SelectionEventInfo, VlcPluginInterfac
 
 			if len(list) == 0:
 				self.checkHideMiniTV_beforeFullscreen()
-				self.session.open(MessageBox, paths[0] + "\n   or" + paths[1] + "\n" + _("Does not contain any scripts."), MessageBox.TYPE_ERROR)
+				self.session.open(MessageBox, paths[0] + "\n   " + _("or") + " " + paths[1] + "\n" + _("Does not contain any scripts."), MessageBox.TYPE_ERROR)
 				return
 
 			self.checkHideMiniTV_beforeFullscreen()
@@ -1592,7 +1592,7 @@ class EMCSelection(Screen, HelpableScreen, SelectionEventInfo, VlcPluginInterfac
 			self.session.open(BludiscMenu, bd_mountpoint=blupath)
 		else:
 			self.checkHideMiniTV_beforeFullscreen()
-			self.session.open(MessageBox, "Plugin not found!", MessageBox.TYPE_ERROR)
+			self.session.open(MessageBox, _("Plugin not found!"), MessageBox.TYPE_ERROR)
 
 	def initCursor(self, ifunknown=True):
 		if self.returnService:
@@ -2069,7 +2069,7 @@ class EMCSelection(Screen, HelpableScreen, SelectionEventInfo, VlcPluginInterfac
 					if exist == "":
 						mes = _("Files added to current Playlist.")
 					elif exist != "" and add != "":
-						mes = _(f"Files added to current Playlist:\n{add}\n\nFiles exists in current Playlist:\n{exist}")
+						mes = _("Files added to current Playlist:\n%(add)s\n\nFiles exists in current Playlist:\n%(exist)s") % {"add": add, "exist": exist}
 					elif exist != "" and add == "":
 						mes = _("Files exists in current Playlist:\n%s") % exist
 				self.checkHideMiniTV_beforeFullscreen()

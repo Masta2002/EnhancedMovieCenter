@@ -948,8 +948,8 @@ class EMCMediaCenter(CutList, Screen, HelpableScreen, InfoBarTimeshift, InfoBarS
 			return EMCMoviePlayerSummary
 
 	def setChapterLabel(self):
-		chapterLCD = "Menu"
-		chapterOSD = "DVD Menu"
+		chapterLCD = _("Menu")
+		chapterOSD = _("DVD Menu")
 		if self.currentTitle > 0:
 			chapterLCD = "%s %d" % (_("Chap."), self.currentChapter)
 			chapterOSD = "DVD %s %d/%d" % (_("Chapter"), self.currentChapter, self.totalChapters)
