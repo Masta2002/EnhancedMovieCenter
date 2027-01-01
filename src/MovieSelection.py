@@ -1374,8 +1374,10 @@ class EMCSelection(Screen, HelpableScreen, SelectionEventInfo, VlcPluginInterfac
 		title += path or "/"
 
 		# Display the free space
-		# The title is set on every move of the cursor, the free space is asked
-		# from the file system once per directory and then every few seconds.
+		# The title is set on every move of the cursor. On a network share the free
+		# space is asked once per directory and then every few seconds. On a local
+		# drive it is always asked, it also changes while Enigma2 erases a file in
+		# the background or while a recording is running.
 		now = time()
 		cached = self.spaceFreeCache
 		if cached and cached[0] == self.currentPath and 0 <= now - cached[1] < 10:
@@ -1393,7 +1395,7 @@ class EMCSelection(Screen, HelpableScreen, SelectionEventInfo, VlcPluginInterfac
 				pass
 			except OSError:
 				spacefree = f" [{_('Free: ')}? GB]"
-			self.spaceFreeCache = (self.currentPath, now, spacefree)
+			self.spaceFreeCache = (self.currentPath, now, spacefree) if mountPoints.isNetworkPath(self.currentPath) else None
 
 		title += spacefree
 		StaticText.setText(self["spacefree"], spacefree.strip())
@@ -2935,6 +2937,9 @@ class EMCSelection(Screen, HelpableScreen, SelectionEventInfo, VlcPluginInterfac
 			self["list"].reload(self.currentPath)
 		except Exception as e:
 			print(('[EMC] postFileOp exception: ', str(e)))
+
+		self.spaceFreeCache = None
+		self.updateTitle()
 
 	def _openFileOpDialog(self, selection, callback, title):
 		if not selection:

@@ -106,6 +106,15 @@ class EMCMountPoints:
 			return False
 		return fromPath is None or self.idleAutomount(fromPath) != trigger
 
+	def isNetworkPath(self, path):
+		"""True if the directory path is on a network share (or below an automount point)."""
+		mounts = self.__readProcMounts()
+		probe = os.path.realpath(path)
+		while probe not in mounts and probe not in ("/", ""):
+			probe = os.path.dirname(probe)
+		fstype = mounts.get(probe, ("",))[0]
+		return fstype in ("autofs", "davfs", "9p") or fstype.startswith(("nfs", "cifs", "smb", "fuse."))
+
 	def mountpoint(self, path, first=True):
 		if first:
 			path = os.path.realpath(path)
