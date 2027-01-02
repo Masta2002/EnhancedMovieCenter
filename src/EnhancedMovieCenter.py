@@ -163,6 +163,7 @@ class EnhancedMovieCenterMenu(ConfigListScreenExt, Screen):
 
 		self.list = []
 		self.EMCConfig = []
+		self.hasVlcPlayer = os.path.exists("/usr/lib/enigma2/python/Plugins/Extensions/VlcPlayer")
 		ConfigListScreenExt.__init__(self, self.list, on_change=self.changedEntry)
 		self.needsRestartFlag = False
 		self.defineConfig()
@@ -442,6 +443,9 @@ class EnhancedMovieCenterMenu(ConfigListScreenExt, Screen):
 		pds = get_predefined_columns()
 		pdname = ""
 		for i, conf in enumerate(self.EMCConfig):
+			# Skip it only here, the parent entries are relative positions in EMCConfig
+			if conf[1] is config.EMC.vlc and not self.hasVlcPlayer:
+				continue
 			# 0 entry text
 			# 1 variable
 			# 2 validation
